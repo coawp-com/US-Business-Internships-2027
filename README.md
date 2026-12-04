@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,157 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,156 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 108 | 13 |
-| [Business Operations](#business-operations) | 496 | 70 |
+| [Business Operations](#business-operations) | 495 | 70 |
 | [Marketing & Communications](#marketing--communications) | 273 | 45 |
 | [Sales & Business Development](#sales--business-development) | 186 | 13 |
 | [Human Resources](#human-resources) | 94 | 11 |
@@ -138,7 +138,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>496 open roles</sub>
+<sub>495 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -412,7 +412,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Tenaris** | Business Functions Program, Intern | Houston, TX | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/94519e1d-9bbc-4293-bd26-9b70f5110043?from=github-us-business) |
 | **Warner Music Group** | Emerging Talent Associate Program, Intern | Los Angeles, CA<br>New York City, NY<br><sub>Hybrid</sub> | Spring 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/7a95ec24-4324-4a34-8393-8c081c89f9b3?from=github-us-business) |
 | **Baker Hughes** | Business, Intern | Houston, TX | Summer 2027 | Nov 3 | [Apply ↗](https://coawp.com/go/93c523cc-2702-4f49-94fe-cad30fc8153e?from=github-us-business) |
-| **BMO** | US COO Program, Intern | Chicago, IL | Summer 2027 | Nov 3 | [Apply ↗](https://coawp.com/go/9b21a481-c176-446d-b2d6-0c0426a66fe9?from=github-us-business) |
 | **Otis** | Field Operations/​Field Supervisor, Intern | Landover, MD<br>Denver, CO<br><sub>+14 more</sub> | Summer 2027 | Nov 3 | [Apply ↗](https://coawp.com/go/5e6a340f-8c74-4ba7-a227-f8f6bd3d2c8d?from=github-us-business) |
 | **StandardAero** | Account and Program Management, Intern | San Antonio, TX | — | Nov 3 | [Apply ↗](https://coawp.com/go/4cc957b6-778b-405b-ba5f-efab8e761bc4?from=github-us-business) |
 | **Amrize (Lafarge Canada)** | Health & Safety, Intern | Morgan, UT | Summer 2027 | Nov 3 | [Apply ↗](https://coawp.com/go/7be1b328-ec88-4260-baba-7975c3162d87?from=github-us-business) |

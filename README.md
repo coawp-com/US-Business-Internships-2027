@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,359 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,360 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 120 | 12 |
-| [Business Operations](#business-operations) | 568 | 69 |
+| [Business Operations](#business-operations) | 569 | 70 |
 | [Marketing & Communications](#marketing--communications) | 316 | 63 |
 | [Sales & Business Development](#sales--business-development) | 256 | 14 |
 | [Human Resources](#human-resources) | 99 | 9 |
@@ -150,7 +150,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>568 open roles</sub>
+<sub>569 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -165,6 +165,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Intern | Harahan, LA | — | Dec 2 | [Apply ↗](https://coawp.com/go/4f206888-ed7d-489a-bff9-d53fe4ec679e?from=github-us-business) |
 | ↳ | Intern | Indianapolis, IN | — | Dec 2 | [Apply ↗](https://coawp.com/go/d6054311-f9d1-4967-b722-840ba95fbdcd?from=github-us-business) |
 | **Kiewit** | Business Services, Co-op | Omaha, NE | Spring 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/e9737dcc-991a-4d5d-8834-850ed9507c00?from=github-us-business) |
+| **RBC** | Wealth Management, Intern | Las Vegas, NV | — | Dec 2 | [Apply ↗](https://coawp.com/go/e27e93e8-35b0-40d7-baf2-013f0c5d0fc4?from=github-us-business) |
 | **Staples** | Supply Chain and Operations, Intern | Denver, CO | Summer 2027<br><sub>3 months</sub> | Dec 2 | [Apply ↗](https://coawp.com/go/1f9e84ee-0e25-490a-9328-14ac4cc31eed?from=github-us-business) |
 | **Expeditors** | Senior, Intern | Charlotte, NC | — | Dec 2 | [Apply ↗](https://coawp.com/go/d1705527-8de9-4a47-b6ff-3d18a6dbe066?from=github-us-business) |
 | ↳ | Senior, Intern | Chesapeake, VA | — | Dec 2 | [Apply ↗](https://coawp.com/go/e7996062-6a13-4c8a-b95b-81527009c4ec?from=github-us-business) |

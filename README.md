@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,361 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,360 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 120 | 12 |
-| [Business Operations](#business-operations) | 569 | 72 |
+| [Business Operations](#business-operations) | 568 | 72 |
 | [Marketing & Communications](#marketing--communications) | 316 | 63 |
 | [Sales & Business Development](#sales--business-development) | 257 | 13 |
 | [Human Resources](#human-resources) | 99 | 9 |
@@ -150,7 +150,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>569 open roles</sub>
+<sub>568 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -364,7 +364,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **ABB** | Lean Challenge, Intern | Richmond, VA | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/6448963b-153e-4699-9620-0b8e8188ec29?from=github-us-business) |
 | **Charles River Laboratories** | Archive, Intern | Ashland, OH | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/83a24480-6427-4fd5-ae3f-24c97df6abd4?from=github-us-business) |
 | **Cintas** | Intern | Lenexa, KS | — | Nov 11 | [Apply ↗](https://coawp.com/go/1dbf32fd-362c-4a1c-80e5-3f1b2201f196?from=github-us-business) |
-| ↳ | Intern | Coppell, TX | — | Nov 11 | [Apply ↗](https://coawp.com/go/0815e206-aa7c-4d9e-8653-58cd76c56dc5?from=github-us-business) |
 | ↳ | Intern | Kailua, HI | — | Nov 11 | [Apply ↗](https://coawp.com/go/8023e267-f936-4c95-9419-932e280e5985?from=github-us-business) |
 | ↳ | Intern | Grand Prairie, TX | — | Nov 11 | [Apply ↗](https://coawp.com/go/1c5b3937-9083-4f7e-ae4f-1ee4948874df?from=github-us-business) |
 | **Moderna** | Investigator Site Budgets & Contracts, Co-op | Cambridge, MA<br>United States | — | Nov 11 | [Apply ↗](https://coawp.com/go/4cf65294-6bc9-4208-8c0e-af6e742a7c5f?from=github-us-business) |

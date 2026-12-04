@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,159 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,157 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 108 | 13 |
-| [Business Operations](#business-operations) | 498 | 70 |
+| [Business Operations](#business-operations) | 496 | 70 |
 | [Marketing & Communications](#marketing--communications) | 273 | 45 |
 | [Sales & Business Development](#sales--business-development) | 186 | 13 |
 | [Human Resources](#human-resources) | 94 | 11 |
@@ -138,7 +138,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>498 open roles</sub>
+<sub>496 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -348,7 +348,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Welltower** | Sustainability, Intern | New York City, NY | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/9ac1e83e-103d-4084-b70f-234b7e5afed0?from=github-us-business) |
 | **Coinbase** | Strategic Sourcing, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Nov 10 | [Apply ↗](https://coawp.com/go/5497b7a2-3d3b-433a-9651-a711781774c4?from=github-us-business) |
 | **C.H. Robinson** | Port Services, Intern | Chicago, IL | — | Nov 10 | [Apply ↗](https://coawp.com/go/cd012087-4d11-4d3a-bdb0-2615d3d401bd?from=github-us-business) |
-| **Cenovus** | Student, Co-op | Columbus, OH | Summer 2027<br><sub>4 months</sub> | Nov 10 | [Apply ↗](https://coawp.com/go/983ae51b-1476-4ee0-8fca-1412601ae762?from=github-us-business) |
 | **Cintas** | Intern | New Jersey | — | Nov 10 | [Apply ↗](https://coawp.com/go/381cdc37-6a73-40a3-b993-8f9e7c903c8f?from=github-us-business) |
 | ↳ | Intern | Kingsport, TN | — | Nov 10 | [Apply ↗](https://coawp.com/go/d202ae6b-a65b-4d66-a3d8-40eebbcbf395?from=github-us-business) |
 | ↳ | Intern | Burbank, CA | — | Nov 10 | [Apply ↗](https://coawp.com/go/96bba2b7-a212-4fab-ba2d-ab5df0ddd941?from=github-us-business) |
@@ -518,7 +517,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Astera Labs** | Business Acceleration, Intern | San Jose, CA | — | Oct 12 | [Apply ↗](https://coawp.com/go/16dbbefe-dcc6-4b36-9766-06b15dbb15af?from=github-us-business) |
 | **C.H. Robinson** | Intermodal, Intern | Oakbrook Terrace, IL | — | Oct 11 | [Apply ↗](https://coawp.com/go/ff1f9ec6-e541-4d9f-a347-d0a2fc242054?from=github-us-business) |
 | **Cencora (Innomar Strategies)** | Consumer Category Management, Intern | Conshohocken, PA<br>Pennsylvania | Summer 2027 | Oct 11 | [Apply ↗](https://coawp.com/go/d2885631-d5be-4a2e-b82b-82e82484980e?from=github-us-business) |
-| **Cenovus** | Student, Co-op | Lima, OH<br>Columbus, OH<br><sub>+1 more</sub> | Winter 2028<br><sub>4 months</sub> | Oct 11 | [Apply ↗](https://coawp.com/go/b6da754b-841d-48c2-a6c5-2bc4beeb5b80?from=github-us-business) |
 | **HPE** | HPC/​AI Systems Service Process Improvement Engineer, Intern | Illinois | — | Oct 11 | [Apply ↗](https://coawp.com/go/64d75537-a094-45fa-ae78-f5cd277c01b8?from=github-us-business) |
 | **Insulet** | Indirect Procurement, Co-op | Acton, MA<br><sub>Hybrid</sub> | Winter 2027<br><sub>6 months</sub> | Oct 6 | [Apply ↗](https://coawp.com/go/5ecb1d30-7199-4296-bef5-2420bdbdac04?from=github-us-business) |
 | **Saputo** | Health & Safety, Intern | Waupun, WI | — | Oct 5 | [Apply ↗](https://coawp.com/go/8d1e5d39-5585-4b5e-9dfe-2fe80c77c7bb?from=github-us-business) |

@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,360 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,357 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -11,9 +11,9 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 120 | 12 |
-| [Business Operations](#business-operations) | 569 | 70 |
-| [Marketing & Communications](#marketing--communications) | 316 | 63 |
+| [Consulting & Strategy](#consulting--strategy) | 119 | 12 |
+| [Business Operations](#business-operations) | 568 | 70 |
+| [Marketing & Communications](#marketing--communications) | 315 | 63 |
 | [Sales & Business Development](#sales--business-development) | 256 | 14 |
 | [Human Resources](#human-resources) | 99 | 9 |
 
@@ -21,7 +21,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Consulting & Strategy
 
-<sub>120 open roles</sub>
+<sub>119 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -106,7 +106,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Cummins** | Corporate Strategy Manager, Intern | Columbus, IN<br><sub>Hybrid</sub> | — | Oct 16 | [Apply ↗](https://coawp.com/go/c6331bb3-2689-4e8c-8bc7-14a686ce2192?from=github-us-business) |
 | **Protiviti** | Technology Consulting, Intern | Charlotte, NC<br><sub>Hybrid</sub> | — | Oct 12 | [Apply ↗](https://coawp.com/go/66db2370-8473-426f-9961-e7a5e75ea876?from=github-us-business) |
 | **HPE** | Corporate Strategy & Transformation, Intern | Spring, TX | — | Oct 10 | [Apply ↗](https://coawp.com/go/99622fd0-9126-44ae-b058-bd36a1d71932?from=github-us-business) |
-| **WTW** | Pharmacy Benefits Consulting, Intern | Chicago, IL<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Oct 8 | [Apply ↗](https://coawp.com/go/9b1d0b37-a71e-4f1b-9860-58ef6f475c74?from=github-us-business) |
 | **Dow** | Campus Leadership Development Program (MBA), Intern | Midland, MI | 3 months | Oct 7 | [Apply ↗](https://coawp.com/go/adf12d43-78fb-43f0-9101-5dd68db1b645?from=github-us-business) |
 | **Restaurant Brands International** | MBA Program, Intern | Miami, FL<br>United States | Summer 2027 | Oct 7 | [Apply ↗](https://coawp.com/go/58374158-3c4f-4008-8c18-e0eb21542e8b?from=github-us-business) |
 | **Adobe** | MBA – Corporate Strategy, Intern | San Francisco, CA<br>San Jose, CA | — | Oct 5 | [Apply ↗](https://coawp.com/go/d6e4cf0f-c9e2-42ec-bb01-b0b2f86383a9?from=github-us-business) |
@@ -150,7 +149,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>569 open roles</sub>
+<sub>568 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -279,7 +278,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Cintas** | First Aid and Safety, Intern | Albuquerque, NM | — | Nov 21 | [Apply ↗](https://coawp.com/go/15a1cab6-90cb-469a-b2fd-9577d68f8d9b?from=github-us-business) |
 | ↳ | First Aid and Safety, Intern | Phoenix, AZ | — | Nov 21 | [Apply ↗](https://coawp.com/go/011c9621-0b56-4a2a-ac5b-62a58ee6cbd1?from=github-us-business) |
 | ↳ | Intern | Maywood, IL | — | Nov 21 | [Apply ↗](https://coawp.com/go/69816b4c-14e4-40cd-aa1b-58a69a372aa3?from=github-us-business) |
-| ↳ | Intern | York, PA | — | Nov 21 | [Apply ↗](https://coawp.com/go/fa0bdf4d-5c7a-46cf-a118-225c65f746a3?from=github-us-business) |
 | **Kuehne+Nagel** | Sea Logistics Pricing, Intern | Detroit, MI | 12 months | Nov 20 | [Apply ↗](https://coawp.com/go/5cb4aabb-9c04-4cfa-9754-072535cbba96?from=github-us-business) |
 | **Westinghouse Electric** | Energy Systems Delivery Stream, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Nov 20 | [Apply ↗](https://coawp.com/go/9380df54-f916-4595-8f51-825e27765d9c?from=github-us-business) |
 | ↳ | Project Procurement, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Nov 20 | [Apply ↗](https://coawp.com/go/1b1c5f96-eb27-44db-ab29-cd4a607afa9d?from=github-us-business) |
@@ -728,7 +726,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>316 open roles</sub>
+<sub>315 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -911,8 +909,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Product Marketing Management MBA, Intern | Santa Clara, CA | Summer 2027 | Oct 29 | [Apply ↗](https://coawp.com/go/93b6a89f-b0e5-48c8-9b1e-d83bc0c67d92?from=github-us-business) |
 | **Omnicom (incl. IPG)** | Digital, Intern | New York City, NY<br><sub>Hybrid</sub> | — | Oct 29 | [Apply ↗](https://coawp.com/go/1af05f81-217a-4201-85a6-3c51c08cbdc9?from=github-us-business) |
 | **Bosch** | Motorsport Marketing & Operations, Intern | Farmington Hills, MI | — | Oct 29 | [Apply ↗](https://coawp.com/go/32e8459a-e7f6-40ad-a774-94548a91cf0b?from=github-us-business) |
-| **Red Bull** | Marketeer, Student | Denver, CO | — | Oct 29 | [Apply ↗](https://coawp.com/go/36a69181-ea27-4d0c-9099-fbc6eb16883b?from=github-us-business) |
-| ↳ | Marketeer, Student | Fort Valley, GA | — | Oct 29 | [Apply ↗](https://coawp.com/go/afcb66ee-acbc-47c8-aeea-514c8030c50f?from=github-us-business) |
+| **Red Bull** | Marketeer, Student | Fort Valley, GA | — | Oct 29 | [Apply ↗](https://coawp.com/go/afcb66ee-acbc-47c8-aeea-514c8030c50f?from=github-us-business) |
 | **CNH Industrial** | Risk Communications, Co-op | Washington | — | Oct 28 | [Apply ↗](https://coawp.com/go/56ae1c3b-e411-4db2-86af-bfe621f442c1?from=github-us-business) |
 | **Thomson Reuters** | Brand Ambassador, Student | Eagan, MN<br>Hartford, CT<br><sub>Remote, +6 more</sub> | — | Oct 28 | [Apply ↗](https://coawp.com/go/da115a58-5230-402f-9c18-d5ef111d22df?from=github-us-business) |
 | **Walmart** | Corporate Product Marketing, Intern | Home, WA | Summer 2027 | Oct 28 | [Apply ↗](https://coawp.com/go/e50fd475-ac9f-4721-916e-f16c8ea4bc08?from=github-us-business) |

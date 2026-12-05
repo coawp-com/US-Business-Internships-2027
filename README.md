@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 102 | 13 |
-| [Business Operations](#business-operations) | 469 | 75 |
+| [Business Operations](#business-operations) | 469 | 81 |
 | [Marketing & Communications](#marketing--communications) | 248 | 41 |
 | [Sales & Business Development](#sales--business-development) | 152 | 13 |
 | [Human Resources](#human-resources) | 79 | 10 |
@@ -136,15 +136,21 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
-| **Cintas** | Intern | Grimes, IA | — | Dec 4 | [Apply ↗](https://coawp.com/go/abb6ded6-fe24-4beb-bc4c-80c95df6e108?from=github-us-business) |
+| **Cintas** | First Aid & Safety, Intern | Jessup, MD | — | Dec 4 | [Apply ↗](https://coawp.com/go/7f5303a7-c4b8-46a4-b70d-75fbc97cf7f4?from=github-us-business) |
+| ↳ | First Aid and Safety, Intern | Ohio | — | Dec 4 | [Apply ↗](https://coawp.com/go/35938820-44af-4b63-af57-088ca7de7016?from=github-us-business) |
+| ↳ | Intern | Grimes, IA | — | Dec 4 | [Apply ↗](https://coawp.com/go/abb6ded6-fe24-4beb-bc4c-80c95df6e108?from=github-us-business) |
 | ↳ | Intern | Omaha, NE | — | Dec 4 | [Apply ↗](https://coawp.com/go/b528ee67-8808-4d44-a428-f730182f8fae?from=github-us-business) |
 | ↳ | Intern | Wichita, KS | — | Dec 4 | [Apply ↗](https://coawp.com/go/f22427bc-43b3-4f86-a9e3-6cb194f65f6d?from=github-us-business) |
+| ↳ | Intern | Chantilly, VA | — | Dec 4 | [Apply ↗](https://coawp.com/go/894a7d12-acf8-4f26-9b32-9728236c6348?from=github-us-business) |
+| ↳ | Intern | Windsor, CT | — | Dec 4 | [Apply ↗](https://coawp.com/go/d428569d-878e-42e3-84ab-432975a69be2?from=github-us-business) |
+| ↳ | Intern | Menomonee Falls, WI | — | Dec 4 | [Apply ↗](https://coawp.com/go/a41535f0-3777-48d6-8e0f-7591d90ea02a?from=github-us-business) |
+| ↳ | Intern | Alden, NY | — | Dec 4 | [Apply ↗](https://coawp.com/go/3f332431-0eff-4705-b355-1668a6c878a0?from=github-us-business) |
+| ↳ | Sales, Intern | San Antonio, TX | — | Dec 4 | [Apply ↗](https://coawp.com/go/93e7825e-71e8-4a1c-b6f0-261794717f42?from=github-us-business) |
 | **Amrize (Lafarge Canada)** | Supply Chain, Intern | Chicago, IL | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/5151ea6d-9ffa-4825-899c-855ef2679e6e?from=github-us-business) |
 | **Cintas** | First Aid and Safety, Intern | Fremont, CA | — | Dec 3 | [Apply ↗](https://coawp.com/go/f225ee36-a531-489a-8e1c-8fd5f6329e98?from=github-us-business) |
 | ↳ | Intern | Branford, CT | — | Dec 3 | [Apply ↗](https://coawp.com/go/71ecdbba-9b0f-4470-8d89-7df7148200d6?from=github-us-business) |
 | ↳ | Intern | Minneapolis, MN | — | Dec 3 | [Apply ↗](https://coawp.com/go/7c3c01f1-8f54-4519-91f6-75e0c87ea7bc?from=github-us-business) |
 | ↳ | Intern | Ontario, CA | — | Dec 3 | [Apply ↗](https://coawp.com/go/620dee6f-89b4-4475-980a-29b6ac0745c6?from=github-us-business) |
-| ↳ | Intern | Menomonee Falls, WI | — | Dec 3 | [Apply ↗](https://coawp.com/go/b26a0244-0c32-4389-a574-98e1153dd38e?from=github-us-business) |
 | ↳ | Intern | Evansville, IN | — | Dec 3 | [Apply ↗](https://coawp.com/go/696a3d7b-0dad-4938-af51-1bc470a0b8ae?from=github-us-business) |
 | ↳ | Intern | Yonkers, NY | — | Dec 3 | [Apply ↗](https://coawp.com/go/3f34e2a6-3099-4677-9018-52ef23049374?from=github-us-business) |
 | ↳ | Intern | Chester, VA | — | Dec 3 | [Apply ↗](https://coawp.com/go/20081d75-5e9b-4c6e-83ea-dd690c1b179a?from=github-us-business) |
@@ -371,12 +377,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Pinterest** | Strategy & Operations, Intern | San Francisco, CA<br><sub>Remote</sub> | Summer 2027 | Nov 6 | [Apply ↗](https://coawp.com/go/ac187532-9fe2-4ebf-9f30-85e17afd2cf1?from=github-us-business) |
 | **Boehringer Ingelheim Canada** | Data & Systems Distribution/​Logistics, Intern | Johns Creek, GA | — | Nov 5 | [Apply ↗](https://coawp.com/go/83f784fd-3434-4092-a136-d7a54bd04145?from=github-us-business) |
 | **Carrier** | Supply Chain, Intern | Charlotte, NC | — | Nov 5 | [Apply ↗](https://coawp.com/go/26019f91-cca4-42d8-97ad-c5b158486883?from=github-us-business) |
-| **Cintas** | First Aid & Safety, Intern | Jessup, MD | — | Nov 5 | [Apply ↗](https://coawp.com/go/7f5303a7-c4b8-46a4-b70d-75fbc97cf7f4?from=github-us-business) |
-| ↳ | First Aid and Safety, Intern | Ohio | — | Nov 5 | [Apply ↗](https://coawp.com/go/35938820-44af-4b63-af57-088ca7de7016?from=github-us-business) |
-| ↳ | Intern | Chantilly, VA | — | Nov 5 | [Apply ↗](https://coawp.com/go/894a7d12-acf8-4f26-9b32-9728236c6348?from=github-us-business) |
-| ↳ | Intern | Windsor, CT | — | Nov 5 | [Apply ↗](https://coawp.com/go/d428569d-878e-42e3-84ab-432975a69be2?from=github-us-business) |
-| ↳ | Intern | Alden, NY | — | Nov 5 | [Apply ↗](https://coawp.com/go/3f332431-0eff-4705-b355-1668a6c878a0?from=github-us-business) |
-| ↳ | Sales, Intern | San Antonio, TX | — | Nov 5 | [Apply ↗](https://coawp.com/go/93e7825e-71e8-4a1c-b6f0-261794717f42?from=github-us-business) |
 | **Motorola Solutions** | Software Presales Enablement, Intern | North Salt Lake, UT<br>Florida, NY<br><sub>Remote</sub> | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/d2feacc0-1416-4f00-9073-67f69104b134?from=github-us-business) |
 | **S&P Global** | iLevel, Intern | Dallas, TX | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/fe4ef6af-68cb-4316-ad92-5ee29af849d3?from=github-us-business) |
 | **RPM International** | Intern /​ Co-op | Beachwood, OH<br><sub>Remote</sub> | — | Nov 5 | [Apply ↗](https://coawp.com/go/e884d199-c4ba-4793-bb2b-7e447f4ae96d?from=github-us-business) |

@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,053 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,052 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 102 | 13 |
 | [Business Operations](#business-operations) | 469 | 73 |
-| [Marketing & Communications](#marketing--communications) | 249 | 41 |
+| [Marketing & Communications](#marketing--communications) | 248 | 41 |
 | [Sales & Business Development](#sales--business-development) | 153 | 13 |
 | [Human Resources](#human-resources) | 80 | 10 |
 
@@ -610,7 +610,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>249 open roles</sub>
+<sub>248 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -776,7 +776,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Marketeer, Student | Cambridge, MA | — | Oct 14 | [Apply ↗](https://coawp.com/go/9769e7c3-e5a3-4014-b06c-b495b4d55d3c?from=github-us-business) |
 | ↳ | Marketeer, Student | San Diego, CA | — | Oct 14 | [Apply ↗](https://coawp.com/go/44dddf1c-e181-48b3-a9ce-bb1c9336452a?from=github-us-business) |
 | ↳ | Marketer, Student | Jackson, MS | — | Oct 14 | [Apply ↗](https://coawp.com/go/075cebc0-e27c-4ac0-919c-17c4ad5770af?from=github-us-business) |
-| ↳ | Marketeer, Student | Dallas, TX | — | Oct 14 | [Apply ↗](https://coawp.com/go/b32cfde6-fbda-4064-b70e-1e23a6650940?from=github-us-business) |
 | ↳ | Marketeer, Student | Philadelphia, PA | — | Oct 14 | [Apply ↗](https://coawp.com/go/30490469-a848-4aac-968b-c710c24860dc?from=github-us-business) |
 | ↳ | Marketeer, Student | Boulder, CO | — | Oct 14 | [Apply ↗](https://coawp.com/go/fae12d38-f360-40d2-81cb-229a674f203a?from=github-us-business) |
 | ↳ | Marketeer, Student | Fort Worth, TX | — | Oct 13 | [Apply ↗](https://coawp.com/go/84560487-513c-4617-9823-b72b58dc9e27?from=github-us-business) |

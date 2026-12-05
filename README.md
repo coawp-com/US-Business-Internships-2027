@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,093 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,091 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 104 | 13 |
-| [Business Operations](#business-operations) | 480 | 73 |
+| [Business Operations](#business-operations) | 478 | 73 |
 | [Marketing & Communications](#marketing--communications) | 265 | 46 |
 | [Sales & Business Development](#sales--business-development) | 161 | 13 |
 | [Human Resources](#human-resources) | 83 | 10 |
@@ -134,7 +134,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>480 open roles</sub>
+<sub>478 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -321,11 +321,9 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Cintas** | , Intern | Bedford, VA | — | Nov 15 | [Apply ↗](https://coawp.com/go/4f0cbda2-91ab-4993-a09d-d04cc1e7c0a2?from=github-us-business) |
 | ↳ | Global Supply Chain – Technology, Intern | Mason, OH | — | Nov 15 | [Apply ↗](https://coawp.com/go/873c751f-d3d7-46fe-a9a4-7d7a7bd793df?from=github-us-business) |
 | ↳ | Intern | Oklahoma City, OK | — | Nov 15 | [Apply ↗](https://coawp.com/go/6dcf9bac-8eec-4c54-89fc-e2ee80937990?from=github-us-business) |
-| **MHI RJ Aviation** | Global Sourcing Associate, Intern | Orlando, FL | — | Nov 15 | [Apply ↗](https://coawp.com/go/d116e1ee-bd63-4e83-a1f3-bbec88ef7e6f?from=github-us-business) |
-| **Cintas** | First Aid & Safety, Intern | Auburn, WA | — | Nov 14 | [Apply ↗](https://coawp.com/go/1974aa7b-01ce-4729-9c50-ea2203b0d901?from=github-us-business) |
+| ↳ | First Aid & Safety, Intern | Auburn, WA | — | Nov 14 | [Apply ↗](https://coawp.com/go/1974aa7b-01ce-4729-9c50-ea2203b0d901?from=github-us-business) |
 | **Hubbell** | Operations – Sourcing, Intern | Greenville, SC | Summer 2027 | Nov 14 | [Apply ↗](https://coawp.com/go/aba0b15d-8138-46e2-b004-659cc8931484?from=github-us-business) |
 | **Cintas** | Intern | Paramount, CA | — | Nov 13 | [Apply ↗](https://coawp.com/go/3cbab587-a869-4aa0-86ef-33fcd5c6a3f7?from=github-us-business) |
-| ↳ | Intern | Grimes, IA | — | Nov 13 | [Apply ↗](https://coawp.com/go/c476d870-8ca0-4e93-a623-9cb18c0b3af3?from=github-us-business) |
 | ↳ | Intern | Tacoma, WA | — | Nov 13 | [Apply ↗](https://coawp.com/go/c7a6bae6-e335-49cf-b8e2-adac3685437c?from=github-us-business) |
 | **PCL Construction** | Estimating, Intern | Denver, CO | Summer 2027<br><sub>4 months</sub> | Nov 13 | [Apply ↗](https://coawp.com/go/13f04080-f22f-4777-805c-9a3f392516ab?from=github-us-business) |
 | **Akamai** | Marketing AI Innovation & Transformation, Co-op | United States | Winter 2027<br><sub>6 months</sub> | Nov 13 | [Apply ↗](https://coawp.com/go/a3b5fde6-c9eb-4e1f-9655-ebf64c33f783?from=github-us-business) |

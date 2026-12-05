@@ -12,7 +12,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 102 | 13 |
-| [Business Operations](#business-operations) | 469 | 73 |
+| [Business Operations](#business-operations) | 469 | 75 |
 | [Marketing & Communications](#marketing--communications) | 248 | 41 |
 | [Sales & Business Development](#sales--business-development) | 152 | 13 |
 | [Human Resources](#human-resources) | 79 | 10 |
@@ -137,6 +137,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Cintas** | Intern | Grimes, IA | — | Dec 4 | [Apply ↗](https://coawp.com/go/abb6ded6-fe24-4beb-bc4c-80c95df6e108?from=github-us-business) |
+| ↳ | Intern | Omaha, NE | — | Dec 4 | [Apply ↗](https://coawp.com/go/b528ee67-8808-4d44-a428-f730182f8fae?from=github-us-business) |
+| ↳ | Intern | Wichita, KS | — | Dec 4 | [Apply ↗](https://coawp.com/go/f22427bc-43b3-4f86-a9e3-6cb194f65f6d?from=github-us-business) |
 | **Amrize (Lafarge Canada)** | Supply Chain, Intern | Chicago, IL | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/5151ea6d-9ffa-4825-899c-855ef2679e6e?from=github-us-business) |
 | **Cintas** | First Aid and Safety, Intern | Fremont, CA | — | Dec 3 | [Apply ↗](https://coawp.com/go/f225ee36-a531-489a-8e1c-8fd5f6329e98?from=github-us-business) |
 | ↳ | Intern | Branford, CT | — | Dec 3 | [Apply ↗](https://coawp.com/go/71ecdbba-9b0f-4470-8d89-7df7148200d6?from=github-us-business) |
@@ -325,7 +327,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Intern | Ladson, SC | — | Nov 12 | [Apply ↗](https://coawp.com/go/dad4e55b-f410-425a-85ba-fab43858ff91?from=github-us-business) |
 | ↳ | Intern - Part Time | Wichita, KS | — | Nov 12 | [Apply ↗](https://coawp.com/go/a53993ec-a41a-4bfb-8600-6fcd1adecc82?from=github-us-business) |
 | ↳ | Intern - Part Time | Omaha, NE | — | Nov 12 | [Apply ↗](https://coawp.com/go/c8b951d2-b1f4-48b6-9fb7-0a5f1547de55?from=github-us-business) |
-| ↳ | Part Time, Intern | Lenexa, KS | — | Nov 12 | [Apply ↗](https://coawp.com/go/9c8dafda-d608-4b2f-85aa-1c7d7d69d216?from=github-us-business) |
 | **Astera Labs** | Workplace Strategy & Project Management, Intern | San Jose, CA | — | Nov 12 | [Apply ↗](https://coawp.com/go/6ce26039-352c-4577-9ef8-c9ed72ad4bed?from=github-us-business) |
 | **Charles River Laboratories** | Archive, Intern | Ashland, OH | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/83a24480-6427-4fd5-ae3f-24c97df6abd4?from=github-us-business) |
 | **Cintas** | Intern | Lenexa, KS | — | Nov 11 | [Apply ↗](https://coawp.com/go/1dbf32fd-362c-4a1c-80e5-3f1b2201f196?from=github-us-business) |
@@ -409,7 +410,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Schaeffler** | Business, Co-op | Wooster, OH | Spring 2027 | Oct 31 | [Apply ↗](https://coawp.com/go/72d685a4-e7bf-44cf-b2fc-8a18a31faf95?from=github-us-business) |
 | ↳ | Business, Co-op | Wooster, OH | Summer 2027 | Oct 31 | [Apply ↗](https://coawp.com/go/e5ee9689-d4cc-462a-808f-dd9b3d3513a9?from=github-us-business) |
 | **Bosch** | Logistics/​Supply Chain, Intern | Grand Rapids, MI | — | Oct 30 | [Apply ↗](https://coawp.com/go/e3122b3a-c148-482c-b890-e60d30b095a7?from=github-us-business) |
-| **Boston Scientific** | Supply Chain Material Management, Intern | Maple Grove, MN | Summer 2027<br><sub>3 months</sub> | Oct 30 | [Apply ↗](https://coawp.com/go/743248ad-0a18-4830-958e-3f4575294d95?from=github-us-business) |
 | **Simplot** | Field Operations, Intern | Caldwell, ID | — | Oct 29 | [Apply ↗](https://coawp.com/go/df454727-1399-4bef-b79b-1de162c5b2f8?from=github-us-business) |
 | **Amrize (Lafarge Canada)** | Technical Sales and Strategy, Intern | Franklin, TN | Summer 2027 | Oct 29 | [Apply ↗](https://coawp.com/go/c99d701e-2f68-4027-8c9a-7c54ff273eb3?from=github-us-business) |
 | **CNH Industrial** | Logistics Improvement Specialist, Intern | Grand Island, NE | 4 months | Oct 28 | [Apply ↗](https://coawp.com/go/5180dce6-2bcf-41c2-ac9b-5756d4f612ce?from=github-us-business) |

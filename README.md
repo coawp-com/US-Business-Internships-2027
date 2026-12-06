@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**790 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**788 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Consulting & Strategy](#consulting--strategy) | 68 | 11 |
 | [Business Operations](#business-operations) | 341 | 61 |
 | [Marketing & Communications](#marketing--communications) | 207 | 39 |
-| [Sales & Business Development](#sales--business-development) | 111 | 11 |
+| [Sales & Business Development](#sales--business-development) | 109 | 11 |
 | [Human Resources](#human-resources) | 63 | 7 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
@@ -664,7 +664,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Sales & Business Development
 
-<sub>111 open roles</sub>
+<sub>109 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -729,7 +729,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Baker Hughes** | Business, Intern | Alaska | Summer 2027<br><sub>3 months</sub> | Nov 3 | [Apply ↗](https://coawp.com/go/06d507d6-6858-464d-9f8d-78abf69cf89f?from=github-us-business) |
 | **Hines** | Private Wealth Solutions Sales, Intern | Houston, TX | — | Nov 3 | [Apply ↗](https://coawp.com/go/9e7da008-5695-44d9-a6c3-721d7a4ba515?from=github-us-business) |
 | **Nutrien** | Retail Field – Agronomy, Intern | Sauk Centre, MN | Summer 2027<br><sub>3 months</sub> | Nov 2 | [Apply ↗](https://coawp.com/go/4ed6659c-a62b-488b-9f3f-3f1d9767c5db?from=github-us-business) |
-| **Cadence** | CST – Data Center GTM, Intern | San Jose, CA | Summer 2027<br><sub>3 months</sub> | Nov 1 | [Apply ↗](https://coawp.com/go/a5c0dee7-c926-495d-8ca0-0c7f84796296?from=github-us-business) |
 | **Grainger Canada** | Outside Sales, Intern | Green Bay, WI | Spring 2027<br><sub>3 months</sub> | Oct 29 | [Apply ↗](https://coawp.com/go/2112798f-6f59-4138-a42f-2ac6df439178?from=github-us-business) |
 | **Prologis** | Customer Led Solutions, Intern | San Francisco, CA<br>Dallas, TX | — | Oct 28 | [Apply ↗](https://coawp.com/go/54d171cb-9162-4564-93c0-571e97ca25eb?from=github-us-business) |
 | ↳ | Energy Sales, Intern | San Francisco, CA<br>Denver, CO<br><sub>+1 more</sub> | — | Oct 27 | [Apply ↗](https://coawp.com/go/9cb56525-f34a-48a5-8645-e3d4a849c62e?from=github-us-business) |
@@ -742,7 +741,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **P&G** | Chemicals Sales, Intern | United States | Summer 2027 | Oct 16 | [Apply ↗](https://coawp.com/go/f57dd33c-f6b2-4f18-9063-a2437a4ae36c?from=github-us-business) |
 | **Avery Dennison** | Sales Excellence, Intern | Mentor, OH | Summer 2027 | Oct 16 | [Apply ↗](https://coawp.com/go/11abbb1f-0c31-42f7-b90d-797d04c956ab?from=github-us-business) |
 | **Astera Labs** | Business Development, Intern | San Jose, CA | — | Oct 14 | [Apply ↗](https://coawp.com/go/6d8c9dac-f3f7-4272-a4de-d94c1dca1fe4?from=github-us-business) |
-| **Cadence** | CST Application Engineer – Systems ATX, Intern | San Jose, CA | Summer 2027<br><sub>3 months</sub> | Oct 13 | [Apply ↗](https://coawp.com/go/bf5a3523-407b-4bdc-b5cc-43be6cea2251?from=github-us-business) |
 | **McCormick** | Sales, Intern | Hunt Valley, MD | Summer 2027 | Oct 13 | [Apply ↗](https://coawp.com/go/72a0868d-2953-4eb4-b225-3df8ebd38bab?from=github-us-business) |
 | **C.H. Robinson** | Associate Portfolio Executive, Intern | Phoenix, AZ | Summer 2027 | Oct 8 | [Apply ↗](https://coawp.com/go/9c3f97b1-fd9e-401b-8e47-f7c9bd4e21fc?from=github-us-business) |
 | ↳ | Capacity Portfolio Representative, Intern | Phoenix, AZ | Summer 2027 | Oct 8 | [Apply ↗](https://coawp.com/go/9e42aba7-f851-48ac-afe4-9b118015ed81?from=github-us-business) |

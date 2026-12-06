@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,042 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,040 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -12,9 +12,9 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 102 | 13 |
-| [Business Operations](#business-operations) | 466 | 81 |
+| [Business Operations](#business-operations) | 465 | 80 |
 | [Marketing & Communications](#marketing--communications) | 246 | 40 |
-| [Sales & Business Development](#sales--business-development) | 152 | 13 |
+| [Sales & Business Development](#sales--business-development) | 151 | 13 |
 | [Human Resources](#human-resources) | 76 | 9 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
@@ -132,7 +132,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>466 open roles</sub>
+<sub>465 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -163,8 +163,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **JPMorgan Chase** | Business Transformation, Intern | Columbus, OH | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/c44c4321-4680-4f66-92c7-8dcf4624d42d?from=github-us-business) |
 | **Honeywell** | Strategic Sourcing Specialist, Intern | Charlotte, NC | — | Dec 2 | [Apply ↗](https://coawp.com/go/5c27d509-aca5-4507-a0f8-cccc78b5545d?from=github-us-business) |
 | **Charles River Laboratories** | Animal Care Operations, Intern | Hollister, CA | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/e46db954-63a2-4881-9f19-e478d3171800?from=github-us-business) |
-| **Cintas** | Fire, Intern | Atlanta, GA | — | Dec 2 | [Apply ↗](https://coawp.com/go/161982c5-9515-45d4-b517-b5166263c4b5?from=github-us-business) |
-| ↳ | First Aid and Safety, Intern | Charlotte, NC | — | Dec 2 | [Apply ↗](https://coawp.com/go/4e9aafd1-0fe4-4066-a9bf-fe36b2ec4b1f?from=github-us-business) |
+| **Cintas** | First Aid and Safety, Intern | Charlotte, NC | — | Dec 2 | [Apply ↗](https://coawp.com/go/4e9aafd1-0fe4-4066-a9bf-fe36b2ec4b1f?from=github-us-business) |
 | ↳ | First Aid and Safety, Intern | Garner, NC | — | Dec 2 | [Apply ↗](https://coawp.com/go/ce64de25-7663-41f0-8eee-1ece7528f1f6?from=github-us-business) |
 | ↳ | Intern | Round Rock, TX | — | Dec 2 | [Apply ↗](https://coawp.com/go/84f45e3e-e7d1-4775-968f-fd32185fb805?from=github-us-business) |
 | ↳ | Intern | Tustin, CA | — | Dec 2 | [Apply ↗](https://coawp.com/go/3b8dd584-a2a6-4563-905f-fddb3bac4bd5?from=github-us-business) |
@@ -862,7 +861,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Sales & Business Development
 
-<sub>152 open roles</sub>
+<sub>151 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -985,7 +984,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Marvell** | Technical Sales, Intern | Santa Clara, CA | Summer 2027 | Sep 15 | [Apply ↗](https://coawp.com/go/8be9da46-724e-4cc4-9842-83a4d20c0bfb?from=github-us-business) |
 | **Abbott** | Sales – Cancer Diagnostics, Intern | Madison, WI | — | Sep 14 | [Apply ↗](https://coawp.com/go/ffd58d3c-68be-41df-85f6-4517e0525a3d?from=github-us-business) |
 | **C.H. Robinson** | Associate Portfolio Executive, Intern | Kansas City, MO | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/67e6817c-790e-400a-b629-e52fa0448892?from=github-us-business) |
-| ↳ | Associate Portfolio Executive, Intern | Oakbrook Terrace, IL | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/b23be0e4-b49e-4398-9cd2-5763b3c0ea09?from=github-us-business) |
 | ↳ | Capacity Portfolio Representative, Intern | Atlanta, GA | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/efd6b223-4917-4bae-8a99-e2a2c78c1329?from=github-us-business) |
 | **Inmar Intelligence** | Sales, Intern | Winston-Salem, NC | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/a84f97a5-bafb-4fa5-ac3f-21cdb57188a9?from=github-us-business) |
 | **Syngenta** | Crop Protection Sales, Intern | Omaha, NE<br><sub>Remote</sub> | Summer 2027<br><sub>4 months</sub> | Sep 14 | [Apply ↗](https://coawp.com/go/119ed6ed-f8ea-4ef4-beb1-865b58a5e4ea?from=github-us-business) |

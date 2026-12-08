@@ -2,7 +2,9 @@
 
 # US Business Internships 2027
 
-**606 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**605 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+
+Top cities: New York City, Chicago, San Jose, San Francisco and Atlanta. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -12,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 55 | 7 |
-| [Business Operations](#business-operations) | 301 | 59 |
+| [Business Operations](#business-operations) | 300 | 59 |
 | [Marketing & Communications](#marketing--communications) | 104 | 15 |
 | [Sales & Business Development](#sales--business-development) | 87 | 5 |
 | [Human Resources](#human-resources) | 59 | 9 |
@@ -85,7 +87,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>301 open roles</sub>
+<sub>300 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -207,7 +209,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Box Office, Intern | Harrison, NJ | Spring 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/7aece7e2-d07e-4f2b-bbf8-ccae2b373f35?from=github-us-business) |
 | ↳ | Event Operations, Intern | Harrison, NJ | Spring 2027 | Nov 23 | [Apply ↗](https://coawp.com/go/779edb89-14ad-4c28-9a1f-ca2ab8496366?from=github-us-business) |
 | ↳ | Academy Administration & Operations, Intern | Morristown, NJ | Spring 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/25fb4774-64bc-44be-9c39-8c0af34e9081?from=github-us-business) |
-| **Brookfield Properties** | Logistics, Intern | New York City, NY | Summer 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/0e9c8a88-25b4-4089-95ec-45ce753d1a55?from=github-us-business) |
 | **Cargill** | Operations Management – Grain Handling, Intern | Minneapolis, MN | Summer 2027<br><sub>3 months</sub> | Nov 22 | [Apply ↗](https://coawp.com/go/33a585fd-065e-4f8a-a7ca-0405371d979d?from=github-us-business) |
 | **Hubbell** | Marketing – Revenue Operations, Intern | Manchester, NH | Summer 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/b809777f-5bf8-417a-a62b-ae90c26468b7?from=github-us-business) |
 | **PCL Construction** | Procurement, Intern | Ventura, CA | Summer 2027 | Nov 22 | [Apply ↗](https://coawp.com/go/c65996b7-e7ec-456f-98a4-252f9a681cfa?from=github-us-business) |
@@ -670,6 +671,24 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
+## Questions
+
+### Where do these roles come from?
+
+From each employer's own job board, read every 2 hours. A role is added when the employer posts it and taken off when it closes, and Apply goes to the employer's own posting.
+
+### Internship or co-op?
+
+Both are here. A co-op is a work term taken as part of a school's co-op program; an internship usually isn't, and often runs one summer. Each role's Term column shows when it starts and how long it runs, where the posting says.
+
+### Can I use the data?
+
+Yes. Every role here is in [listings.json](listings.json), rewritten every 2 hours, under [CC BY 4.0](LICENSE): use it freely, with a link back to [coawp.com](https://coawp.com).
+
+### Who runs this list?
+
+[Jaskaran Shergill](https://github.com/jaskaran-shergill), who built [coawp.com](https://coawp.com/?utm_source=github&utm_medium=readme&utm_campaign=us-business). A role closed, wrong or missing? [Open an issue](https://github.com/coawp-com/US-Business-Internships-2027/issues/new/choose).
+
 ---
 
-<sub>Every role here is read from the employer's own job board by <a href="https://coawp.com/?utm_source=github&utm_medium=readme&utm_campaign=us-business">coawp.com</a>, and this page is rewritten every 2 hours. Apply takes you to the employer's own posting. Spotted a closed role or a mistake? <a href="https://github.com/coawp-com/US-Business-Internships-2027/issues/new/choose">Report it</a>. Building something? Every role is in <a href="listings.json">listings.json</a>, free to use with a link back to coawp.com.</sub>
+<sub>Rewritten by <a href="https://coawp.com/?utm_source=github&utm_medium=readme&utm_campaign=us-business">coawp.com</a> every 2 hours.</sub>

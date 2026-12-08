@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**589 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**588 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Jose, San Francisco and Atlanta. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 53 | 6 |
-| [Business Operations](#business-operations) | 290 | 50 |
+| [Business Operations](#business-operations) | 289 | 50 |
 | [Marketing & Communications](#marketing--communications) | 103 | 9 |
 | [Sales & Business Development](#sales--business-development) | 84 | 5 |
 | [Human Resources](#human-resources) | 59 | 7 |
@@ -85,7 +85,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>290 open roles</sub>
+<sub>289 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -225,7 +225,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Herc Rentals** | Customer Solutions, Intern | Bonita Springs, FL | — | Nov 19 | [Apply ↗](https://coawp.com/go/f46bebce-f93f-424c-b044-271aa366e310?from=github-us-business) |
 | **Schaeffler** | Demand and Supply Chain Management, Co-op | Fort Mill, SC | — | Nov 19 | [Apply ↗](https://coawp.com/go/7eb1821b-78a9-4b2c-939b-7894970b6fad?from=github-us-business) |
 | **Bosch** | Logistics Materials, Co-op | Florence, KY | Spring 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/7d7cd08a-4e48-448a-9361-4f72fb88885a?from=github-us-business) |
-| **MongoDB** | AI and People Transformation, Intern | New York City, NY | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/f75e7566-8338-4957-a185-0582b179b74b?from=github-us-business) |
 | **Cintas** | Intern | Romulus, MI | — | Nov 18 | [Apply ↗](https://coawp.com/go/8201014e-381b-42ef-8943-7152d88a4215?from=github-us-business) |
 | **S&P Global** | Fixed Income Pricing, Intern | New York City, NY | — | Nov 18 | [Apply ↗](https://coawp.com/go/609b03b7-5af3-4aa6-8334-b6b5fa496df2?from=github-us-business) |
 | **Westinghouse Electric** | Supply Chain & Procurement, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Nov 18 | [Apply ↗](https://coawp.com/go/dad0b729-a259-41c9-8aa7-25e86e6e06a3?from=github-us-business) |

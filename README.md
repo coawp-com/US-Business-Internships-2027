@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**552 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**554 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Jose, Atlanta and Dallas. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -16,8 +16,8 @@ If this list helps, star it so you can find it again and other students can find
 | [Consulting & Strategy](#consulting--strategy) | 39 | 6 |
 | [Business Operations](#business-operations) | 296 | 66 |
 | [Marketing & Communications](#marketing--communications) | 100 | 10 |
-| [Sales & Business Development](#sales--business-development) | 62 | 17 |
-| [Human Resources](#human-resources) | 55 | 9 |
+| [Sales & Business Development](#sales--business-development) | 63 | 18 |
+| [Human Resources](#human-resources) | 56 | 10 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
 
@@ -485,10 +485,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Sales & Business Development
 
-<sub>62 open roles</sub>
+<sub>63 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Hubbell** | Sales, Intern | Columbia, SC | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/6a29365f-3074-422b-bb15-893f56813fde?from=github-us-business) |
 | **Grainger Canada** | Inside Sales, Intern | Tempe, AZ | — | Dec 7 | [Apply ↗](https://coawp.com/go/a704fa7a-bfb5-4fcb-80c5-67da8c98b22f?from=github-us-business) |
 | ↳ | Inside Sales, Intern | San Antonio, TX | — | Dec 7 | [Apply ↗](https://coawp.com/go/b4c559a2-c438-4b11-94da-92cbe3de80d1?from=github-us-business) |
 | ↳ | On-Campus Sales, Intern | Madison, WI | — | Dec 7 | [Apply ↗](https://coawp.com/go/0dd5be6d-ca32-4679-9a84-c00886d8bf49?from=github-us-business) |
@@ -556,11 +557,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Human Resources
 
-<sub>55 open roles</sub>
+<sub>56 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Bosch** | HR, Intern | Farmington Hills, MI<br><sub>Hybrid</sub> | Winter 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/abbec84c-655d-4475-90af-48a98c61abd2?from=github-us-business) |
+| ↳ | HR Service, Intern | Farmington Hills, MI | 12 months | Dec 9 | [Apply ↗](https://coawp.com/go/75174d14-80bb-4d47-9c4d-688b2ebcb47b?from=github-us-business) |
 | **AMETEK** | Human Resources, Intern | Woodstock, NY | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/de5edf0a-b96f-4e33-bc8e-70354dc0f816?from=github-us-business) |
 | **BMW Group (BMW Canada)** | Compensation & Benefits, Intern | Greer, SC | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/ea3f1bb3-d87e-40e4-86f8-6c015a6dd108?from=github-us-business) |
 | **JPMorgan Chase** | Program Manager – Early Careers Program Management, Intern | Jersey City, NJ<br>Plano, TX<br><sub>+1 more</sub> | — | Dec 7 | [Apply ↗](https://coawp.com/go/e0625ba4-ff34-4903-8ea8-0ec731b0cf33?from=github-us-business) |

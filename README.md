@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**550 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**551 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Jose, Dallas and Atlanta. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,20 +13,21 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 40 | 7 |
+| [Consulting & Strategy](#consulting--strategy) | 41 | 8 |
 | [Business Operations](#business-operations) | 295 | 75 |
 | [Marketing & Communications](#marketing--communications) | 101 | 12 |
-| [Sales & Business Development](#sales--business-development) | 60 | 17 |
-| [Human Resources](#human-resources) | 54 | 11 |
+| [Sales & Business Development](#sales--business-development) | 61 | 18 |
+| [Human Resources](#human-resources) | 53 | 11 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
 
 ## Consulting & Strategy
 
-<sub>40 open roles</sub>
+<sub>41 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **OpusClip** | Chief of Staff, Intern | Mountain View, CA | — | Dec 9 | [Apply ↗](https://coawp.com/go/c156b285-f223-4cab-b7f9-a6808243a01f?from=github-us-business) |
 | **Cargill** | Corporate Strategy Associate, Intern | Wayzata, MN | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/c292e177-50b7-4c00-b2ce-7721b31ff285?from=github-us-business) |
 | **Nestlé Canada** | Nespresso Sustainability, Intern | New York City, NY | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/853248c1-66cd-4db6-902b-bdb6e4ee1378?from=github-us-business) |
 | **WTW** | Health and Benefits, Intern | Detroit, MI<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/0a45f295-999e-400b-8790-3745d771653f?from=github-us-business) |
@@ -486,10 +487,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Sales & Business Development
 
-<sub>60 open roles</sub>
+<sub>61 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **CaptiveAire** | Technical Sales, Intern | Eagan, MN | — | Dec 9 | [Apply ↗](https://coawp.com/go/2c79903d-b5fa-4110-9593-064d58878c1d?from=github-us-business) |
 | **Hubbell** | Sales, Intern | Columbia, SC | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/6a29365f-3074-422b-bb15-893f56813fde?from=github-us-business) |
 | **Grainger Canada** | Inside Sales, Intern | Tempe, AZ | — | Dec 7 | [Apply ↗](https://coawp.com/go/a704fa7a-bfb5-4fcb-80c5-67da8c98b22f?from=github-us-business) |
 | ↳ | Inside Sales, Intern | San Antonio, TX | — | Dec 7 | [Apply ↗](https://coawp.com/go/b4c559a2-c438-4b11-94da-92cbe3de80d1?from=github-us-business) |
@@ -555,7 +557,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Human Resources
 
-<sub>54 open roles</sub>
+<sub>53 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -605,7 +607,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Robinhood** | People Partner, Intern | New York City, NY | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/3d24fe4b-9f45-40c6-be00-0205c89f3282?from=github-us-business) |
 | **Rocket Lab** | People & Culture, Intern | Long Beach, CA | Summer 2027 | Sep 11 | [Apply ↗](https://coawp.com/go/f180e960-bc99-405a-984d-e7fcb6c68953?from=github-us-business) |
 | **Astera Labs** | Compensation and Benefits Analyst, Intern | San Jose, CA | — | Sep 9 | [Apply ↗](https://coawp.com/go/f11e27f7-59e9-48e3-8782-72ce070b9014?from=github-us-business) |
-| ↳ | Recruiting Program Management, Intern | San Jose, CA | — | Sep 9 | [Apply ↗](https://coawp.com/go/48165d67-c6dd-4fd7-bb84-97e34b2d85f4?from=github-us-business) |
 | ↳ | Recruiting Sourcing, Intern | San Jose, CA | — | Sep 9 | [Apply ↗](https://coawp.com/go/97ded6ca-7b81-4f2c-bd27-f66730ff5285?from=github-us-business) |
 | ↳ | HR Operations, Intern | San Jose, CA | — | Sep 9 | [Apply ↗](https://coawp.com/go/f9ec4ff4-a2b5-4bdf-b425-7bb1bdc57465?from=github-us-business) |
 | ↳ | Talent Management, Intern | San Jose, CA | — | Sep 9 | [Apply ↗](https://coawp.com/go/221b181b-39d9-4c80-889f-1a5040d15703?from=github-us-business) |

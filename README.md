@@ -14,8 +14,8 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 49 | 10 |
-| [Business Operations](#business-operations) | 315 | 65 |
-| [Marketing & Communications](#marketing--communications) | 111 | 16 |
+| [Business Operations](#business-operations) | 314 | 64 |
+| [Marketing & Communications](#marketing--communications) | 112 | 17 |
 | [Sales & Business Development](#sales--business-development) | 126 | 21 |
 | [Human Resources](#human-resources) | 52 | 10 |
 
@@ -81,7 +81,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>315 open roles</sub>
+<sub>314 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -134,7 +134,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Manufacturing Systems & Strategic Volume Planning, Intern | Spartanburg, SC | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/4fa70f32-e1aa-4745-9af7-7b98d3fa7a0c?from=github-us-business) |
 | ↳ | Material Control Overseas, Intern | Spartanburg, SC | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/71b5daa6-d6f1-4bc0-9cf6-a92a04104a62?from=github-us-business) |
 | ↳ | Overseas Packaging Plant, Intern | Greer, SC | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/5fc53d39-b5f5-453f-bf43-a919ae07c919?from=github-us-business) |
-| ↳ | Packaging Planning, Intern | Spartanburg, SC | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/85eec440-e482-44ef-b7ef-f7326daab7fd?from=github-us-business) |
 | **Cintas** | First Aid and Safety, Intern | Pasadena, TX | — | Dec 6 | [Apply ↗](https://coawp.com/go/51c1898f-8818-4206-a2d5-006d2bb6d415?from=github-us-business) |
 | ↳ | Intern | Montgomery, AL | — | Dec 6 | [Apply ↗](https://coawp.com/go/4b38210e-b1f0-44c6-bbdd-195def6597de?from=github-us-business) |
 | ↳ | Intern | Madison, WI | — | Dec 6 | [Apply ↗](https://coawp.com/go/c1b6ecbd-7200-4067-b8e2-a636328c74ae?from=github-us-business) |
@@ -405,10 +404,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>111 open roles</sub>
+<sub>112 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Ipsos** | Market Research, Intern | New York City, NY<br>Cincinnati, OH<br><sub>Hybrid, +4 more</sub> | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/3f53ed51-78be-4dee-aed3-02d031cfd8ad?from=github-us-business) |
 | **Planet** | Content Marketing – Customer Storytelling, Intern | San Francisco, CA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/c2c3c442-64c4-44a5-a3c1-b12eafff56ec?from=github-us-business) |
 | **Red Bull** | Marketeer, Student | New Orleans, LA | — | Dec 10 | [Apply ↗](https://coawp.com/go/0b60dcc1-4b7d-45e5-a92b-fed21d7549a0?from=github-us-business) |
 | ↳ | Marketeer, Student | Fort Collins, CO | — | Dec 10 | [Apply ↗](https://coawp.com/go/9a99bfdd-fc9c-453d-8eb1-e5d3375e4412?from=github-us-business) |

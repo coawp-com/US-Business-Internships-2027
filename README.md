@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**597 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**604 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Jose, Dallas and Atlanta. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,8 +13,8 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 43 | 9 |
-| [Business Operations](#business-operations) | 292 | 56 |
+| [Consulting & Strategy](#consulting--strategy) | 44 | 9 |
+| [Business Operations](#business-operations) | 298 | 61 |
 | [Marketing & Communications](#marketing--communications) | 102 | 16 |
 | [Sales & Business Development](#sales--business-development) | 110 | 20 |
 | [Human Resources](#human-resources) | 50 | 10 |
@@ -23,7 +23,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Consulting & Strategy
 
-<sub>43 open roles</sub>
+<sub>44 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -57,6 +57,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Eli Lilly Canada** | MBA ARDLP, Intern | Indianapolis, IN | — | Nov 12 | [Apply ↗](https://coawp.com/go/8729fa9f-ad5d-4183-86a5-3493ef4dab1a?from=github-us-business) |
 | **SharkNinja** | Geo Expansion, Co-op | Needham, MA | 6 months | Nov 10 | [Apply ↗](https://coawp.com/go/3e1cf83b-68fd-49d9-8437-972f7200381e?from=github-us-business) |
 | **Celonis** | Value Engineering – AI & Management Consulting, Intern | Raleigh, NC | 3 months | Nov 10 | [Apply ↗](https://coawp.com/go/578c6eaa-ddb0-4fb8-ab86-a3bd5910ea90?from=github-us-business) |
+| **Andersen Corporation** | Strategic Pricing, Intern | Cottage Grove, MN | — | Nov 5 | [Apply ↗](https://coawp.com/go/7086ae89-0671-4c2a-8f76-7d6de69d98a6?from=github-us-business) |
 | **InterDigital** | Corporate Development, Intern | Conshohocken, PA | — | Nov 2 | [Apply ↗](https://coawp.com/go/938f75e3-f662-4477-b95a-0c0df61752e0?from=github-us-business) |
 | **Ericsson** | Strategy Analyst, Intern | Plano, TX<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Nov 2 | [Apply ↗](https://coawp.com/go/8a3620df-3bb5-4479-b83d-d9dced88d398?from=github-us-business) |
 | **Honeywell** | Building Automation Strategy and M&A Manager, Intern | Atlanta, GA | Summer 2027 | Oct 28 | [Apply ↗](https://coawp.com/go/cfee8eaa-f2b7-4c63-be51-5b49d3181bee?from=github-us-business) |
@@ -75,7 +76,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>292 open roles</sub>
+<sub>298 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -85,6 +86,9 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Intern | Phoenix, AZ | — | Dec 9 | [Apply ↗](https://coawp.com/go/db949fe7-5ea5-4005-be8d-b6efb3931616?from=github-us-business) |
 | **Hatch** | Procurement, Intern | Houston, TX | — | Dec 9 | [Apply ↗](https://coawp.com/go/78e18814-b5e0-415f-9403-9357d3215398?from=github-us-business) |
 | ↳ | Procurement, Intern | Pittsburgh, PA | — | Dec 9 | [Apply ↗](https://coawp.com/go/7623be18-c328-43d8-8d9a-3e4813c82a50?from=github-us-business) |
+| **Menasha Corporation** | Logistics, Intern | Neenah, WI<br>United States<br><sub>Hybrid</sub> | Summer 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/5e379097-f27f-4902-8eaf-949b8fc882f7?from=github-us-business) |
+| ↳ | Operation, Intern | Alsip, IL | — | Dec 9 | [Apply ↗](https://coawp.com/go/962557c4-f977-423f-a29f-3b890cdced7e?from=github-us-business) |
+| ↳ | Purchasing, Intern | Neenah, WI | — | Dec 9 | [Apply ↗](https://coawp.com/go/3de0643f-e468-4a5a-8a76-1b7bea7eb8de?from=github-us-business) |
 | **Trane Technologies** | Operational Excellence, Intern | Vidalia, GA | — | Dec 9 | [Apply ↗](https://coawp.com/go/3be6c10d-86c1-46b3-b1b3-3fd7c4b4ec28?from=github-us-business) |
 | ↳ | Operations, Intern | Vidalia, GA | — | Dec 9 | [Apply ↗](https://coawp.com/go/ae19a095-5fd0-41e3-a98e-f0dd26e2287e?from=github-us-business) |
 | **Westinghouse Electric** | Supply Chain Engineering, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/d01b6c90-1473-4831-a208-9107207b79d0?from=github-us-business) |
@@ -97,6 +101,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Intern | Coppell, TX | — | Dec 8 | [Apply ↗](https://coawp.com/go/2ba0a301-429b-4dea-80c8-73079945cfcc?from=github-us-business) |
 | ↳ | Intern | Bessemer, AL | — | Dec 8 | [Apply ↗](https://coawp.com/go/92bafdc1-fd1b-4510-97f8-8d1313cf2c2c?from=github-us-business) |
 | **Herc Rentals** | Logistics, Intern | Bonita Springs, FL | — | Dec 8 | [Apply ↗](https://coawp.com/go/8745df3b-6a1c-4d49-832a-7174c53cced3?from=github-us-business) |
+| **Menasha Corporation** | Operations Management, Intern | Neenah, WI | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/58e0defb-9c2b-4f62-8239-35b042f5999d?from=github-us-business) |
+| ↳ | Operations Management, Intern | Edison, NJ | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/c18137f3-06de-4757-99b4-609f0f70018b?from=github-us-business) |
 | **Planet** | Inventory and Procurement Operations, Intern | San Francisco, CA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/0aae29fd-2602-4525-94fb-f6792093c948?from=github-us-business) |
 | **Veolia** | Territory Support – Water Technologies, Intern | Dallas, TX | — | Dec 8 | [Apply ↗](https://coawp.com/go/21e59eac-4031-4bb6-84eb-81b94e116cbb?from=github-us-business) |
 | **Bosch** | Logistics and Supply Chain, Intern | Fort Lauderdale, FL | — | Dec 8 | [Apply ↗](https://coawp.com/go/00527975-0577-4b71-9eca-234ed1a8c699?from=github-us-business) |
@@ -365,6 +371,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Supply Chain, Intern | United States | Summer 2027 | Aug 28 | [Apply ↗](https://coawp.com/go/98edb07f-9967-4579-8fa3-1e883f23cbdb?from=github-us-business) |
 | **Bombardier** | Continuous Improvement, Co-op | Red Oak, TX | — | Aug 27 | [Apply ↗](https://coawp.com/go/293530f8-9452-405c-a678-6474d4479ede?from=github-us-business) |
 | **Honeywell Aerospace** | University Relations Development Program – Supply Chain, Intern | Phoenix, AZ | Summer 2027<br><sub>3 months</sub> | Aug 27 | [Apply ↗](https://coawp.com/go/6e149a7e-2431-4715-8f45-cbd1b8d7e893?from=github-us-business) |
+| **Andersen Corporation** | Supply Chain, Intern | Bayport, MN | — | Aug 26 | [Apply ↗](https://coawp.com/go/97647295-8a8c-444a-ac13-940213810fb3?from=github-us-business) |
 | **Honeywell** | Building Automation Supply Chain Development Program, Intern | United States | Summer 2027<br><sub>3 months</sub> | Aug 26 | [Apply ↗](https://coawp.com/go/284fdcc3-8efa-4731-90f9-2f972577b82a?from=github-us-business) |
 | ↳ | Supply Chain, Intern | United States | Summer 2027 | Aug 25 | [Apply ↗](https://coawp.com/go/1a48a2c7-681c-4a1e-be5f-c303cf40373a?from=github-us-business) |
 | ↳ | Supply Chain, Intern | United States | Summer 2027 | Aug 25 | [Apply ↗](https://coawp.com/go/42aee451-bf9c-4382-a1d1-4009fcc8eb06?from=github-us-business) |

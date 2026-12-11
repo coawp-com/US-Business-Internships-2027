@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 43 | 9 |
-| [Business Operations](#business-operations) | 292 | 66 |
+| [Business Operations](#business-operations) | 292 | 56 |
 | [Marketing & Communications](#marketing--communications) | 102 | 16 |
 | [Sales & Business Development](#sales--business-development) | 110 | 20 |
 | [Human Resources](#human-resources) | 50 | 10 |

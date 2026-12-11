@@ -2,9 +2,9 @@
 
 # US Business Internships 2027
 
-**593 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**597 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: New York City, Chicago, San Jose, Dallas and Atlanta. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: New York City, Chicago, San Jose, Dallas and Atlanta. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -14,9 +14,9 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 43 | 9 |
-| [Business Operations](#business-operations) | 289 | 64 |
+| [Business Operations](#business-operations) | 292 | 66 |
 | [Marketing & Communications](#marketing--communications) | 102 | 16 |
-| [Sales & Business Development](#sales--business-development) | 109 | 19 |
+| [Sales & Business Development](#sales--business-development) | 110 | 20 |
 | [Human Resources](#human-resources) | 50 | 10 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
@@ -75,7 +75,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>289 open roles</sub>
+<sub>292 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -85,6 +85,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Intern | Phoenix, AZ | — | Dec 9 | [Apply ↗](https://coawp.com/go/db949fe7-5ea5-4005-be8d-b6efb3931616?from=github-us-business) |
 | **Hatch** | Procurement, Intern | Houston, TX | — | Dec 9 | [Apply ↗](https://coawp.com/go/78e18814-b5e0-415f-9403-9357d3215398?from=github-us-business) |
 | ↳ | Procurement, Intern | Pittsburgh, PA | — | Dec 9 | [Apply ↗](https://coawp.com/go/7623be18-c328-43d8-8d9a-3e4813c82a50?from=github-us-business) |
+| **Trane Technologies** | Operational Excellence, Intern | Vidalia, GA | — | Dec 9 | [Apply ↗](https://coawp.com/go/3be6c10d-86c1-46b3-b1b3-3fd7c4b4ec28?from=github-us-business) |
+| ↳ | Operations, Intern | Vidalia, GA | — | Dec 9 | [Apply ↗](https://coawp.com/go/ae19a095-5fd0-41e3-a98e-f0dd26e2287e?from=github-us-business) |
 | **Westinghouse Electric** | Supply Chain Engineering, Intern | Cranberry Township, PA | Summer 2027<br><sub>4 months</sub> | Dec 9 | [Apply ↗](https://coawp.com/go/d01b6c90-1473-4831-a208-9107207b79d0?from=github-us-business) |
 | **Howmet Aerospace** | Continuous Improvement, Intern | Rochester, NY | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/5aa3ac33-7a9d-443d-964a-e076c7de2fb6?from=github-us-business) |
 | **Fleetway** | Woodlands – Forestry, Intern | Fort Kent, ME<br>Maine | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/e76a1f27-254e-4a4b-8b67-4b341e36fdc1?from=github-us-business) |
@@ -339,6 +341,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Watts Water Technologies** | Amazon & E-Commerce Marketplace, Intern | North Andover, MA<br><sub>Remote</sub> | Summer 2027 | Sep 23 | [Apply ↗](https://coawp.com/go/ef42cd39-760f-4d26-b943-3364380c17a1?from=github-us-business) |
 | ↳ | Supply Chain & Logistics, Intern | Fort Myers, FL | Summer 2027 | Sep 23 | [Apply ↗](https://coawp.com/go/7ae56d70-5997-4b61-b0b3-38a8377828f3?from=github-us-business) |
 | **Bombardier** | Hazardous Materials & Export Compliance, Intern | Des Plaines, IL | — | Sep 21 | [Apply ↗](https://coawp.com/go/0f43d458-6232-4dd9-808d-273efa3338b7?from=github-us-business) |
+| **Menasha Corporation** | Application & Design Integration, Intern | Northwood, OH<br>Mentor, OH | Spring 2027<br><sub>7 months</sub> | Sep 20 | [Apply ↗](https://coawp.com/go/02336877-d627-46cf-9180-eb859306dc99?from=github-us-business) |
 | **Rocket Lab** | Supply Chain, Intern | Long Beach, CA | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/18f23073-4d9d-424a-80c7-1b38c8d63b20?from=github-us-business) |
 | ↳ | Supply Chain, Intern | Tucson, AZ | Spring 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/f3dd8471-6c21-45ed-9600-a9b3aac8df40?from=github-us-business) |
 | ↳ | Supply Chain, Intern | Middle River, MD | Summer 2027 | Sep 17 | [Apply ↗](https://coawp.com/go/6afff53f-7213-4b72-b246-669a78948b4f?from=github-us-business) |
@@ -484,7 +487,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Sales & Business Development
 
-<sub>109 open roles</sub>
+<sub>110 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -504,6 +507,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | On-Campus Sales, Intern | Pittsburgh, PA | — | Dec 7 | [Apply ↗](https://coawp.com/go/6eedc978-bbc8-4e23-a550-8d9f220c20db?from=github-us-business) |
 | ↳ | On-Campus Sales, Intern | Champaign, IL | — | Dec 7 | [Apply ↗](https://coawp.com/go/c077b587-70bb-402e-862d-57d016337a37?from=github-us-business) |
 | **Nestlé Canada** | Nespresso B2B Commercial Development, Intern | New York City, NY | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/29e19717-2df9-4c41-884f-c6b306a5da11?from=github-us-business) |
+| **Trane Technologies** | Technical Sales – Services, Intern | Pensacola, FL | Summer 2027<br><sub>3 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/2f0f93cc-c462-4d86-ac7d-d2fae1913560?from=github-us-business) |
 | **Dell** | OEM Solutions Sales Engineering Undergraduate, Intern | Texas | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/8bb01795-ba77-4675-9375-b8176a040da0?from=github-us-business) |
 | **Herc Rentals** | ProSales Associate, Intern | Janesville, WI | — | Dec 6 | [Apply ↗](https://coawp.com/go/51b77b9d-b87c-4663-bd09-65cad339b2f8?from=github-us-business) |
 | **SKF** | Customer Engagement, Intern | Blue Bell, PA | — | Dec 6 | [Apply ↗](https://coawp.com/go/9c7e03ee-7b40-4514-880f-dc2c72b8db6b?from=github-us-business) |

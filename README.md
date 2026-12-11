@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**652 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**653 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, San Jose, Chicago, Houston and Dallas. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 49 | 10 |
-| [Business Operations](#business-operations) | 314 | 64 |
+| [Business Operations](#business-operations) | 315 | 65 |
 | [Marketing & Communications](#marketing--communications) | 111 | 16 |
 | [Sales & Business Development](#sales--business-development) | 126 | 21 |
 | [Human Resources](#human-resources) | 52 | 10 |
@@ -81,10 +81,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>314 open roles</sub>
+<sub>315 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Samuel, Son & Co.** | Manufacturing Operations & Analytics, Intern | Birmingham, AL | — | Dec 11 | [Apply ↗](https://coawp.com/go/7118ab0b-a419-46c3-ae2d-135f6effef63?from=github-us-business) |
 | **Cintas** | Intern | Lenexa, KS | — | Dec 10 | [Apply ↗](https://coawp.com/go/1dbf32fd-362c-4a1c-80e5-3f1b2201f196?from=github-us-business) |
 | ↳ | Intern | Kailua, HI | — | Dec 10 | [Apply ↗](https://coawp.com/go/8023e267-f936-4c95-9419-932e280e5985?from=github-us-business) |
 | **Rexel** | 2027 Summer Intern (Starting May 2027) | Denver, CO | Summer 2027<br><sub>4 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/67345df4-2c82-43af-ab20-4b9766d35b02?from=github-us-business) |

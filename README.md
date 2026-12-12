@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**658 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**659 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, San Jose, Chicago, Houston and Dallas. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,8 +14,8 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 50 | 11 |
-| [Business Operations](#business-operations) | 318 | 71 |
-| [Marketing & Communications](#marketing--communications) | 113 | 19 |
+| [Business Operations](#business-operations) | 318 | 72 |
+| [Marketing & Communications](#marketing--communications) | 114 | 20 |
 | [Sales & Business Development](#sales--business-development) | 125 | 20 |
 | [Human Resources](#human-resources) | 52 | 11 |
 
@@ -96,6 +96,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Cintas** | Intern | Lenexa, KS | — | Dec 10 | [Apply ↗](https://coawp.com/go/1dbf32fd-362c-4a1c-80e5-3f1b2201f196?from=github-us-business) |
 | ↳ | Intern | Kailua, HI | — | Dec 10 | [Apply ↗](https://coawp.com/go/8023e267-f936-4c95-9419-932e280e5985?from=github-us-business) |
 | ↳ | Intern | Central Islip, NY | — | Dec 10 | [Apply ↗](https://coawp.com/go/e2a7bae4-3c67-4731-a202-2ca6d091c3c4?from=github-us-business) |
+| ↳ | Intern | Huntington, WV | — | Dec 10 | [Apply ↗](https://coawp.com/go/2a7dad2a-b497-4252-8ec1-7f7622324e28?from=github-us-business) |
 | **Rexel** | 2027 Summer Intern (Starting May 2027) | Denver, CO | Summer 2027<br><sub>4 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/67345df4-2c82-43af-ab20-4b9766d35b02?from=github-us-business) |
 | **Stifel** | Branch, Intern | Garden City, NY | — | Dec 10 | [Apply ↗](https://coawp.com/go/5558d48e-b666-4b7c-964d-e94f2ac20419?from=github-us-business) |
 | **Cintas** | Intern | Burbank, CA | — | Dec 9 | [Apply ↗](https://coawp.com/go/96bba2b7-a212-4fab-ba2d-ab5df0ddd941?from=github-us-business) |
@@ -360,8 +361,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **HPE** | HPC/​AI Systems Service Process Improvement Engineer, Intern | Illinois | — | Oct 11 | [Apply ↗](https://coawp.com/go/64d75537-a094-45fa-ae78-f5cd277c01b8?from=github-us-business) |
 | **Rocket Lab** | Supply Chain, Intern | Long Beach, CA | — | Oct 5 | [Apply ↗](https://coawp.com/go/63b8009a-6663-4402-8362-f8c042e120d3?from=github-us-business) |
 | **HPE** | People Care HR AI Agent – Process Improvement, Intern | Spring, TX | — | Oct 3 | [Apply ↗](https://coawp.com/go/208a1328-4210-49dc-8225-975b20954657?from=github-us-business) |
-| **Rocket Lab** | Government Operations, Intern | Littleton, CO | Summer 2027 | Oct 2 | [Apply ↗](https://coawp.com/go/48cc41cb-ed07-43f3-a164-533d8642e8a8?from=github-us-business) |
-| ↳ | Government Operations, Intern | Washington, DC | Summer 2027 | Oct 2 | [Apply ↗](https://coawp.com/go/3f10afa9-5d64-4aca-954e-c02d10b3f06e?from=github-us-business) |
+| **Rocket Lab** | Government Operations, Intern | Washington, DC | Summer 2027 | Oct 2 | [Apply ↗](https://coawp.com/go/3f10afa9-5d64-4aca-954e-c02d10b3f06e?from=github-us-business) |
 | **Bosch** | Technical Functions/​Maintenance, Co-op | Florence, KY | Spring 2027 | Oct 2 | [Apply ↗](https://coawp.com/go/fe469411-dc23-443a-a2c5-549fb0d0ee1a?from=github-us-business) |
 | **Zekelman Industries (Atlas Tube)** | Quality Systems & Assurance, Intern | Chandler, AZ<br>Killeen, TX<br><sub>+2 more</sub> | Summer 2027 | Sep 30 | [Apply ↗](https://coawp.com/go/66cd2f44-3736-4bba-860c-8f4f794dd097?from=github-us-business) |
 | ↳ | Supply Chain, Intern | Farrell, PA | Summer 2027 | Sep 30 | [Apply ↗](https://coawp.com/go/565e8290-ccda-40c9-96c0-73e0b79824d9?from=github-us-business) |
@@ -409,10 +409,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>113 open roles</sub>
+<sub>114 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Hologic** | IT Project Communications & AI Video, Intern | United States | — | Dec 11 | [Apply ↗](https://coawp.com/go/9a2edeee-e451-43b1-bf94-a46b9a651928?from=github-us-business) |
 | **SharkNinja** | Social Content Studio, Co-op | New York City, NY | Spring 2027<br><sub>6 months</sub> | Dec 11 | [Apply ↗](https://coawp.com/go/0a2b4ce8-c88e-40c6-b6d9-344ca38dc35f?from=github-us-business) |
 | **Ipsos** | Market Research, Intern | New York City, NY<br>Cincinnati, OH<br><sub>Hybrid, +4 more</sub> | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/3f53ed51-78be-4dee-aed3-02d031cfd8ad?from=github-us-business) |
 | **Charles River Laboratories** | Marketing Operations and Excellence, Intern | Wilmington, MA | Summer 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/233130b2-4d0f-4b0f-8455-100050a7c34b?from=github-us-business) |

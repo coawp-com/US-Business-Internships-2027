@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 51 | 11 |
-| [Business Operations](#business-operations) | 322 | 64 |
+| [Business Operations](#business-operations) | 322 | 65 |
 | [Marketing & Communications](#marketing--communications) | 118 | 21 |
 | [Sales & Business Development](#sales--business-development) | 125 | 19 |
 | [Human Resources](#human-resources) | 52 | 11 |
@@ -123,6 +123,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Intern | Coppell, TX | — | Dec 8 | [Apply ↗](https://coawp.com/go/2ba0a301-429b-4dea-80c8-73079945cfcc?from=github-us-business) |
 | ↳ | Intern | Bessemer, AL | — | Dec 8 | [Apply ↗](https://coawp.com/go/92bafdc1-fd1b-4510-97f8-8d1313cf2c2c?from=github-us-business) |
 | **Herc Rentals** | Logistics, Intern | Bonita Springs, FL | — | Dec 8 | [Apply ↗](https://coawp.com/go/8745df3b-6a1c-4d49-832a-7174c53cced3?from=github-us-business) |
+| **Marvell** | Legal AI Enablement, Intern | Santa Clara, CA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/871cad42-fb00-4759-acd2-d3db6df48da8?from=github-us-business) |
 | **Menasha Corporation** | Operations Management, Intern | Neenah, WI | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/58e0defb-9c2b-4f62-8239-35b042f5999d?from=github-us-business) |
 | ↳ | Operations Management, Intern | Edison, NJ | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/c18137f3-06de-4757-99b4-609f0f70018b?from=github-us-business) |
 | **Planet** | Inventory and Procurement Operations, Intern | San Francisco, CA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/0aae29fd-2602-4525-94fb-f6792093c948?from=github-us-business) |
@@ -295,7 +296,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Intern | Strongsville, OH | — | Nov 16 | [Apply ↗](https://coawp.com/go/3db88fea-af04-43e6-9b88-6c3ad52282f6?from=github-us-business) |
 | ↳ | , Intern | Bedford, VA | — | Nov 15 | [Apply ↗](https://coawp.com/go/4f0cbda2-91ab-4993-a09d-d04cc1e7c0a2?from=github-us-business) |
 | ↳ | Intern | Oklahoma City, OK | — | Nov 15 | [Apply ↗](https://coawp.com/go/6dcf9bac-8eec-4c54-89fc-e2ee80937990?from=github-us-business) |
-| ↳ | First Aid & Safety, Intern | Auburn, WA | — | Nov 14 | [Apply ↗](https://coawp.com/go/1974aa7b-01ce-4729-9c50-ea2203b0d901?from=github-us-business) |
 | **Hubbell** | Operations – Sourcing, Intern | Greenville, SC | Summer 2027 | Nov 14 | [Apply ↗](https://coawp.com/go/aba0b15d-8138-46e2-b004-659cc8931484?from=github-us-business) |
 | **Cintas** | Intern | Tacoma, WA | — | Nov 13 | [Apply ↗](https://coawp.com/go/c7a6bae6-e335-49cf-b8e2-adac3685437c?from=github-us-business) |
 | ↳ | Intern | Paramount, CA | — | Nov 13 | [Apply ↗](https://coawp.com/go/3cbab587-a869-4aa0-86ef-33fcd5c6a3f7?from=github-us-business) |

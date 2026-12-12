@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**675 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**677 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Jose, Houston and Dallas. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 53 | 11 |
-| [Business Operations](#business-operations) | 325 | 66 |
+| [Business Operations](#business-operations) | 327 | 66 |
 | [Marketing & Communications](#marketing--communications) | 117 | 21 |
 | [Sales & Business Development](#sales--business-development) | 127 | 19 |
 | [Human Resources](#human-resources) | 53 | 11 |
@@ -85,7 +85,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>325 open roles</sub>
+<sub>327 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -318,6 +318,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **ICF** | Program Operations, Intern | Albany, NY<br>New York City, NY<br><sub>+1 more</sub> | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/dcaba242-3c98-499e-a41e-716bc0636efe?from=github-us-business) |
 | **Expeditors** | Senior, Intern | Charlotte, NC | — | Nov 9 | [Apply ↗](https://coawp.com/go/ab75758d-b467-49c6-8156-a63b0d9d46fa?from=github-us-business) |
 | **Zoetis** | Global Customer Experience, Intern | Parsippany, NJ | — | Nov 8 | [Apply ↗](https://coawp.com/go/43bffb6d-e661-4ab2-bcad-dc94b7c268a3?from=github-us-business) |
+| **Walmart** | Field Supply Chain – Area Manager Corporate, Intern | United States | Summer 2027 | Nov 6 | [Apply ↗](https://coawp.com/go/f94f4599-4742-4d54-b9f4-4485283bbf21?from=github-us-business) |
 | **Pinterest** | Strategy & Operations, Intern | San Francisco, CA<br><sub>Remote</sub> | Summer 2027 | Nov 6 | [Apply ↗](https://coawp.com/go/ac187532-9fe2-4ebf-9f30-85e17afd2cf1?from=github-us-business) |
 | **Chubb** | Customer Experience and Delivery, Intern | Portland, ME | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/b55ffe8f-2ab0-432a-aac6-6a7ad79e5c19?from=github-us-business) |
 | **NBCUniversal** | Programming, Intern | San Francisco, CA<br><sub>Hybrid</sub> | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/bbbc36af-f315-44bc-be3d-0eeb209ee5ee?from=github-us-business) |
@@ -332,6 +333,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **HPE** | Global Workplace Program, Intern | Spring, TX | — | Nov 2 | [Apply ↗](https://coawp.com/go/e0a9c452-2b65-49cd-9114-3fbc83827399?from=github-us-business) |
 | **Rexel** | High School, Co-op | East Providence, RI | — | Nov 2 | [Apply ↗](https://coawp.com/go/fc3bb8dc-5462-4ce7-bc44-d952727e71da?from=github-us-business) |
 | **Howmet Aerospace** | Procurement, Intern | Hampton, VA | Summer 2027<br><sub>3 months</sub> | Nov 1 | [Apply ↗](https://coawp.com/go/e30ee83c-4657-49f1-abfa-009b23bb9f32?from=github-us-business) |
+| **Walmart** | Area Manager – Fleet Transportation Corporate, Intern | Bentonville, AR<br>United States | Summer 2027 | Nov 1 | [Apply ↗](https://coawp.com/go/eb6055c6-ff8e-43be-9928-19239cbd5d12?from=github-us-business) |
 | **Schaeffler** | Business, Co-op | Wooster, OH | Spring 2027 | Oct 31 | [Apply ↗](https://coawp.com/go/72d685a4-e7bf-44cf-b2fc-8a18a31faf95?from=github-us-business) |
 | ↳ | Business, Co-op | Wooster, OH | Summer 2027 | Oct 31 | [Apply ↗](https://coawp.com/go/e5ee9689-d4cc-462a-808f-dd9b3d3513a9?from=github-us-business) |
 | **Bosch** | Logistics/​Supply Chain, Intern | Grand Rapids, MI | — | Oct 30 | [Apply ↗](https://coawp.com/go/e3122b3a-c148-482c-b890-e60d30b095a7?from=github-us-business) |

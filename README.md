@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**660 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**661 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, San Jose, Chicago, Houston and Dallas. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 50 | 11 |
-| [Business Operations](#business-operations) | 318 | 73 |
+| [Business Operations](#business-operations) | 319 | 74 |
 | [Marketing & Communications](#marketing--communications) | 115 | 21 |
 | [Sales & Business Development](#sales--business-development) | 125 | 20 |
 | [Human Resources](#human-resources) | 52 | 11 |
@@ -82,7 +82,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>318 open roles</sub>
+<sub>319 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -96,6 +96,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Cintas** | Intern | Lenexa, KS | — | Dec 10 | [Apply ↗](https://coawp.com/go/1dbf32fd-362c-4a1c-80e5-3f1b2201f196?from=github-us-business) |
 | ↳ | Intern | Kailua, HI | — | Dec 10 | [Apply ↗](https://coawp.com/go/8023e267-f936-4c95-9419-932e280e5985?from=github-us-business) |
 | ↳ | Intern | Central Islip, NY | — | Dec 10 | [Apply ↗](https://coawp.com/go/e2a7bae4-3c67-4731-a202-2ca6d091c3c4?from=github-us-business) |
+| ↳ | Intern | Ladson, SC | — | Dec 10 | [Apply ↗](https://coawp.com/go/cfa0917d-0921-420d-bdf6-e41a7a8ff242?from=github-us-business) |
 | ↳ | Intern | Huntington, WV | — | Dec 10 | [Apply ↗](https://coawp.com/go/2a7dad2a-b497-4252-8ec1-7f7622324e28?from=github-us-business) |
 | ↳ | Part Time, Intern | Ohio | — | Dec 10 | [Apply ↗](https://coawp.com/go/04cfc78a-e463-4b9f-8a25-d6e47e51f0ad?from=github-us-business) |
 | **Rexel** | 2027 Summer Intern (Starting May 2027) | Denver, CO | Summer 2027<br><sub>4 months</sub> | Dec 10 | [Apply ↗](https://coawp.com/go/67345df4-2c82-43af-ab20-4b9766d35b02?from=github-us-business) |

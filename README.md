@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**704 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**707 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Jose, Houston and Dallas. Terms: Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -15,8 +15,8 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 53 | 11 |
 | [Business Operations](#business-operations) | 332 | 66 |
-| [Marketing & Communications](#marketing--communications) | 139 | 21 |
-| [Sales & Business Development](#sales--business-development) | 127 | 19 |
+| [Marketing & Communications](#marketing--communications) | 141 | 22 |
+| [Sales & Business Development](#sales--business-development) | 128 | 20 |
 | [Human Resources](#human-resources) | 53 | 11 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
@@ -426,7 +426,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>139 open roles</sub>
+<sub>141 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -450,6 +450,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Minitab** | Marketing – EMEA, Intern | Chicago, IL | — | Dec 8 | [Apply ↗](https://coawp.com/go/98b1c853-f54f-4cd2-a618-37949a13aa91?from=github-us-business) |
 | **Hubbell** | Product Marketing, Intern | St. Louis, MO | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/bcaabe78-b460-44b9-a26c-f87f193784df?from=github-us-business) |
 | **BMW Group (BMW Canada)** | Corporate Communications, Intern | Spartanburg, SC | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/190a3aaf-cf33-4b43-9e32-b31e54ab3b2d?from=github-us-business) |
+| **Live Nation** | Media & Sponsorship Content Production, Intern | Hollywood, CA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/68e1c5f7-7420-4700-9883-22907dda6550?from=github-us-business) |
 | **Marvell** | Brand Strategy, Intern | Santa Clara, CA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/eb72d17d-deb4-410b-8e09-1821c10b05a7?from=github-us-business) |
 | **Charles River Laboratories** | Digital Media, Intern | Wilmington, MA | Summer 2027 | Dec 5 | [Apply ↗](https://coawp.com/go/6034a7d5-f73f-4b1b-b088-f246589ea2a3?from=github-us-business) |
 | **Hubbell** | Marketing – Customer Intelligence, Intern | Farmington, CT | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/d40f7095-5e33-4283-b1c3-0ddc04a477b9?from=github-us-business) |
@@ -458,6 +459,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Hatch** | Marketing and Communications, Intern | Pittsburgh, PA | — | Dec 2 | [Apply ↗](https://coawp.com/go/3ab73fb6-1648-411f-a27d-e8016faef4a5?from=github-us-business) |
 | **Nabors** | Corporate Communications, Intern | Houston, TX | — | Dec 2 | [Apply ↗](https://coawp.com/go/16dc5472-3104-4619-9157-ba44156bdd81?from=github-us-business) |
 | **Staples** | Print & Marketing Services Merchandising, Intern | Framingham, MA | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/4e4c1eff-736e-4868-adfe-de0b39c13564?from=github-us-business) |
+| **Live Nation** | Regional Marketing, Intern | Miami, FL | Spring 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/c71aa6d0-dd6a-4077-af59-0bdd370e2d7b?from=github-us-business) |
 | **Sony Music Entertainment** | Media, Intern | Nashville, TN | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/5010c441-1cc3-44d7-94dd-8f470ad7f515?from=github-us-business) |
 | ↳ | Marketing & Digital, Intern | Nashville, TN | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/1837dc48-cc01-4c68-94f4-63b15dba9dd6?from=github-us-business) |
 | ↳ | Marketing – Provident Entertainment, Intern | Nashville, TN | Summer 2027 | Dec 1 | [Apply ↗](https://coawp.com/go/9eb126de-e826-4d15-8284-aa13eb64e729?from=github-us-business) |
@@ -574,7 +576,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Sales & Business Development
 
-<sub>127 open roles</sub>
+<sub>128 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -596,6 +598,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Nestlé Canada** | Nespresso B2B Commercial Development, Intern | New York City, NY | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/29e19717-2df9-4c41-884f-c6b306a5da11?from=github-us-business) |
 | **Trane Technologies** | Technical Sales – Services, Intern | Pensacola, FL | Summer 2027<br><sub>3 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/2f0f93cc-c462-4d86-ac7d-d2fae1913560?from=github-us-business) |
 | **Herc Rentals** | ProSales Associate, Intern | Janesville, WI | — | Dec 6 | [Apply ↗](https://coawp.com/go/51b77b9d-b87c-4663-bd09-65cad339b2f8?from=github-us-business) |
+| **Live Nation** | Media & Sponsorship National Sales, Intern | Hollywood, CA | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/3fa81376-28ad-4943-8096-ae368482199c?from=github-us-business) |
 | **SKF** | Customer Engagement, Intern | Blue Bell, PA | — | Dec 6 | [Apply ↗](https://coawp.com/go/9c7e03ee-7b40-4514-880f-dc2c72b8db6b?from=github-us-business) |
 | **Nestlé Canada** | Sales Program, Intern | Arlington, VA | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/87a3ad1b-c89d-4ccd-9e1b-c1960b676748?from=github-us-business) |
 | **SKF** | OEM Sales, Intern | Waukegan, IL | — | Dec 3 | [Apply ↗](https://coawp.com/go/5ce16ab9-ee7f-4953-9822-9a598beb31a9?from=github-us-business) |

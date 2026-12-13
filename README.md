@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**743 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**744 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Jose, Houston and Spring. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -13,7 +13,7 @@ If this list helps, star it so you can find it again and other students can find
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 60 | 10 |
+| [Consulting & Strategy](#consulting--strategy) | 61 | 10 |
 | [Business Operations](#business-operations) | 350 | 57 |
 | [Marketing & Communications](#marketing--communications) | 142 | 17 |
 | [Sales & Business Development](#sales--business-development) | 134 | 17 |
@@ -23,7 +23,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Consulting & Strategy
 
-<sub>60 open roles</sub>
+<sub>61 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -37,6 +37,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Nestlé Canada** | Nespresso Sustainability, Intern | New York City, NY | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/853248c1-66cd-4db6-902b-bdb6e4ee1378?from=github-us-business) |
 | **WTW** | Health and Benefits, Intern | Detroit, MI<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/0a45f295-999e-400b-8790-3745d771653f?from=github-us-business) |
 | **Ivalua** | Value Engineering Specialist, Intern | Redwood City, CA | 3 months | Dec 7 | [Apply ↗](https://coawp.com/go/f9eeb687-ba1f-4186-8a33-caff8c00d0b9?from=github-us-business) |
+| **Axalta** | Market Intelligence, Intern | Detroit, MI | — | Dec 6 | [Apply ↗](https://coawp.com/go/5be935ba-1c4b-498c-945e-9a60d86d642e?from=github-us-business) |
 | **Hubbell** | Project Management – AI & Market Analysis, Intern | United States | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/9432adfe-89cc-491e-982a-0f99767bb939?from=github-us-business) |
 | ↳ | Finance – AI Strategy, Intern | Shelton, CT | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/e0d52fe4-b07f-4eb8-902b-7e63fb846f61?from=github-us-business) |
 | **Planview** | Strategy Analyst, Intern | Austin, TX | — | Dec 3 | [Apply ↗](https://coawp.com/go/069a956d-fe60-4fbf-8d33-d85599ff65c6?from=github-us-business) |

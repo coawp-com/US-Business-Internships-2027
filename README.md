@@ -14,9 +14,9 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 55 | 10 |
-| [Business Operations](#business-operations) | 347 | 57 |
+| [Business Operations](#business-operations) | 346 | 57 |
 | [Marketing & Communications](#marketing--communications) | 141 | 17 |
-| [Sales & Business Development](#sales--business-development) | 130 | 17 |
+| [Sales & Business Development](#sales--business-development) | 131 | 17 |
 | [Human Resources](#human-resources) | 57 | 8 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
@@ -87,7 +87,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>347 open roles</sub>
+<sub>346 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -239,7 +239,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Intern | Sacramento, CA | — | Nov 28 | [Apply ↗](https://coawp.com/go/d508ee51-f4a5-47e6-a784-8008400d6905?from=github-us-business) |
 | ↳ | Intern | Emmaus, PA | — | Nov 28 | [Apply ↗](https://coawp.com/go/0d87c111-f6f9-43a4-bbe7-feab5bbdcb58?from=github-us-business) |
 | ↳ | First Aid and Safety, Intern | Dayton, OH | — | Nov 27 | [Apply ↗](https://coawp.com/go/04c125ec-37d3-4744-a797-ca6bdeea1d64?from=github-us-business) |
-| ↳ | Intern | Pico Rivera, CA | — | Nov 27 | [Apply ↗](https://coawp.com/go/48c3461a-d9c7-4e5e-80bc-4b13d176f442?from=github-us-business) |
 | **MHI RJ Aviation** | Logistics Analyst Associate, Intern | Lake Mary, FL | — | Nov 27 | [Apply ↗](https://coawp.com/go/e02c1d1a-1909-4926-bceb-454bbc2e042b?from=github-us-business) |
 | **Cintas** | Intern | Brooklyn Park, MN | — | Nov 26 | [Apply ↗](https://coawp.com/go/af704f94-7d7c-4bb3-a073-548f9b585dff?from=github-us-business) |
 | ↳ | Intern | Baton Rouge, LA | — | Nov 26 | [Apply ↗](https://coawp.com/go/80a2b841-0f71-401c-8864-a8930b026a28?from=github-us-business) |
@@ -593,7 +592,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Sales & Business Development
 
-<sub>130 open roles</sub>
+<sub>131 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -682,6 +681,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Trane Technologies** | Technical Sales – Services, Intern | Wichita, KS | Summer 2027 | Sep 27 | [Apply ↗](https://coawp.com/go/ecad9a10-b3f8-4dc3-8d80-b196b4639cd3?from=github-us-business) |
 | **HPE** | Compute Sales Enablement, Intern | Spring, TX | — | Sep 20 | [Apply ↗](https://coawp.com/go/eee1b1b8-8c68-4530-9285-fb425d8111ec?from=github-us-business) |
 | **Syngenta** | Crop Protection Sales, Intern | Omaha, NE<br><sub>Remote</sub> | Summer 2027<br><sub>4 months</sub> | Sep 14 | [Apply ↗](https://coawp.com/go/119ed6ed-f8ea-4ef4-beb1-865b58a5e4ea?from=github-us-business) |
+| **Workday** | Sales Development, Intern | Atlanta, GA<br><sub>Hybrid</sub> | Summer 2027 | Sep 9 | [Apply ↗](https://coawp.com/go/2b2a4e6b-5e6e-4d58-ba8d-c37aa1b099d4?from=github-us-business) |
 | **Tanium** | Sales, Intern | Addison, TX<br><sub>Hybrid</sub> | Summer 2027 | Sep 9 | [Apply ↗](https://coawp.com/go/2c726e82-af8d-4d76-a1c8-675aaeaef420?from=github-us-business) |
 | **Coinbase** | Sales, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Sep 8 | [Apply ↗](https://coawp.com/go/1a95c1e6-7eda-4329-aee6-75b304951c62?from=github-us-business) |
 | **Bosch** | Sales Engineer – Distribution, Intern | Vernon Hills, IL | — | Sep 8 | [Apply ↗](https://coawp.com/go/d4a48088-bd85-4cad-b8fb-20dbd618b3ad?from=github-us-business) |

@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**747 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**748 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Jose, Houston and Spring. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -15,7 +15,7 @@ If this list helps, star it so you can find it again and other students can find
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 61 | 8 |
 | [Business Operations](#business-operations) | 353 | 51 |
-| [Marketing & Communications](#marketing--communications) | 142 | 16 |
+| [Marketing & Communications](#marketing--communications) | 143 | 17 |
 | [Sales & Business Development](#sales--business-development) | 134 | 5 |
 | [Human Resources](#human-resources) | 57 | 8 |
 
@@ -455,10 +455,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>142 open roles</sub>
+<sub>143 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Kroll** | Go To Market, Intern | New York City, NY | — | Dec 13 | [Apply ↗](https://coawp.com/go/082a17a6-15e0-4d08-988d-396466c9baa9?from=github-us-business) |
 | **Hologic** | IT Project Communications & AI Video, Intern | United States | — | Dec 11 | [Apply ↗](https://coawp.com/go/9a2edeee-e451-43b1-bf94-a46b9a651928?from=github-us-business) |
 | **SharkNinja** | Social Content Studio, Co-op | New York City, NY | Spring 2027<br><sub>6 months</sub> | Dec 11 | [Apply ↗](https://coawp.com/go/0a2b4ce8-c88e-40c6-b6d9-344ca38dc35f?from=github-us-business) |
 | **Ipsos** | Market Research, Intern | New York City, NY<br>Cincinnati, OH<br><sub>Hybrid, +4 more</sub> | Summer 2027 | Dec 11 | [Apply ↗](https://coawp.com/go/3f53ed51-78be-4dee-aed3-02d031cfd8ad?from=github-us-business) |

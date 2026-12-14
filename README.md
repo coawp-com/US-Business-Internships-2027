@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**744 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**746 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Jose, Houston and Spring. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,8 +14,8 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 61 | 10 |
-| [Business Operations](#business-operations) | 351 | 59 |
-| [Marketing & Communications](#marketing--communications) | 141 | 17 |
+| [Business Operations](#business-operations) | 352 | 59 |
+| [Marketing & Communications](#marketing--communications) | 142 | 17 |
 | [Sales & Business Development](#sales--business-development) | 134 | 17 |
 | [Human Resources](#human-resources) | 57 | 8 |
 
@@ -93,7 +93,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>351 open roles</sub>
+<sub>352 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -345,6 +345,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **NBCUniversal** | Programming, Intern | San Francisco, CA<br><sub>Hybrid</sub> | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/bbbc36af-f315-44bc-be3d-0eeb209ee5ee?from=github-us-business) |
 | **Simplot** | Field Operations, Intern | Moses Lake, WA | — | Nov 5 | [Apply ↗](https://coawp.com/go/147004aa-1b87-4990-ab73-27017b40aa95?from=github-us-business) |
 | ↳ | Field Operations, Intern | Caldwell, ID | — | Nov 5 | [Apply ↗](https://coawp.com/go/cc8a8a81-bcf4-491d-a8fe-f1e5189c58cd?from=github-us-business) |
+| **Warner Music Group** | Emerging Talent Associate Program, Intern | Los Angeles, CA<br>New York City, NY<br><sub>Hybrid</sub> | Spring 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/7a95ec24-4324-4a34-8393-8c081c89f9b3?from=github-us-business) |
 | **ABB** | Global Customer Support, Intern | Fort Smith, AR | Summer 2027 | Nov 3 | [Apply ↗](https://coawp.com/go/dee4fbd2-9ac9-4520-b8a9-f804cb5d932a?from=github-us-business) |
 | **Cintas** | Intern | Charlotte, NC | — | Nov 3 | [Apply ↗](https://coawp.com/go/a07a1178-d1fd-45ce-854c-81b41529d239?from=github-us-business) |
 | **StandardAero** | Account and Program Management, Intern | San Antonio, TX | — | Nov 3 | [Apply ↗](https://coawp.com/go/4cc957b6-778b-405b-ba5f-efab8e761bc4?from=github-us-business) |
@@ -453,7 +454,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>141 open roles</sub>
+<sub>142 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -553,13 +554,14 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Product Marketing, Intern | Los Angeles, CA<br><sub>Hybrid</sub> | Summer 2027<br><sub>3 months</sub> | Nov 5 | [Apply ↗](https://coawp.com/go/3fa1e8d4-d55f-4fe7-9e8b-1da8a6e57459?from=github-us-business) |
 | **NBCUniversal** | Marketing, Intern | San Francisco, CA<br><sub>Hybrid</sub> | Summer 2027 | Nov 5 | [Apply ↗](https://coawp.com/go/3ceef4b8-588c-4d14-b9a5-f38842c62d37?from=github-us-business) |
 | **Reedsy** | Growth Marketing – Discovery, Intern | United States<br><sub>Remote</sub> | 6 months | Nov 5 | [Apply ↗](https://coawp.com/go/d8a3157c-6ef0-4a67-bf16-e34ba6dc9a08?from=github-us-business) |
+| **Warner Music Group** | Emerging Talent Associate Program, Intern | Los Angeles, CA<br>New York City, NY<br><sub>Hybrid</sub> | Spring 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/ca6b7800-45a2-4e53-b9ac-e7e52964c9a4?from=github-us-business) |
+| ↳ | Emerging Talent Associate Program, Intern | Nashville, TN<br><sub>Hybrid</sub> | Spring 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/d34c8b90-95a0-4254-a681-219fe1166aa0?from=github-us-business) |
 | **Pinterest** | Content Enablement, Intern | San Francisco, CA<br><sub>Remote</sub> | Summer 2027 | Nov 4 | [Apply ↗](https://coawp.com/go/53b99f39-e49c-4e62-8f7f-9dd3c27e672a?from=github-us-business) |
 | **Astera Labs** | Corporate Marketing – Communications, Intern | San Jose, CA | — | Nov 2 | [Apply ↗](https://coawp.com/go/2f271f03-9e6a-4334-95a7-44a477bebdf2?from=github-us-business) |
 | **Boehringer Ingelheim Canada** | Video Production, Intern | Ridgefield, CT | — | Oct 29 | [Apply ↗](https://coawp.com/go/b3dee31d-d8f1-4d62-8bce-6fea2ca47548?from=github-us-business) |
 | **Bosch** | Motorsport Marketing & Operations, Intern | Farmington Hills, MI | — | Oct 29 | [Apply ↗](https://coawp.com/go/32e8459a-e7f6-40ad-a774-94548a91cf0b?from=github-us-business) |
 | **CNH Industrial** | Risk Communications, Co-op | Washington | — | Oct 28 | [Apply ↗](https://coawp.com/go/56ae1c3b-e411-4db2-86af-bfe621f442c1?from=github-us-business) |
 | **Watts Water Technologies** | Marketing Campaigns & Customer Engagement, Intern | North Andover, MA<br><sub>Hybrid</sub> | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/e11de435-5368-44a4-961e-1121ba5d45a4?from=github-us-business) |
-| **Avery Dennison** | Marketing Communications, Intern | Mentor, OH | Summer 2027 | Oct 27 | [Apply ↗](https://coawp.com/go/fee6e4aa-5d9e-4e19-bc0b-d3421c52b5d4?from=github-us-business) |
 | **Travelers** | Marketing & Communications – Integrated Marketing, Intern | Hartford, CT<br><sub>Hybrid</sub> | — | Oct 25 | [Apply ↗](https://coawp.com/go/8f1030b3-2f97-409c-b7ae-1e74152323ad?from=github-us-business) |
 | ↳ | Marketing & Communications, Intern | Hartford, CT<br><sub>Hybrid</sub> | — | Oct 25 | [Apply ↗](https://coawp.com/go/b298e9ef-8aea-4d3f-a703-401739606cd1?from=github-us-business) |
 | **Zebra Technologies** | Industry Message Strategy, Intern | Lincolnshire, IL<br><sub>Hybrid</sub> | Summer 2027 | Oct 25 | [Apply ↗](https://coawp.com/go/3838d190-85ff-493a-9f27-fcc47c06222c?from=github-us-business) |

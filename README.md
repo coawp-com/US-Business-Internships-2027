@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,537 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,540 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, Houston, San Francisco and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,8 +14,8 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 88 | 9 |
-| [Business Operations](#business-operations) | 700 | 131 |
-| [Marketing & Communications](#marketing--communications) | 348 | 53 |
+| [Business Operations](#business-operations) | 702 | 131 |
+| [Marketing & Communications](#marketing--communications) | 349 | 53 |
 | [Sales & Business Development](#sales--business-development) | 273 | 34 |
 | [Human Resources](#human-resources) | 128 | 19 |
 
@@ -120,7 +120,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 287 of 700</sub>
+<sub>The newest 287 of 702</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -416,7 +416,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>The newest 287 of 348</sub>
+<sub>The newest 287 of 349</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -528,7 +528,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Toll Brothers** | Marketing Management, Intern | Irvine, CA | — | Dec 4 | [Apply ↗](https://coawp.com/go/b607d6f5-fbab-4830-83eb-25a410543622?from=github-us-business) |
 | **Hubbell** | Marketing – Customer Intelligence, Intern | Farmington, CT | Summer 2027<br><sub>4 months</sub> | Dec 3 | [Apply ↗](https://coawp.com/go/d40f7095-5e33-4283-b1c3-0ddc04a477b9?from=github-us-business) |
 | ↳ | Marketing – Events, Intern | St. Louis, MO | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/eba30f34-fdcc-482e-b3e7-3763ef65c8e2?from=github-us-business) |
-| **Marmon Holdings** | Marketing, Intern | Milford, NH | — | Dec 3 | [Apply ↗](https://coawp.com/go/aed5b004-e680-4f4d-921f-a7731c203be0?from=github-us-business) |
+| **Marmon Holdings** | Market Research, Intern | Hartselle, AL | — | Dec 3 | [Apply ↗](https://coawp.com/go/a132ff9d-36e0-4ad8-a0ea-aa69c4956244?from=github-us-business) |
+| ↳ | Marketing, Intern | Milford, NH | — | Dec 3 | [Apply ↗](https://coawp.com/go/aed5b004-e680-4f4d-921f-a7731c203be0?from=github-us-business) |
 | **Sourcebooks** | Adult Fiction Marketing & Publicity, Intern | Naperville, IL | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/3ac32048-cc54-454d-b313-a3e40cbba327?from=github-us-business) |
 | ↳ | Adult Nonfiction Marketing & Publicity, Intern | Naperville, IL | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/c20215b0-4e1a-40d7-94c7-091f83303d5a?from=github-us-business) |
 | ↳ | Digital & Audience Marketing, Intern | New York City, NY | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/24e2f8ac-0f7f-491c-955a-8e7288bd05d9?from=github-us-business) |
@@ -706,7 +707,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **CNH Industrial** | Commercial Marketing Campaign, Intern | New Holland, PA | 4 months | Nov 16 | [Apply ↗](https://coawp.com/go/54fde41a-6420-4e97-bf68-e91d044f9e91?from=github-us-business) |
 | **Anduril** | Product Marketing, Intern | Costa Mesa, CA | Summer 2027<br><sub>3 months</sub> | Nov 16 | [Apply ↗](https://coawp.com/go/ffc39217-6c65-43c2-97f9-61e2fdad441e?from=github-us-business) |
 | **WTW** | Employee Experience, Intern | Atlanta, GA<br><sub>Hybrid</sub> | Summer 2027 | Nov 16 | [Apply ↗](https://coawp.com/go/242ebe13-5921-4171-a1cf-85cf0c7c0ac2?from=github-us-business) |
-| **FloSports** | FloTrack, Intern | Austin, TX | — | Nov 13 | [Apply ↗](https://coawp.com/go/32cdf6f1-da19-48a4-ad39-ff34ffe0373d?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
@@ -1129,7 +1129,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 474 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 477 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

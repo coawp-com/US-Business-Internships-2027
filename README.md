@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,536 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,537 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, Houston, San Francisco and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,7 +14,7 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 88 | 9 |
-| [Business Operations](#business-operations) | 701 | 130 |
+| [Business Operations](#business-operations) | 702 | 130 |
 | [Marketing & Communications](#marketing--communications) | 347 | 52 |
 | [Sales & Business Development](#sales--business-development) | 272 | 34 |
 | [Human Resources](#human-resources) | 128 | 19 |
@@ -120,7 +120,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 287 of 701</sub>
+<sub>The newest 287 of 702</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -319,6 +319,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Enterprise Mobility Canada** | Management Trainee, Intern | East Greenbush, NY | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/09280973-2249-43fb-b039-4ecabf3063fa?from=github-us-business) |
 | ↳ | Management Trainee, Intern | Burlington, VT | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/0a3b0b53-6c75-45a3-bbc7-20856730af30?from=github-us-business) |
 | ↳ | Management Trainee, Intern | Enfield, CT | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/2dd3d425-d7c5-4859-b9c0-67ce4be7a5e5?from=github-us-business) |
+| ↳ | Management Trainee, Intern | Warwick, RI | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/335d7120-a351-40cd-802a-880988e02af5?from=github-us-business) |
 | ↳ | Management Trainee, Intern | Colonie, NY | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/47ecacd3-371e-4337-8095-08d782d8b215?from=github-us-business) |
 | ↳ | Management Trainee, Intern | Glens Falls, NY | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/6fcd8e37-0313-43f1-89b9-a5abd382bff8?from=github-us-business) |
 | ↳ | Management Trainee, Intern | Rutland, VT | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/9b07ba8e-5dc8-4b73-8124-0b0d7dadb642?from=github-us-business) |
@@ -402,6 +403,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Management Trainee, Intern | Cleveland, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/29024e38-234b-4f60-aba4-82fd54e1dc52?from=github-us-business) |
 | ↳ | Management Trainee, Intern | Akron, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/359036d0-a961-44c3-b5ac-efbed666b6a1?from=github-us-business) |
 | ↳ | Management Trainee, Intern | Medina, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/4315e645-3017-47b5-b2f0-193c46f96520?from=github-us-business) |
+| ↳ | Management Trainee, Intern | Youngstown, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/47dee7e8-5428-4e02-a4f4-c1da945b1c77?from=github-us-business) |
 | ↳ | Management Trainee, Intern | Canton, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/4adfef0f-73c2-479b-96f9-208038e4acdb?from=github-us-business) |
 | ↳ | Management Trainee, Intern | Elyria, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/5d8d4c9a-90dc-4fe2-8e5b-9a148d3ba829?from=github-us-business) |
 | ↳ | Management Trainee, Intern | Mansfield, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/bfc5cca3-074e-486e-8bc3-a2619471a856?from=github-us-business) |
@@ -409,8 +411,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Management Trainee, Intern | Mentor, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/e687c61e-2b80-4456-93c8-c693093617a3?from=github-us-business) |
 | ↳ | Management Trainee, Intern | Kent, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/e8d0a9df-5080-4551-81f1-83a27224e3f6?from=github-us-business) |
 | ↳ | Management Trainee, Intern | Toledo, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/f0dd5771-6d75-4b7f-811d-c9dcda20dd97?from=github-us-business) |
-| **Highgate** | Food and Beverage, Intern | New York City, NY | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/899eb8e6-3936-42d2-a3ba-81ad38b07134?from=github-us-business) |
-| **Toll Brothers** | Land Development, Intern | Dallas, TX | — | Dec 4 | [Apply ↗](https://coawp.com/go/069599f8-46b8-4512-ae70-d6b1811c86ae?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
@@ -1128,7 +1128,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 474 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 475 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

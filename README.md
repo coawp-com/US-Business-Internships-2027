@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,558 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,557 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, Houston, San Francisco and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,9 +14,9 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 91 | 9 |
-| [Business Operations](#business-operations) | 709 | 106 |
+| [Business Operations](#business-operations) | 710 | 107 |
 | [Marketing & Communications](#marketing--communications) | 351 | 47 |
-| [Sales & Business Development](#sales--business-development) | 275 | 45 |
+| [Sales & Business Development](#sales--business-development) | 273 | 45 |
 | [Human Resources](#human-resources) | 132 | 16 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
@@ -123,7 +123,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 281 of 709</sub>
+<sub>The newest 282 of 710</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -143,7 +143,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Intern | Houston, TX | — | Dec 15 | [Apply ↗](https://coawp.com/go/f71195c7-af93-4ede-bb61-5cc3e39c15b8?from=github-us-business) |
 | ↳ | Intern | Woburn, MA | — | Dec 15 | [Apply ↗](https://coawp.com/go/fd35a701-9c35-4982-84be-865076dd06b5?from=github-us-business) |
 | ↳ | Risk & Insurance, Intern | Mason, OH | — | Dec 15 | [Apply ↗](https://coawp.com/go/d405d567-5da1-4388-91ee-869506563432?from=github-us-business) |
-| **Takeda** | Quality Systems & Knowledge Management, Intern | Lexington, MA | Summer 2027<br><sub>3 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/994bc531-085b-4e05-bf75-345bfacdfcc1?from=github-us-business) |
+| **Takeda** | Operational Excellence Champion, Intern | Los Angeles, CA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/65be4941-dc68-4b5c-a6c1-ec960ba799df?from=github-us-business) |
+| ↳ | Quality Systems & Knowledge Management, Intern | Lexington, MA | Summer 2027<br><sub>3 months</sub> | Dec 15 | [Apply ↗](https://coawp.com/go/994bc531-085b-4e05-bf75-345bfacdfcc1?from=github-us-business) |
 | **Michael Baker International** | Michael Baker Way Program Support, Intern | Cleveland, OH<br><sub>Hybrid</sub> | — | Dec 15 | [Apply ↗](https://coawp.com/go/6185768c-92d2-47b6-809f-af0f6e7c1166?from=github-us-business) |
 | **Carnival** | Food & Beverage Product Development, Intern | Seattle, WA | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/cb789919-557a-4f54-ba5e-670562e67760?from=github-us-business) |
 | **SAIC** | Business Management, Intern | Alabama<br><sub>Remote</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/4212ddd3-5bc3-4c41-8a5f-100e08d63424?from=github-us-business) |
@@ -413,7 +414,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>The newest 281 of 351</sub>
+<sub>The newest 282 of 351</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -698,12 +699,13 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Social Media, Intern | Somerville, MA | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/961d6180-4b73-4142-bd76-7ba551aa8df8?from=github-us-business) |
 | **FieldPulse** | Product Marketing, Intern | Dallas, TX | — | Nov 18 | [Apply ↗](https://coawp.com/go/b74de8ec-8848-4d8d-ac4b-4d97a18ea286?from=github-us-business) |
 | ↳ | Demand Generation, Intern | Dallas, TX | — | Nov 18 | [Apply ↗](https://coawp.com/go/6213366f-266c-4ad8-8b3b-605f7cd01b4e?from=github-us-business) |
+| **Cummins** | Marketing, Intern | Galesburg, MI<br><sub>Hybrid</sub> | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/2d7a1111-9432-408e-8643-879ecb580aa4?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
 ## Sales & Business Development
 
-<sub>275 open roles</sub>
+<sub>273 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -803,7 +805,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **SKF** | OEM Sales, Intern | Waukegan, IL | — | Dec 3 | [Apply ↗](https://coawp.com/go/5ce16ab9-ee7f-4953-9822-9a598beb31a9?from=github-us-business) |
 | **Fortune Brands** | Inside Sales, Intern | North Olmsted, OH | — | Dec 3 | [Apply ↗](https://coawp.com/go/2e90cdca-12c1-42aa-bd74-5120f2ae773f?from=github-us-business) |
 | ↳ | Inside Sales, Intern | Deerfield, IL | — | Dec 3 | [Apply ↗](https://coawp.com/go/f72403c9-9e26-49a2-a27c-b843c16441f4?from=github-us-business) |
-| **Trane Technologies** | Technical Sales – Equipment, Intern | West Columbia, SC | Summer 2027 | Dec 2 | [Apply ↗](https://coawp.com/go/059fad26-591d-4bcf-a1ed-a6a431f137f3?from=github-us-business) |
 | **HPE** | HPC and AI Sales Specialist, Intern | Spring, TX | — | Dec 1 | [Apply ↗](https://coawp.com/go/179f58f1-0888-4239-9083-6fa55ff76d44?from=github-us-business) |
 | **Uber Freight** | Sales Development Rep, Intern | Chicago, IL | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/37889e3a-8b71-4552-bd2c-adf6e8d053d3?from=github-us-business) |
 | **Heidelberg Materials North America** | Sales, Intern | Indianapolis, IN | — | Nov 30 | [Apply ↗](https://coawp.com/go/0732732e-b240-4d7f-b42e-c871fa971bfa?from=github-us-business) |
@@ -968,7 +969,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Technical Sales – Services, Intern | West Palm Beach, FL | Summer 2027 | Aug 30 | [Apply ↗](https://coawp.com/go/10465736-3b19-419a-9a7f-d73e03cb7bca?from=github-us-business) |
 | ↳ | Technical Sales – Services, Intern | Jacksonville, FL | Summer 2027 | Aug 30 | [Apply ↗](https://coawp.com/go/19d2d791-9c7b-4727-98c8-001be44cf096?from=github-us-business) |
 | ↳ | Technical Sales – Services, Intern | Portland, OR | Summer 2027<br><sub>3 months</sub> | Aug 30 | [Apply ↗](https://coawp.com/go/357ba518-6f19-4fdc-a7a9-89309a1505d6?from=github-us-business) |
-| ↳ | Technical Sales – Services, Intern | Augusta, GA | Summer 2027 | Aug 30 | [Apply ↗](https://coawp.com/go/5a1777be-5cc6-4884-9267-481974b0de9b?from=github-us-business) |
 | ↳ | Technical Sales – Services, Intern | Fort Worth, TX | Summer 2027<br><sub>3 months</sub> | Aug 30 | [Apply ↗](https://coawp.com/go/61ac1328-f583-4a0e-af43-eae6ad23bae3?from=github-us-business) |
 | ↳ | Technical Sales – Services, Intern | Carrollton, TX | Summer 2027<br><sub>3 months</sub> | Aug 30 | [Apply ↗](https://coawp.com/go/690f6b70-4a72-488d-8c7f-99b6b2489b74?from=github-us-business) |
 | ↳ | Technical Sales – Services, Intern | Bellevue, WA | Summer 2027 | Aug 30 | [Apply ↗](https://coawp.com/go/7769d9f2-da74-49a9-ab4b-9b7be52c27e7?from=github-us-business) |
@@ -1126,7 +1126,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 498 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 497 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

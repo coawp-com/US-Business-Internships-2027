@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,550 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,555 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, Houston, San Francisco and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -14,10 +14,10 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 90 | 10 |
-| [Business Operations](#business-operations) | 704 | 137 |
-| [Marketing & Communications](#marketing--communications) | 349 | 57 |
-| [Sales & Business Development](#sales--business-development) | 275 | 36 |
-| [Human Resources](#human-resources) | 132 | 22 |
+| [Business Operations](#business-operations) | 709 | 143 |
+| [Marketing & Communications](#marketing--communications) | 351 | 60 |
+| [Sales & Business Development](#sales--business-development) | 274 | 36 |
+| [Human Resources](#human-resources) | 131 | 22 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
 
@@ -122,10 +122,16 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 282 of 704</sub>
+<sub>The newest 283 of 709</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **SAIC** | Business Management, Intern | Reston, VA<br>Alabama<br><sub>Hybrid, +1 more</sub> | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/42c7d779-2c53-4075-b147-765089df5737?from=github-us-business) |
+| **Wellmark** | Event Planner, Intern | Des Moines, IA<br><sub>Hybrid</sub> | Spring, Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/9699223b-3bc3-40d3-be4e-5214ef6adb5f?from=github-us-business) |
+| **Northwell Health** | VIVO Health Pharmacy Corporate, Intern | New Hyde Park, NY | Summer 2027<br><sub>7 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/3ab1a1da-a086-4df1-aefe-eb80128111dd?from=github-us-business) |
+| **Marriott International** | Front Desk University, Intern | Seattle, WA | — | Dec 16 | [Apply ↗](https://coawp.com/go/37305e83-93a1-4611-84d3-af3e24037eaf?from=github-us-business) |
+| **Anduril** | Product Sourcing Engineer, Intern | Bellevue, WA | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/60ffb5c7-1227-488d-a26f-c212ad903cff?from=github-us-business) |
+| **Northwell Health** | Hospitality in Healthcare, Intern | New Hyde Park, NY | Summer 2027<br><sub>3 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/be2c8530-bcd3-47cb-bb90-cb98b92ad453?from=github-us-business) |
 | **The Wonderful Company** | CSR – Community Fitness Center and Sports Programs, Intern | Lost Hills, CA | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/335971f8-dc07-45a5-b843-0af9d47907eb?from=github-us-business) |
 | ↳ | CSR – Grants, Intern | Los Angeles, CA | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/0a5183c0-11ec-45c3-97b8-5653310087ba?from=github-us-business) |
 | **Lucid Motors** | Indirect Procurement, Intern | New Hampshire | — | Dec 16 | [Apply ↗](https://coawp.com/go/a314099e-fb30-4424-a578-dcd53516281d?from=github-us-business) |
@@ -403,24 +409,22 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Tactile Medical** | Business Process Analyst, Intern | Minneapolis, MN | Summer 2027 | Dec 4 | [Apply ↗](https://coawp.com/go/47896468-ab08-47b7-9f85-77dbbd7bfba2?from=github-us-business) |
 | **Mouser** | Service and Sales, Intern | Mansfield, TX | — | Dec 4 | [Apply ↗](https://coawp.com/go/fca42571-8796-4c85-9cf4-0e56cb58493a?from=github-us-business) |
 | **Northwell Health** | Admin, Intern | Nassau, DE | — | Dec 4 | [Apply ↗](https://coawp.com/go/0f33d0c1-c90a-45b8-a617-77ce180755c1?from=github-us-business) |
-| **McWane Canada** | Tyler Union – CMMS, Intern | Anniston, AL | — | Dec 4 | [Apply ↗](https://coawp.com/go/344ce17e-d8df-4ebd-86a8-cfcfbe15a3c5?from=github-us-business) |
-| **Heaven Hill** | Continuous Improvement, Intern | Bardstown, KY | 4 months | Dec 4 | [Apply ↗](https://coawp.com/go/96f3b82b-f85b-46ba-853f-ef085b2dbb44?from=github-us-business) |
-| **Enterprise Mobility Canada** | Management Trainee, Intern | Cleveland Heights, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/2334b7b1-b014-410b-bf8a-f3cf5fc921d3?from=github-us-business) |
-| ↳ | Management Trainee, Intern | Cleveland, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/29024e38-234b-4f60-aba4-82fd54e1dc52?from=github-us-business) |
-| ↳ | Management Trainee, Intern | Akron, OH | — | Dec 4 | [Apply ↗](https://coawp.com/go/359036d0-a961-44c3-b5ac-efbed666b6a1?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
 ## Marketing & Communications
 
-<sub>The newest 282 of 349</sub>
+<sub>The newest 283 of 351</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Illumio** | Corporate Communications, Intern | Sunnyvale, CA | Summer 2027<br><sub>3 months</sub> | Dec 16 | [Apply ↗](https://coawp.com/go/9e5bdc7a-6ed1-4092-bae2-8c62db3120d3?from=github-us-business) |
+| **Planet** | Communications, Intern | San Francisco, CA | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/87eba3ef-80c2-427c-89c8-092f57a7ed89?from=github-us-business) |
 | **Skydio** | Communications, Intern | San Mateo, CA<br><sub>Hybrid</sub> | 12 months | Dec 16 | [Apply ↗](https://coawp.com/go/77f3f366-378f-40a2-a3bc-668e0bb630a6?from=github-us-business) |
 | **Minitab** | Social Media, Intern | Chicago, IL | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/696a57e0-c701-4b01-afb9-5c5bdbe0950d?from=github-us-business) |
 | **Clera** | Growth & Marketing, Intern | San Francisco, CA | — | Dec 16 | [Apply ↗](https://coawp.com/go/bed56599-bbb4-4f26-8899-a88f00ac2b94?from=github-us-business) |
 | **Winklevoss Capital** | Content Production, Intern | New York City, NY<br><sub>Hybrid</sub> | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/fff37604-8146-4d00-835f-62a8190ba1ef?from=github-us-business) |
+| **HealthCorps** | Teens Make Health Happen Marketing & Communications, Intern | Houston, TX | — | Dec 15 | [Apply ↗](https://coawp.com/go/45199861-7aa8-4eb5-81c3-f6788f25e5cc?from=github-us-business) |
 | **Tryon International** | Content Creator, Intern | North Carolina | — | Dec 15 | [Apply ↗](https://coawp.com/go/a461c82d-2952-4879-ac27-d47ffbdacda9?from=github-us-business) |
 | **AECOM** | Communications, Intern | Atlanta, GA<br><sub>Hybrid</sub> | — | Dec 15 | [Apply ↗](https://coawp.com/go/5a9cb296-bcca-4b9b-af69-4e8a0460f57e?from=github-us-business) |
 | **Keenfinity** | Marketing, Intern | Burnsville, MN<br><sub>Hybrid</sub> | — | Dec 15 | [Apply ↗](https://coawp.com/go/717982bb-1604-4b6b-a995-38403c30b51a?from=github-us-business) |
@@ -697,14 +701,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Demand Generation, Intern | Dallas, TX | — | Nov 18 | [Apply ↗](https://coawp.com/go/6213366f-266c-4ad8-8b3b-605f7cd01b4e?from=github-us-business) |
 | **Cummins** | Marketing, Intern | Galesburg, MI<br><sub>Hybrid</sub> | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/2d7a1111-9432-408e-8643-879ecb580aa4?from=github-us-business) |
 | **NBCUniversal** | Sales Marketing, Intern | Hartford, CT | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/ed46be74-2ecd-4574-9f70-cd2c06e2d0ef?from=github-us-business) |
-| ↳ | NBC Telemundo CT Multiplatform Creative Services, Intern | Hartford, CT | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/3789c8d5-14c2-458f-b50c-7ca3c0713dbe?from=github-us-business) |
-| ↳ | Weather/​Meteorology, Intern | Hartford, CT | Summer 2027 | Nov 18 | [Apply ↗](https://coawp.com/go/ad3265fe-a0a2-4458-a297-c2e42b72cdf9?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
 ## Sales & Business Development
 
-<sub>275 open roles</sub>
+<sub>274 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -922,7 +924,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **C.H. Robinson** | Customer Success, Intern | Chicago, IL<br><sub>Hybrid</sub> | Summer 2027 | Oct 18 | [Apply ↗](https://coawp.com/go/758c3e76-d0f2-4c2f-acbf-d6de5d188a5a?from=github-us-business) |
 | **Avery Dennison** | Sales Excellence, Intern | Mentor, OH | Summer 2027 | Oct 16 | [Apply ↗](https://coawp.com/go/11abbb1f-0c31-42f7-b90d-797d04c956ab?from=github-us-business) |
 | **Trane Technologies** | Technical Sales – Equipment, Intern | East Syracuse, NY | Summer 2027<br><sub>3 months</sub> | Oct 13 | [Apply ↗](https://coawp.com/go/b7d641aa-2ced-4f7a-8fee-bdb271fb9948?from=github-us-business) |
-| **McCormick** | Sales, Intern | Hunt Valley, MD | Summer 2027 | Oct 13 | [Apply ↗](https://coawp.com/go/72a0868d-2953-4eb4-b225-3df8ebd38bab?from=github-us-business) |
 | **General Motors** | Field Sales Operations, Intern | Warren, MI<br>Alpharetta, GA<br><sub>Hybrid, +3 more</sub> | Summer 2027<br><sub>3 months</sub> | Oct 9 | [Apply ↗](https://coawp.com/go/8544b4a8-9d92-4819-b5f2-7058c240c248?from=github-us-business) |
 | **C.H. Robinson** | Capacity Portfolio Representative, Intern | Plano, TX | Summer 2027 | Oct 8 | [Apply ↗](https://coawp.com/go/bdfd36b3-3282-4409-80cd-841db6f0b346?from=github-us-business) |
 | **Aptiv (Wind River)** | Sales, Intern | Troy, MI | — | Oct 7 | [Apply ↗](https://coawp.com/go/7e2adba2-64b3-471c-81e5-7498fe76be69?from=github-us-business) |
@@ -988,7 +989,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Human Resources
 
-<sub>132 open roles</sub>
+<sub>131 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1104,7 +1105,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Carmeuse** | HR, Intern | Pittsburgh, PA<br><sub>Hybrid</sub> | — | Nov 13 | [Apply ↗](https://coawp.com/go/23c20af6-34fe-4a84-92a7-72f1b98f3857?from=github-us-business) |
 | **Schaeffler** | Human Resources – Training, Co-op | Fort Mill, SC | — | Nov 7 | [Apply ↗](https://coawp.com/go/becf162a-e0f5-4e89-98ec-55d43b6f3e32?from=github-us-business) |
 | **Continental** | Human Resources, Intern | Plymouth, IN | Summer 2027 | Nov 6 | [Apply ↗](https://coawp.com/go/09fc9066-92ea-49c4-acd7-8c19feabdb09?from=github-us-business) |
-| **Minitab** | Talent Acquisition, Intern | State College, PA | — | Nov 4 | [Apply ↗](https://coawp.com/go/674377af-e24f-4777-9557-b9b71c03b3a3?from=github-us-business) |
 | **Heidrick & Struggles** | Executive Search, Intern | New York City, NY<br>Atlanta, GA<br><sub>+8 more</sub> | Summer 2027 | Nov 2 | [Apply ↗](https://coawp.com/go/6f74fd21-012e-40d9-9fbf-870659f0f5ea?from=github-us-business) |
 | **StandardAero** | HR AI & Process Innovation, Intern | Scottsdale, AZ | — | Oct 26 | [Apply ↗](https://coawp.com/go/196230a4-e0a6-4921-9352-4e1cbaaa6752?from=github-us-business) |
 | **Schaeffler** | Learning & Development, Co-op | Fort Mill, SC | Spring 2027 | Oct 25 | [Apply ↗](https://coawp.com/go/df6fd0a0-f7cf-4d87-b7c0-a6dee11677d5?from=github-us-business) |
@@ -1127,7 +1127,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 489 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 494 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

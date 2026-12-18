@@ -2,9 +2,9 @@
 
 # US Business Internships 2027
 
-**1,571 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,570 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
-Top cities: New York City, Chicago, Houston, San Francisco and San Jose. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
+Top cities: New York City, Chicago, Houston, San Francisco and Dallas. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
 If this list helps, star it so you can find it again and other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -14,8 +14,8 @@ If this list helps, star it so you can find it again and other students can find
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 87 | 8 |
-| [Business Operations](#business-operations) | 718 | 92 |
-| [Marketing & Communications](#marketing--communications) | 355 | 45 |
+| [Business Operations](#business-operations) | 718 | 94 |
+| [Marketing & Communications](#marketing--communications) | 354 | 45 |
 | [Sales & Business Development](#sales--business-development) | 274 | 45 |
 | [Human Resources](#human-resources) | 137 | 21 |
 
@@ -123,6 +123,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Expeditors** | Air Export, Intern | Hawthorne, CA | — | Dec 18 | [Apply ↗](https://coawp.com/go/a6c9d462-c639-4f95-9742-621e4f17bba2?from=github-us-business) |
+| **Cintas** | Intern | Evansville, IN | — | Dec 17 | [Apply ↗](https://coawp.com/go/630d2f8e-72e3-461f-8017-03e9bcd48a42?from=github-us-business) |
 | **Corsair** | Elgato Operations, Intern | United States<br><sub>Remote</sub> | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/83e5ab08-acdc-4028-83d6-f390a97b7416?from=github-us-business) |
 | **Forterra** | Growth, Intern | Arlington, VA | 3 months | Dec 17 | [Apply ↗](https://coawp.com/go/04602e7b-0047-4f51-8135-fe68091ed921?from=github-us-business) |
 | **Mouser** | Service Excellence, Intern | Mansfield, TX | — | Dec 17 | [Apply ↗](https://coawp.com/go/9595c348-1f4b-4d75-8b37-e96c488609fc?from=github-us-business) |
@@ -401,14 +403,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Expeditors** | Senior, Intern | Piperton, TN | — | Dec 6 | [Apply ↗](https://coawp.com/go/23079886-142d-42b3-a949-61966f46e223?from=github-us-business) |
 | **Genesis Hospitality** | Product Management & Merchandising, Intern | Princeton, NJ<br>New Jersey<br><sub>+1 more</sub> | Spring 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/51833c7d-1977-4dee-8cfd-bb0533568d71?from=github-us-business) |
 | **Cintas** | First Aid and Safety, Intern | Tualatin, OR | — | Dec 5 | [Apply ↗](https://coawp.com/go/0e5e8187-42dd-4598-b4c4-3da52568264b?from=github-us-business) |
-| ↳ | Intern | Memphis, TN | — | Dec 5 | [Apply ↗](https://coawp.com/go/08f964a6-38ab-4769-b8eb-57fa67776e28?from=github-us-business) |
-| ↳ | Intern | Maumelle, AR | — | Dec 5 | [Apply ↗](https://coawp.com/go/1462bcdf-f397-4b6c-b3c2-73b62556f1e4?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
 ## Marketing & Communications
 
-<sub>The newest 280 of 355</sub>
+<sub>The newest 280 of 354</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1124,7 +1124,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 513 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 512 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-**1,593 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
+**1,594 open internships, co-ops and student jobs** in operations, marketing, sales, consulting, strategy and HR across the US. Read straight from employers' own job boards and updated every 2 hours.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Dallas. Terms: Winter, Spring and Summer 2027, mostly 3, 4, 6 or 12 months long.
 
@@ -17,7 +17,7 @@ If this list helps, star it so you can find it again and other students can find
 | [Business Operations](#business-operations) | 727 | 118 |
 | [Marketing & Communications](#marketing--communications) | 364 | 57 |
 | [Sales & Business Development](#sales--business-development) | 278 | 51 |
-| [Human Resources](#human-resources) | 137 | 24 |
+| [Human Resources](#human-resources) | 138 | 25 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
 
@@ -980,13 +980,14 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Human Resources
 
-<sub>137 open roles</sub>
+<sub>138 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Hudson Pacific Properties** | People and Culture, Intern | Los Angeles, CA | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/2af1a939-e7d2-402e-99c3-6e096093d88c?from=github-us-business) |
 | **Goldman Sachs** | Returnship Program – Human Capital Management, Intern | Dallas, TX | — | Dec 18 | [Apply ↗](https://coawp.com/go/9ee330ca-c699-451c-843f-0bd41fd3634a?from=github-us-business) |
 | **Corsair** | Human Resources, Intern | Milpitas, CA | Summer 2027 | Dec 18 | [Apply ↗](https://coawp.com/go/cea8cf7d-cf28-4ca9-ba3a-aead65744481?from=github-us-business) |
+| **Menasha Corporation** | Talent Acquisition, Intern | Neenah, WI | 8 months | Dec 17 | [Apply ↗](https://coawp.com/go/67df9157-bcce-479d-a07e-b73037d0c751?from=github-us-business) |
 | **Wellmark** | Human Resources, Intern | Des Moines, IA<br><sub>Hybrid</sub> | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/b23ad00f-5485-4ff3-af9b-60781fcd8885?from=github-us-business) |
 | **Planet** | Total Rewards, Intern | San Francisco, CA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/c54f5d75-3730-4ef3-8c4f-122218508330?from=github-us-business) |
 | ↳ | Human Resources & Tech Enablement, Intern | San Francisco, CA | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/7484d58f-ae4d-437a-9d5f-5a586b212c4b?from=github-us-business) |

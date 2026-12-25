@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,142 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,140 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 25, 2026.
 
 Top cities: New York City, Chicago, Houston, San Francisco and Washington. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -26,10 +26,10 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 126 | 4 |
-| [Business Operations](#business-operations) | 994 | 47 |
+| [Business Operations](#business-operations) | 993 | 47 |
 | [Marketing & Communications](#marketing--communications) | 502 | 14 |
 | [Sales & Business Development](#sales--business-development) | 325 | 11 |
-| [Human Resources](#human-resources) | 195 | 7 |
+| [Human Resources](#human-resources) | 194 | 7 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
 
@@ -163,7 +163,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 371 of 994</sub>
+<sub>The newest 371 of 993</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -808,7 +808,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Human Resources
 
-<sub>195 open roles</sub>
+<sub>194 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -935,7 +935,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Minerals Technologies** | Human Resources, Intern | Bethlehem, PA | — | Nov 23 | [Apply ↗](https://coawp.com/go/328a49c1-3d00-41b5-8126-5905b98ebb6d?from=github-us-business) |
 | **Rittal** | HR & Talent Management, Intern | Schaumburg, IL | Summer 2027<br><sub>3 months</sub> | Nov 22 | [Apply ↗](https://coawp.com/go/e8394f3d-292f-4f67-8b85-9a92c3589ff4?from=github-us-business) |
 | **Teck** | Human Resouces, Intern | Alaska | — | Nov 19 | [Apply ↗](https://coawp.com/go/b501bac7-df2a-480d-83a4-43d22cf5a1bb?from=github-us-business) |
-| **Valmont** | Learning Specialist – Dealer Success, Intern | Omaha, NE | Spring 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/8d505eb2-9876-4671-8e4d-89f302cab868?from=github-us-business) |
 | **Rocket Lab** | Total Rewards, Intern | Long Beach, CA | Summer 2027 | Nov 19 | [Apply ↗](https://coawp.com/go/4bccce33-ca55-4b84-aeaf-1b23ec1fe85a?from=github-us-business) |
 | **Legrand** | Human Resources, Intern | Canonsburg, PA | — | Nov 19 | [Apply ↗](https://coawp.com/go/c4e4988e-400c-4afd-b65f-251f45970a82?from=github-us-business) |
 | **Secretariat** | Human Resources, Intern | Atlanta, GA | — | Nov 19 | [Apply ↗](https://coawp.com/go/057ecc95-7e99-4a89-a820-49832e725d93?from=github-us-business) |
@@ -1007,7 +1006,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 957 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 956 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

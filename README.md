@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,260 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,259 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Atlanta. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 137 | 10 |
+| [Consulting & Strategy](#consulting--strategy) | 136 | 10 |
 | [Business Operations](#business-operations) | 1,026 | 88 |
 | [Marketing & Communications](#marketing--communications) | 554 | 41 |
 | [Sales & Business Development](#sales--business-development) | 336 | 19 |
@@ -35,7 +35,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Consulting & Strategy
 
-<sub>137 open roles</sub>
+<sub>136 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -72,7 +72,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Zayo** | Business & Commercial, Intern | Denver, CO | Summer 2027 | Dec 13 | [Apply ↗](https://coawp.com/go/2dd4668d-d76b-41e6-8f11-2b73c88e5220?from=github-us-business) |
 | **Volvo Group (Nova Bus, Prevost)** | Business Strategy, Intern | Greensboro, NC | Spring 2027 | Dec 10 | [Apply ↗](https://coawp.com/go/328a3c86-5b99-44c7-aa32-e5b142207c5b?from=github-us-business) |
 | **Celonis** | Summernaut Program – Value Engineering, Intern | New York City, NY | — | Dec 10 | [Apply ↗](https://coawp.com/go/2d628aab-cf0d-4b35-8101-60614fc520e5?from=github-us-business) |
-| **Visa** | MBA Consulting & Analytics – Customer Experience, Intern | Atlanta, GA<br><sub>Hybrid</sub> | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/5cb2b97b-971c-411b-a9e2-95299c78d204?from=github-us-business) |
 | **Commonwealth Fusion Systems** | Business Strategy, Intern | Devens, MA | Summer 2027 | Dec 9 | [Apply ↗](https://coawp.com/go/c6229aeb-2d4c-42de-958a-7f315ac09ae9?from=github-us-business) |
 | **Whisker** | AI Strategy & Implementation – Office of the CEO, Intern | Auburn Hills, MI | — | Dec 9 | [Apply ↗](https://coawp.com/go/a04823b9-5001-4ef0-9c4d-ef0af9c5de2d?from=github-us-business) |
 | **Amgen** | Undergrad – Inclusive Global Health and Impact, Intern | Thousand Oaks, CA<br><sub>Remote</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/b0172f32-a9ee-4486-a1fb-19632d8bbaed?from=github-us-business) |

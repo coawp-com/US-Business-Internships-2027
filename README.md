@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,410 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,403 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 26, 2026.
 
 Top cities: New York City, Chicago, Houston, San Francisco and Atlanta. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -26,8 +26,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 139 | 15 |
-| [Business Operations](#business-operations) | 1,144 | 101 |
-| [Marketing & Communications](#marketing--communications) | 569 | 50 |
+| [Business Operations](#business-operations) | 1,142 | 101 |
+| [Marketing & Communications](#marketing--communications) | 564 | 50 |
 | [Sales & Business Development](#sales--business-development) | 345 | 19 |
 | [Human Resources](#human-resources) | 213 | 15 |
 
@@ -176,7 +176,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 359 of 1,144</sub>
+<sub>The newest 359 of 1,142</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -386,7 +386,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>The newest 204 of 569</sub>
+<sub>The newest 204 of 564</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -582,7 +582,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Kentucky Farm Bureau** | Video Production, Intern | Louisville, KY | Summer 2027<br><sub>4 months</sub> | Dec 8 | [Apply ↗](https://coawp.com/go/5775509f-43c0-47e9-aa99-ad85c540f037?from=github-us-business) |
 | **AstraZeneca** | Lung Cancer Marketing, Intern | Gaithersburg, MD | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/7e45dfae-602f-4629-b2b8-91fb2839c955?from=github-us-business) |
 | **Itron** | Marketing Communications & Sales Enablement, Intern | Liberty Lake, WA<br>Raleigh, NC<br><sub>Hybrid</sub> | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/761aaddf-56e2-4d98-b2c0-a768995d5ebc?from=github-us-business) |
-| **tarte cosmetics** | Social Media to Founder & CEO, Intern | Miami, FL | Spring 2027<br><sub>4 months</sub> | Dec 7 | [Apply ↗](https://coawp.com/go/adabd243-6d52-48b7-a6d8-e8e114a4b942?from=github-us-business) |
 | **Wasserman** | Media – Next Gen, Intern | Boston, MA<br>New Jersey<br><sub>+45 more</sub> | Spring 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/766ced38-940e-4f2c-8eb6-435616f1082c?from=github-us-business) |
 | **Mouser** | Technical Content, Intern | Mansfield, TX | — | Dec 7 | [Apply ↗](https://coawp.com/go/b441a02e-c788-49e7-bd38-80a739a0e3f3?from=github-us-business) |
 | **Smartsheet** | Communications, Intern | Bellevue, WA | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/900bb047-19a1-4f8b-9d5d-7877c1f85344?from=github-us-business) |
@@ -591,6 +590,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Facility Solutions Group** | Marketing, Intern | Conroe, TX | — | Dec 7 | [Apply ↗](https://coawp.com/go/7c9eac47-66c3-4fa7-b1f8-2e82a14c8661?from=github-us-business) |
 | **BMW Group** | Corporate Communications, Intern | Spartanburg, SC | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/190a3aaf-cf33-4b43-9e32-b31e54ab3b2d?from=github-us-business) |
 | **Jackson** | Corporate Philanthropy, Intern | Lansing, MI | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/72a0b4d2-77f2-4fe9-adf4-de0f1b3df01c?from=github-us-business) |
+| ↳ | Corporate Philanthropy, Intern | Nashville, TN | Summer 2027 | Dec 6 | [Apply ↗](https://coawp.com/go/e14c4d73-1604-4c07-92aa-3b780ac882ea?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
@@ -1014,7 +1014,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,233 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,226 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

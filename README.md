@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,257 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,260 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Atlanta. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Consulting & Strategy](#consulting--strategy) | 137 | 10 |
 | [Business Operations](#business-operations) | 1,026 | 88 |
 | [Marketing & Communications](#marketing--communications) | 554 | 41 |
-| [Sales & Business Development](#sales--business-development) | 333 | 19 |
+| [Sales & Business Development](#sales--business-development) | 336 | 19 |
 | [Human Resources](#human-resources) | 207 | 12 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
@@ -600,7 +600,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Sales & Business Development
 
-<sub>The newest 266 of 333</sub>
+<sub>The newest 266 of 336</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -781,6 +781,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **HPE** | Customer Success Manager, Intern | Alpharetta, GA | — | Oct 26 | [Apply ↗](https://coawp.com/go/e7766a75-c1ac-4630-ba95-772b59c249b2?from=github-us-business) |
 | ↳ | Sales Cyber Security, Intern | Westford, MA | — | Oct 26 | [Apply ↗](https://coawp.com/go/0c2b4143-7e51-4bbb-a85c-caf58faf68fd?from=github-us-business) |
 | **Trane Technologies** | Technical Sales – Equipment, Intern | [Towson, MD](https://coawp.com/go/766b7914-abae-42df-b0f5-42648852129c?from=github-us-business)<br>[Bellevue, WA](https://coawp.com/go/538f4014-1998-4167-a3dc-70aaf5922cb4?from=github-us-business) | Summer 2027 | Oct 26 | [Apply ↗](https://coawp.com/go/766b7914-abae-42df-b0f5-42648852129c?from=github-us-business) |
+| **DuCharme, McMillen & Associates** | Business Development Research Support, Intern | Lisle, IL | Summer 2027 | Oct 25 | [Apply ↗](https://coawp.com/go/0996df99-082a-46e7-9400-2bf4a1ec389c?from=github-us-business) |
 | **PatientPoint** | Client Success, Intern | Cincinnati, OH | — | Oct 23 | [Apply ↗](https://coawp.com/go/44675189-6e71-4d09-99fc-b6cc89065a04?from=github-us-business) |
 | **Sherwin-Williams** | Management and Sales, Intern | Little Rock, AR<br>Jonesboro, AR<br><sub>+1 more</sub> | Summer 2027 | Oct 22 | [Apply ↗](https://coawp.com/go/0d91c660-4fea-4deb-a3ac-0d69d5daa518?from=github-us-business) |
 | **Ecolab** | Engineering Technical Sales, Intern | St. Louis, MO<br>San Francisco, CA<br><sub>+17 more</sub> | — | Oct 21 | [Apply ↗](https://coawp.com/go/cfa5404e-0948-45c9-838b-af22d3995263?from=github-us-business) |
@@ -807,7 +808,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Gordon Food Service** | Sales, Intern | Imperial, PA | Summer 2027 | Oct 5 | [Apply ↗](https://coawp.com/go/a7e93eeb-6a8e-46f0-b5a0-c845375c0268?from=github-us-business) |
 | **Motorola Solutions** | Junior Presales Business Manager – Ecosystem, Intern | Allen, TX<br>Dallas, TX | — | Oct 5 | [Apply ↗](https://coawp.com/go/47fa0007-fac1-4778-a77f-5173006f77f4?from=github-us-business) |
 | **Sherwin-Williams** | 2027 Management and Sales Summer Internship (Detroit) | Detroit, MI<br>Garden City, MI<br><sub>+22 more</sub> | Summer 2027 | Oct 5 | [Apply ↗](https://coawp.com/go/cfe960e3-e238-43fb-be4c-d12c10792867?from=github-us-business) |
-| ↳ | Management & Sales, Intern | Lubbock, TX | Summer 2027 | Oct 1 | [Apply ↗](https://coawp.com/go/f928d552-f977-4c33-9e87-e80da00ccfcd?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
@@ -1024,7 +1024,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,110 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,113 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

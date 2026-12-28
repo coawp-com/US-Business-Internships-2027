@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,268 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,269 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 27, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Atlanta. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -28,7 +28,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Consulting & Strategy](#consulting--strategy) | 142 | 10 |
 | [Business Operations](#business-operations) | 1,028 | 88 |
 | [Marketing & Communications](#marketing--communications) | 555 | 41 |
-| [Sales & Business Development](#sales--business-development) | 336 | 19 |
+| [Sales & Business Development](#sales--business-development) | 337 | 19 |
 | [Human Resources](#human-resources) | 207 | 12 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
@@ -603,7 +603,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Sales & Business Development
 
-<sub>The newest 265 of 336</sub>
+<sub>The newest 265 of 337</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -755,6 +755,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Collector Relations, Intern | Los Angeles, CA | Summer 2027 | Nov 15 | [Apply ↗](https://coawp.com/go/946c9a8f-8ab7-4f85-8e37-8b891020a3ad?from=github-us-business) |
 | **Southern States** | Sales, Intern | Hampton, GA | Summer 2027 | Nov 14 | [Apply ↗](https://coawp.com/go/c15068bd-6e9e-43df-8003-f871f2bb12c1?from=github-us-business) |
 | **Sherwin-Williams** | Management and Sales, Intern | Schaumburg, IL<br>South Barrington, IL<br><sub>+26 more</sub> | Summer 2027 | Nov 12 | [Apply ↗](https://coawp.com/go/64add4c3-61cc-4ae0-8913-ad6a2dba383f?from=github-us-business) |
+| **Brown & Brown** | Program, Intern | Minneapolis, MN<br><sub>Hybrid</sub> | Summer 2027 | Nov 12 | [Apply ↗](https://coawp.com/go/f1bf9411-b75c-4363-8900-28e2c5ba7196?from=github-us-business) |
 | **WTW** | Corporate Risk and Broking – Client Advocacy, Intern | New York City, NY<br>Chicago, IL<br><sub>Hybrid, +1 more</sub> | — | Nov 12 | [Apply ↗](https://coawp.com/go/dbad1da3-dd54-45b3-9444-5121947ddac2?from=github-us-business) |
 | **Sherwin-Williams** | Management and Sales, Intern | Burnsville, MN<br>Minneapolis, MN<br><sub>+11 more</sub> | Summer 2027 | Nov 11 | [Apply ↗](https://coawp.com/go/3b1118a9-40cf-424a-93ea-3a634cadfd31?from=github-us-business) |
 | **RR Donnelley** | Sales, Intern | Cincinnati, OH | — | Nov 11 | [Apply ↗](https://coawp.com/go/4f986373-0b3f-48bd-9fb9-a0b977f3b585?from=github-us-business) |
@@ -809,7 +810,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Sales Development Representative, Intern | Arlington, VA | Winter 2027<br><sub>3 months</sub> | Oct 6 | [Apply ↗](https://coawp.com/go/9f04c5a1-d211-46ce-bd21-89060a5a2b9f?from=github-us-business) |
 | **Manitowoc** | Sales – MGX Equipment Services, Intern | Phoenix, AZ | Summer 2027 | Oct 6 | [Apply ↗](https://coawp.com/go/2609e91e-dc9e-4b94-bb14-f6c73fecccb2?from=github-us-business) |
 | **Gordon Food Service** | Sales, Intern | Imperial, PA | Summer 2027 | Oct 5 | [Apply ↗](https://coawp.com/go/a7e93eeb-6a8e-46f0-b5a0-c845375c0268?from=github-us-business) |
-| **Motorola Solutions** | Junior Presales Business Manager – Ecosystem, Intern | Allen, TX<br>Dallas, TX | — | Oct 5 | [Apply ↗](https://coawp.com/go/47fa0007-fac1-4778-a77f-5173006f77f4?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
@@ -1025,7 +1025,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,120 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,121 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

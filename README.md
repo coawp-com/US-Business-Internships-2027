@@ -2,13 +2,13 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,308 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,309 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Los Angeles. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
 ## New this week
 
-<sub>The newest 5 of 128 added in the past 7 days</sub>
+<sub>The newest 5 of 129 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 145 | 9 |
-| [Business Operations](#business-operations) | 1,046 | 68 |
+| [Business Operations](#business-operations) | 1,047 | 69 |
 | [Marketing & Communications](#marketing--communications) | 563 | 33 |
 | [Sales & Business Development](#sales--business-development) | 342 | 12 |
 | [Human Resources](#human-resources) | 212 | 6 |
@@ -183,7 +183,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 329 of 1,046</sub>
+<sub>The newest 330 of 1,047</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -192,7 +192,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Kuvare** | Investment Operations, Intern | Rosemont, IL | — | Dec 28 | [Apply ↗](https://coawp.com/go/6f222ff2-2bd3-47af-a3a7-126cf596ee81?from=github-us-business) |
 | **Cintas** | Data Analytics, Intern | Mason, OH | — | Dec 27 | [Apply ↗](https://coawp.com/go/ffbc7e24-1674-4e4e-ab9d-1e194e26e7be?from=github-us-business) |
 | ↳ | Global Supply Chain – Sourcing, Intern | Mason, OH | — | Dec 27 | [Apply ↗](https://coawp.com/go/b22773db-5ac3-4ce4-8f16-3cf7140ceec7?from=github-us-business) |
-| ↳ | Intern | [Emmaus, PA](https://coawp.com/go/0d87c111-f6f9-43a4-bbe7-feab5bbdcb58?from=github-us-business)<br>[Decatur, GA](https://coawp.com/go/31bd2b39-b5e0-4fe8-bf08-5cfd826a29a7?from=github-us-business)<br>[Denver, CO](https://coawp.com/go/4c9423ea-6a91-4994-af69-4bbabf986137?from=github-us-business)<br>[Sacramento, CA](https://coawp.com/go/d508ee51-f4a5-47e6-a784-8008400d6905?from=github-us-business)<br><sub>[+77 more postings](https://coawp.com/?near=5128581&radius=country&field=business&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-business)</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/0d87c111-f6f9-43a4-bbe7-feab5bbdcb58?from=github-us-business) |
+| ↳ | Intern | [Emmaus, PA](https://coawp.com/go/0d87c111-f6f9-43a4-bbe7-feab5bbdcb58?from=github-us-business)<br>[Decatur, GA](https://coawp.com/go/31bd2b39-b5e0-4fe8-bf08-5cfd826a29a7?from=github-us-business)<br>[Denver, CO](https://coawp.com/go/4c9423ea-6a91-4994-af69-4bbabf986137?from=github-us-business)<br>[Deerfield Beach, FL](https://coawp.com/go/b9954d18-e79f-426c-b291-f4a3a2403a20?from=github-us-business)<br><sub>[+78 more postings](https://coawp.com/?near=5128581&radius=country&field=business&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-business)</sub> | — | Dec 27 | [Apply ↗](https://coawp.com/go/0d87c111-f6f9-43a4-bbe7-feab5bbdcb58?from=github-us-business) |
 | **Powell Industries** | Strategic Sourcing, Intern | Houston, TX | — | Dec 27 | [Apply ↗](https://coawp.com/go/24bff5eb-1866-4129-97c2-0caf01cfeb03?from=github-us-business) |
 | **CLEAR** | Strategic Operations, Intern | New York City, NY | Summer 2027 | Dec 26 | [Apply ↗](https://coawp.com/go/bce567c6-7349-4308-8cbe-1e2c49363b93?from=github-us-business) |
 | ↳ | Revenue Operations, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Dec 26 | [Apply ↗](https://coawp.com/go/82f7cd14-242b-4c4c-a201-03cd3fa15ba9?from=github-us-business) |

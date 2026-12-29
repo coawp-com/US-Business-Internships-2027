@@ -2,21 +2,21 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,312 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,313 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Los Angeles. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
 ## New this week
 
-<sub>The newest 5 of 136 added in the past 7 days</sub>
+<sub>The newest 5 of 137 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Expeditors** | Business Operations, Intern | Hawthorne, CA | — | Dec 28 | [Apply ↗](https://coawp.com/go/af52f957-02d2-425f-b819-24456732a419?from=github-us-business) |
 | **Cologix** | Solutions Engineering, Intern | Denver, CO<br><sub>Remote</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/2f79c17c-5ddc-4cab-94cf-f22a1f44d0bf?from=github-us-business) |
 | **Formlabs** | Social Media Producer, Intern | Somerville, MA | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/3357fd6c-2d69-4de6-911f-e4fdc30256b5?from=github-us-business) |
 | **Cologix** | Business Development, Intern | Dallas, TX<br>Columbus, OH<br><sub>Remote, +1 more</sub> | — | Dec 28 | [Apply ↗](https://coawp.com/go/f0b67a6a-e382-46ba-940a-76ffb2848fd0?from=github-us-business) |
 | **Comstock Companies** | Commercial Real Estate, Intern | Reston, VA | — | Dec 28 | [Apply ↗](https://coawp.com/go/e3e4dbbd-e3b1-495f-b44b-a93ccbf062c5?from=github-us-business) |
-| **Cologix** | Billing Financial Systems, Intern | Denver, CO<br>Columbus, OH<br><sub>Remote, +1 more</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/5b2e6c13-d252-4293-a64a-0fbcd23ba28f?from=github-us-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 146 | 9 |
-| [Business Operations](#business-operations) | 1,048 | 73 |
+| [Business Operations](#business-operations) | 1,049 | 74 |
 | [Marketing & Communications](#marketing--communications) | 564 | 35 |
 | [Sales & Business Development](#sales--business-development) | 343 | 14 |
 | [Human Resources](#human-resources) | 211 | 5 |
@@ -184,10 +184,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 328 of 1,048</sub>
+<sub>The newest 328 of 1,049</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Expeditors** | Business Operations, Intern | Hawthorne, CA | — | Dec 28 | [Apply ↗](https://coawp.com/go/af52f957-02d2-425f-b819-24456732a419?from=github-us-business) |
 | **Comstock Companies** | Commercial Real Estate, Intern | Reston, VA | — | Dec 28 | [Apply ↗](https://coawp.com/go/e3e4dbbd-e3b1-495f-b44b-a93ccbf062c5?from=github-us-business) |
 | **Cologix** | Billing Financial Systems, Intern | Denver, CO<br>Columbus, OH<br><sub>Remote, +1 more</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/5b2e6c13-d252-4293-a64a-0fbcd23ba28f?from=github-us-business) |
 | **Comstock Companies** | Residential Property Management, Intern | Rockville, MD | — | Dec 28 | [Apply ↗](https://coawp.com/go/8fe6e191-a530-4eac-8b60-ca715d14c3f0?from=github-us-business) |
@@ -389,7 +390,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Anduril** | Operational Support Specialist, Intern | Quincy, MA | Summer 2027<br><sub>3 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/eac25b0e-c1b4-4ec9-b0a9-260e6c7fc7e0?from=github-us-business) |
 | **Pella** | Factory Hourly, Intern | Park Falls, WI | — | Dec 14 | [Apply ↗](https://coawp.com/go/d839732e-6987-4a70-b8d3-396de6a6d769?from=github-us-business) |
 | **The Wonderful Company** | Healthcare Administration, Intern<br><sub>Requires Spanish</sub> | Lost Hills, CA | Summer 2027<br><sub>2 months</sub> | Dec 14 | [Apply ↗](https://coawp.com/go/9a13b27d-a072-4bb3-856d-05c72b0001fa?from=github-us-business) |
-| **Eurofins** | Chemistry, Intern | Lancaster, PA | — | Dec 14 | [Apply ↗](https://coawp.com/go/417d972f-5290-44b2-9a01-2c85895760c1?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
@@ -1026,7 +1026,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,167 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,168 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

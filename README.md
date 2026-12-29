@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,332 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,333 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Los Angeles. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 146 | 6 |
 | [Business Operations](#business-operations) | 1,057 | 43 |
-| [Marketing & Communications](#marketing--communications) | 570 | 16 |
+| [Marketing & Communications](#marketing--communications) | 571 | 16 |
 | [Sales & Business Development](#sales--business-development) | 345 | 7 |
 | [Human Resources](#human-resources) | 214 | 4 |
 
@@ -395,7 +395,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>The newest 205 of 570</sub>
+<sub>The newest 205 of 571</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -525,7 +525,8 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Internal Communications, Intern | New York City, NY | Summer 2027 | Dec 14 | [Apply ↗](https://coawp.com/go/cebe2fa9-6d8b-4734-a92b-6000af9abbbe?from=github-us-business) |
 | **Eight Sleep** | Creative Producer, Intern | New York City, NY | — | Dec 14 | [Apply ↗](https://coawp.com/go/c418224e-a248-4f5a-b2e0-cc0d95685096?from=github-us-business) |
 | **Adobe** | Design Program Manager – Internal Communications, Intern | Seattle, WA<br>San Francisco, CA | — | Dec 13 | [Apply ↗](https://coawp.com/go/9a48af51-edea-4eaf-8fd4-71e74f0e463b?from=github-us-business) |
-| **Argonne National Laboratory** | Field-Based Social Storyteller, Intern | Lemont, IL | — | Dec 13 | [Apply ↗](https://coawp.com/go/5fd6a91f-f914-4ebd-b808-ff6fbe31095e?from=github-us-business) |
+| **Argonne National Laboratory** | AI for Strategic Communications, Intern | Lemont, IL | — | Dec 13 | [Apply ↗](https://coawp.com/go/868ecbe9-157a-492e-a866-4fddc5e6ac9c?from=github-us-business) |
+| ↳ | Field-Based Social Storyteller, Intern | Lemont, IL | — | Dec 13 | [Apply ↗](https://coawp.com/go/5fd6a91f-f914-4ebd-b808-ff6fbe31095e?from=github-us-business) |
 | ↳ | Photography and Video Production, Intern | Lemont, IL | — | Dec 13 | [Apply ↗](https://coawp.com/go/ef2e7794-2b37-4f48-9600-3574ac640bf3?from=github-us-business) |
 | ↳ | Photon Sciences Communications Content Enhancement, Intern | Lemont, IL | — | Dec 13 | [Apply ↗](https://coawp.com/go/abf04246-803d-40f1-9e1f-ad58ad60e2dd?from=github-us-business) |
 | **Baxter** | Marketing – Advanced Surgery, Intern | Deerfield, IL | — | Dec 13 | [Apply ↗](https://coawp.com/go/3ce043e4-5fff-4173-805c-5f932b83e258?from=github-us-business) |
@@ -600,7 +601,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Wasserman** | Media – Next Gen, Intern | Boston, MA<br>New Jersey<br><sub>+45 more</sub> | Spring 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/766ced38-940e-4f2c-8eb6-435616f1082c?from=github-us-business) |
 | **Mouser** | Technical Content, Intern | Mansfield, TX | — | Dec 7 | [Apply ↗](https://coawp.com/go/b441a02e-c788-49e7-bd38-80a739a0e3f3?from=github-us-business) |
 | **Smartsheet** | Communications, Intern | Bellevue, WA | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/900bb047-19a1-4f8b-9d5d-7877c1f85344?from=github-us-business) |
-| **Mouser** | Marketing Communications, Intern | Mansfield, TX | — | Dec 7 | [Apply ↗](https://coawp.com/go/17646cbf-4dab-4103-ae44-238c838d399b?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
@@ -1026,7 +1026,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,186 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,187 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

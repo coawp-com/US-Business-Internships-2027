@@ -2,13 +2,13 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,313 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 28, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,313 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Los Angeles. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
 ## New this week
 
-<sub>The newest 5 of 137 added in the past 7 days</sub>
+<sub>The newest 5 of 76 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,11 +25,11 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 146 | 9 |
-| [Business Operations](#business-operations) | 1,049 | 74 |
-| [Marketing & Communications](#marketing--communications) | 564 | 35 |
-| [Sales & Business Development](#sales--business-development) | 343 | 14 |
-| [Human Resources](#human-resources) | 211 | 5 |
+| [Consulting & Strategy](#consulting--strategy) | 146 | 6 |
+| [Business Operations](#business-operations) | 1,049 | 43 |
+| [Marketing & Communications](#marketing--communications) | 564 | 16 |
+| [Sales & Business Development](#sales--business-development) | 343 | 7 |
+| [Human Resources](#human-resources) | 211 | 4 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
 

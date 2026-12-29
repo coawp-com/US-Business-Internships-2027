@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,353 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,354 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Los Angeles. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 146 | 6 |
-| [Business Operations](#business-operations) | 1,071 | 44 |
+| [Business Operations](#business-operations) | 1,072 | 44 |
 | [Marketing & Communications](#marketing--communications) | 572 | 16 |
 | [Sales & Business Development](#sales--business-development) | 350 | 7 |
 | [Human Resources](#human-resources) | 214 | 4 |
@@ -184,7 +184,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 334 of 1,071</sub>
+<sub>The newest 335 of 1,072</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -275,7 +275,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Hilb Group** | Employee Benefits, Intern | [Greer, SC](https://coawp.com/go/45e2dba1-71e4-49e6-97ef-28ce11e9983f?from=github-us-business)<br>[Winston-Salem, NC](https://coawp.com/go/96824609-3974-46f6-9db5-4200668a1345?from=github-us-business) | — | Dec 20 | [Apply ↗](https://coawp.com/go/45e2dba1-71e4-49e6-97ef-28ce11e9983f?from=github-us-business) |
 | ↳ | Personal Lines, Intern | Roseland, CA | — | Dec 20 | [Apply ↗](https://coawp.com/go/fbc6feac-55a3-4450-b697-24b86f09fa10?from=github-us-business) |
 | ↳ | Property & Casualty and Benefits, Intern | Irmo, SC | — | Dec 20 | [Apply ↗](https://coawp.com/go/f9f7ab41-a6f9-4c0f-a594-48791d75b043?from=github-us-business) |
-| ↳ | Property & Casualty, Intern | [Alpharetta, GA](https://coawp.com/go/c43eef32-bb41-4f85-ad83-d3be2cc98202?from=github-us-business)<br>[Louisville, KY](https://coawp.com/go/209aee0e-86ac-4a83-8f0e-a83382db0991?from=github-us-business)<br>[Hyannis, MA](https://coawp.com/go/8a6d214b-a442-4218-904e-e25d6ac3198c?from=github-us-business) | — | Dec 20 | [Apply ↗](https://coawp.com/go/c43eef32-bb41-4f85-ad83-d3be2cc98202?from=github-us-business) |
+| ↳ | Property & Casualty, Intern | [Orlando, FL](https://coawp.com/go/b58611a5-7091-45eb-af80-d464ace3fc19?from=github-us-business)<br>[Alpharetta, GA](https://coawp.com/go/c43eef32-bb41-4f85-ad83-d3be2cc98202?from=github-us-business)<br>[Louisville, KY](https://coawp.com/go/209aee0e-86ac-4a83-8f0e-a83382db0991?from=github-us-business)<br>[Hyannis, MA](https://coawp.com/go/8a6d214b-a442-4218-904e-e25d6ac3198c?from=github-us-business) | — | Dec 20 | [Apply ↗](https://coawp.com/go/b58611a5-7091-45eb-af80-d464ace3fc19?from=github-us-business) |
 | **Huntington Bancshares** | Operations – Customer Solution Center, Intern | Columbus, OH<br>Flint, MI | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/0f65d8ab-8a4a-4ec3-9846-1b65c17e745d?from=github-us-business) |
 | **Marmon Holdings** | Category Manager, Intern | Chicago, IL | — | Dec 20 | [Apply ↗](https://coawp.com/go/057f18d8-1210-4ac7-808d-a5f1bfac03f6?from=github-us-business) |
 | **Philips** | MBA – Operations Leadership Development Program, Intern | Cambridge, MA | Summer 2027 | Dec 20 | [Apply ↗](https://coawp.com/go/9407683f-c30c-4342-8cfb-665e26397868?from=github-us-business) |

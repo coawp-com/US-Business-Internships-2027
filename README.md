@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,439 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,444 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and San Jose. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -25,9 +25,9 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 148 | 3 |
+| [Consulting & Strategy](#consulting--strategy) | 149 | 3 |
 | [Business Operations](#business-operations) | 1,128 | 47 |
-| [Marketing & Communications](#marketing--communications) | 571 | 10 |
+| [Marketing & Communications](#marketing--communications) | 575 | 10 |
 | [Sales & Business Development](#sales--business-development) | 363 | 6 |
 | [Human Resources](#human-resources) | 229 | 8 |
 
@@ -35,7 +35,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Consulting & Strategy
 
-<sub>148 open roles</sub>
+<sub>149 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -118,6 +118,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Esri** | Professional Services and Consulting, Intern | St. Louis, MO | Summer 2027 | Nov 10 | [Apply ↗](https://coawp.com/go/ccefb7b2-21b9-4b97-a3b4-b96056f0cd23?from=github-us-business) |
 | **Celonis** | Value Engineering – AI & Management Consulting, Intern | Raleigh, NC | 3 months | Nov 10 | [Apply ↗](https://coawp.com/go/578c6eaa-ddb0-4fb8-ab86-a3bd5910ea90?from=github-us-business) |
 | **Adobe** | MBA – Integrated GTM Strategy, Intern | San Francisco, CA | — | Nov 9 | [Apply ↗](https://coawp.com/go/f69fd273-04d8-4699-8a77-7b47bb448f6b?from=github-us-business) |
+| **NVIDIA** | Corporate Development MBA, Intern | Santa Clara, CA | Summer 2027 | Nov 9 | [Apply ↗](https://coawp.com/go/84e47a8b-4970-4b30-92f5-f333949c3b91?from=github-us-business) |
 | **Samsung** | Business Strategy & Intelligence, Intern | Plano, TX | — | Nov 7 | [Apply ↗](https://coawp.com/go/6d470a73-af79-45a6-893f-c35e7994731e?from=github-us-business) |
 | ↳ | DA eCommerce – B2B & Parts Strategy, Intern | Plano, TX | — | Nov 7 | [Apply ↗](https://coawp.com/go/669e8f9d-2f80-48fc-9d08-4c6626da1709?from=github-us-business) |
 | ↳ | GTM Innovation – Switcher Strategy & Experience, Intern | Plano, TX | — | Nov 7 | [Apply ↗](https://coawp.com/go/affb9566-0053-46f3-aeb6-20e6e21a2442?from=github-us-business) |
@@ -399,7 +400,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>The newest 208 of 571</sub>
+<sub>The newest 208 of 575</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1033,7 +1034,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,296 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,300 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

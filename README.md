@@ -2,21 +2,21 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,421 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,422 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and San Jose. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
 ## New this week
 
-<sub>The newest 5 of 70 added in the past 7 days</sub>
+<sub>The newest 5 of 71 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Tools for Humanity** | College Aide – Learning & Development | New York City, NY | Spring 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/b8a2f21c-179e-4462-8d7f-c6e4b99d7d46?from=github-us-business) |
 | **Celestica** | Opertaions, Intern | Plano, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/36a4d558-66a2-4e5f-9848-455b37712b7e?from=github-us-business) |
 | **Cowboy Space** | Supply Chain, Intern | Kent, WA | — | Dec 29 | [Apply ↗](https://coawp.com/go/bf330c03-be84-41bf-8096-9ebc9fbecbde?from=github-us-business) |
 | **Grant Thornton** | Valuation & Modeling, Intern | Houston, TX | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/1ada415d-2fd5-4a25-9407-df549328e687?from=github-us-business) |
 | **Marriott International** | Food & Beverage, Intern | Portland, OR | — | Dec 29 | [Apply ↗](https://coawp.com/go/022ea7c3-ec03-4a2e-96c9-b81c22b31557?from=github-us-business) |
-| **Newmark Group** | Rev, Intern | Cleveland, OH | — | Dec 29 | [Apply ↗](https://coawp.com/go/a6c347d3-4678-4ae4-8b50-5dc9906c461c?from=github-us-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -29,7 +29,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Business Operations](#business-operations) | 1,118 | 47 |
 | [Marketing & Communications](#marketing--communications) | 567 | 8 |
 | [Sales & Business Development](#sales--business-development) | 363 | 6 |
-| [Human Resources](#human-resources) | 225 | 6 |
+| [Human Resources](#human-resources) | 226 | 7 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
 
@@ -823,10 +823,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Human Resources
 
-<sub>The newest 206 of 225</sub>
+<sub>The newest 206 of 226</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Tools for Humanity** | College Aide – Learning & Development | New York City, NY | Spring 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/b8a2f21c-179e-4462-8d7f-c6e4b99d7d46?from=github-us-business) |
 | **Chuck E. Cheese** | Talent Acquisition & Benefits, Intern | United States | — | Dec 28 | [Apply ↗](https://coawp.com/go/d7f4b321-aea3-4373-89c7-edc06f0c10ab?from=github-us-business) |
 | ↳ | Talent Acquisition and Benefits, Intern | Irving, TX | — | Dec 28 | [Apply ↗](https://coawp.com/go/5db207b4-bae9-4113-b525-6b73b3a053ef?from=github-us-business) |
 | **Richmond National** | HR, Intern | Glen Allen, VA | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/c21e0d27-f197-4845-ae39-07a8bc6f293c?from=github-us-business) |
@@ -1029,11 +1030,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Ingredion** | Digital HR, Intern | Westchester, IL | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/e1210377-2fbd-4b98-80bc-6604f9c5591a?from=github-us-business) |
 | **Great Southern Wood Preserving** | Human Resources, Intern | Abbeville, AL | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/b875f97a-c3e8-4233-986e-f2469cb068c0?from=github-us-business) |
 | **Robinhood** | People Partner, Intern | New York City, NY | Summer 2027 | Sep 14 | [Apply ↗](https://coawp.com/go/3d24fe4b-9f45-40c6-be00-0205c89f3282?from=github-us-business) |
-| **Kinross Gold** | HR, Intern | Nevada | — | Sep 13 | [Apply ↗](https://coawp.com/go/648f9085-7c03-4fe0-9e2b-624eac4c7907?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,278 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,279 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

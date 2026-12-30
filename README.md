@@ -2,13 +2,13 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,443 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,445 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and San Jose. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
 ## New this week
 
-<sub>The newest 26 of 80 added in the past 7 days</sub>
+<sub>The newest 28 of 82 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -16,7 +16,7 @@ Top cities: New York City, Chicago, San Francisco, Houston and San Jose. Terms: 
 | **Cargill** | Business Management Associate, Intern | Olathe, KS | Summer 2027<br><sub>3 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/7b59e943-f60a-486a-8857-0c8a7f2dd933?from=github-us-business) |
 | **Celestica** | Opertaions, Intern | Plano, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/36a4d558-66a2-4e5f-9848-455b37712b7e?from=github-us-business) |
 | **Cintas** | First Aid and Safety, Intern | [Salt Lake City, UT](https://coawp.com/go/b780fc0e-6e15-4a2b-bea1-b9940f0fc2c5?from=github-us-business)<br>[Dayton, OH](https://coawp.com/go/04c125ec-37d3-4744-a797-ca6bdeea1d64?from=github-us-business) | — | Dec 29 | [Apply ↗](https://coawp.com/go/b780fc0e-6e15-4a2b-bea1-b9940f0fc2c5?from=github-us-business) |
-| ↳ | Intern | [West Palm Beach, FL](https://coawp.com/go/480cdd76-03eb-402d-8fc4-4e9808a85c13?from=github-us-business)<br>[Evansville, IN](https://coawp.com/go/31142f89-5c72-4e34-b88f-c795ae40faa7?from=github-us-business)<br>[Ohio](https://coawp.com/go/568c4fec-e66e-4b9f-8b78-7e26fa76c93b?from=github-us-business)<br>[Hicksville, NY](https://coawp.com/go/5d4c6717-3359-4e63-8973-fd2b83673b14?from=github-us-business)<br><sub>[+17 more postings](https://coawp.com/?near=5128581&radius=country&field=business&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-business)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/480cdd76-03eb-402d-8fc4-4e9808a85c13?from=github-us-business) |
+| ↳ | Intern | [Reading, PA](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-business)<br>[Knoxville, TN](https://coawp.com/go/116e0560-c18e-4fb4-8a62-ebddea1243cc?from=github-us-business)<br>[West Palm Beach, FL](https://coawp.com/go/480cdd76-03eb-402d-8fc4-4e9808a85c13?from=github-us-business)<br>[Evansville, IN](https://coawp.com/go/31142f89-5c72-4e34-b88f-c795ae40faa7?from=github-us-business)<br><sub>[+19 more postings](https://coawp.com/?near=5128581&radius=country&field=business&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-business)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 149 | 3 |
-| [Business Operations](#business-operations) | 1,126 | 52 |
+| [Business Operations](#business-operations) | 1,128 | 54 |
 | [Marketing & Communications](#marketing--communications) | 575 | 10 |
 | [Sales & Business Development](#sales--business-development) | 364 | 7 |
 | [Human Resources](#human-resources) | 229 | 8 |
@@ -188,14 +188,14 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 330 of 1,126</sub>
+<sub>The newest 332 of 1,128</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Cargill** | Business Management Associate, Intern | Olathe, KS | Summer 2027<br><sub>3 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/7b59e943-f60a-486a-8857-0c8a7f2dd933?from=github-us-business) |
 | **Celestica** | Opertaions, Intern | Plano, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/36a4d558-66a2-4e5f-9848-455b37712b7e?from=github-us-business) |
 | **Cintas** | First Aid and Safety, Intern | [Salt Lake City, UT](https://coawp.com/go/b780fc0e-6e15-4a2b-bea1-b9940f0fc2c5?from=github-us-business)<br>[Dayton, OH](https://coawp.com/go/04c125ec-37d3-4744-a797-ca6bdeea1d64?from=github-us-business)<br>[Houston, TX](https://coawp.com/go/6bf1c548-a0cc-4e42-b13e-737dd2696985?from=github-us-business)<br>[Phoenix, AZ](https://coawp.com/go/011c9621-0b56-4a2a-ac5b-62a58ee6cbd1?from=github-us-business)<br><sub>[+6 more postings](https://coawp.com/?near=5128581&radius=country&field=business&company=cintas&q=%22First%20Aid%20and%20Safety%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-business)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/b780fc0e-6e15-4a2b-bea1-b9940f0fc2c5?from=github-us-business) |
-| ↳ | Intern | [West Palm Beach, FL](https://coawp.com/go/480cdd76-03eb-402d-8fc4-4e9808a85c13?from=github-us-business)<br>[Evansville, IN](https://coawp.com/go/31142f89-5c72-4e34-b88f-c795ae40faa7?from=github-us-business)<br>[Ohio](https://coawp.com/go/568c4fec-e66e-4b9f-8b78-7e26fa76c93b?from=github-us-business)<br>[Hicksville, NY](https://coawp.com/go/5d4c6717-3359-4e63-8973-fd2b83673b14?from=github-us-business)<br><sub>[+76 more postings](https://coawp.com/?near=5128581&radius=country&field=business&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-business)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/480cdd76-03eb-402d-8fc4-4e9808a85c13?from=github-us-business) |
+| ↳ | Intern | [Reading, PA](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-business)<br>[Knoxville, TN](https://coawp.com/go/116e0560-c18e-4fb4-8a62-ebddea1243cc?from=github-us-business)<br>[West Palm Beach, FL](https://coawp.com/go/480cdd76-03eb-402d-8fc4-4e9808a85c13?from=github-us-business)<br>[Evansville, IN](https://coawp.com/go/31142f89-5c72-4e34-b88f-c795ae40faa7?from=github-us-business)<br><sub>[+78 more postings](https://coawp.com/?near=5128581&radius=country&field=business&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-business)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-business) |
 | ↳ | Operations, Intern | Green Bay, WI | — | Dec 29 | [Apply ↗](https://coawp.com/go/f6a093a7-8658-4a3f-8964-2dcbbf7c1fd6?from=github-us-business) |
 | ↳ | Part-Time, Intern | Conshohocken, PA | — | Dec 29 | [Apply ↗](https://coawp.com/go/4ab4825c-b3b5-4922-82e8-f85d32290185?from=github-us-business) |
 | **Grainger** | Global Supply Chain, Intern | Lake Forest, IL | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/1f8d32c1-d5d6-4328-a183-1e7641b887a5?from=github-us-business) |

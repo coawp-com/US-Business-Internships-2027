@@ -2,21 +2,21 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,467 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,469 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Atlanta. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
 ## New this week
 
-<sub>The newest 5 of 97 added in the past 7 days</sub>
+<sub>The newest 5 of 99 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Cologix** | Partner Event Marketing, Intern | Columbus, OH<br>Denver, CO<br><sub>Remote</sub> | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/3b70dc93-8ed0-48bc-b8fc-1e9e54fccf0c?from=github-us-business) |
 | ↳ | Marketing, Intern | Columbus, OH<br>Denver, CO<br><sub>Remote</sub> | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/94fd0349-f241-4355-99ea-5f4b28ccd7ad?from=github-us-business) |
+| **Atlantic Health System** | Supply Chain – Distribution, Intern | Summit, NJ | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/96e3e554-5721-4ca6-a9db-9fa3a01d5fe6?from=github-us-business) |
 | **Shamrock Foods** | Operations, Intern | Aurora, CO | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/ba98766f-e334-47ee-9700-f98c45b84c6c?from=github-us-business) |
 | **Northwestern Medicine** | Human Resources Undergraduate Program, Intern | Chicago, IL | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/5e011f57-1150-4525-8bc0-9337a1983f6c?from=github-us-business) |
-| **Tools for Humanity** | College Aide – Learning & Development | New York City, NY | Spring 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/b8a2f21c-179e-4462-8d7f-c6e4b99d7d46?from=github-us-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 150 | 3 |
-| [Business Operations](#business-operations) | 1,136 | 62 |
+| [Business Operations](#business-operations) | 1,138 | 64 |
 | [Marketing & Communications](#marketing--communications) | 580 | 13 |
 | [Sales & Business Development](#sales--business-development) | 368 | 10 |
 | [Human Resources](#human-resources) | 233 | 9 |
@@ -189,10 +189,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 334 of 1,136</sub>
+<sub>The newest 334 of 1,138</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Atlantic Health System** | Supply Chain – Distribution, Intern | Summit, NJ | Summer 2027<br><sub>3 months</sub> | Dec 30 | [Apply ↗](https://coawp.com/go/96e3e554-5721-4ca6-a9db-9fa3a01d5fe6?from=github-us-business) |
 | **Shamrock Foods** | Operations, Intern | Aurora, CO | Summer 2027 | Dec 30 | [Apply ↗](https://coawp.com/go/ba98766f-e334-47ee-9700-f98c45b84c6c?from=github-us-business) |
 | **Cargill** | Business Management Associate, Intern | Olathe, KS | Summer 2027<br><sub>3 months</sub> | Dec 29 | [Apply ↗](https://coawp.com/go/7b59e943-f60a-486a-8857-0c8a7f2dd933?from=github-us-business) |
 | **Celestica** | Opertaions, Intern | Plano, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/36a4d558-66a2-4e5f-9848-455b37712b7e?from=github-us-business) |
@@ -210,6 +211,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Expeditors** | Business Operations, Intern | Hawthorne, CA | — | Dec 28 | [Apply ↗](https://coawp.com/go/af52f957-02d2-425f-b819-24456732a419?from=github-us-business) |
 | **Cintas** | Global Supply Chain – Technology, Intern | Mason, OH | — | Dec 28 | [Apply ↗](https://coawp.com/go/873c751f-d3d7-46fe-a9a4-7d7a7bd793df?from=github-us-business) |
 | **JINGDONG** | JD Young Logistics Operations, Intern<br><sub>Requires Mandarin</sub> | New Jersey | 3 or 6 months | Dec 28 | [Apply ↗](https://coawp.com/go/c8e14c19-d1bd-4e48-b202-8ea255b8b86e?from=github-us-business) |
+| **Sarah Bush Lincoln Health Center** | Intern | United States | — | Dec 28 | [Apply ↗](https://coawp.com/go/306836a1-17df-4128-a5b4-ab797a70a466?from=github-us-business) |
 | **TTM Technologies** | Supply Chain, Intern | Syracuse, NY | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/58a4d5bb-bdcb-48bf-bea1-e26f17857c2e?from=github-us-business) |
 | **Comstock Companies** | Commercial Real Estate, Intern | Reston, VA | — | Dec 28 | [Apply ↗](https://coawp.com/go/e3e4dbbd-e3b1-495f-b44b-a93ccbf062c5?from=github-us-business) |
 | **Cologix** | Billing Financial Systems, Intern | Denver, CO<br>Columbus, OH<br><sub>Remote, +1 more</sub> | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/5b2e6c13-d252-4293-a64a-0fbcd23ba28f?from=github-us-business) |
@@ -393,8 +395,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **ASM Global** | Merchandise Operations Assistant, Intern | Indianapolis, IN | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/fd7a9d98-8a26-49af-8665-125cd1641339?from=github-us-business) |
 | **BD** | Procurement, Intern | Franklin Lakes, NJ | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/d85d7bfa-c193-453c-943b-c9fc23d5f3e5?from=github-us-business) |
 | **Blue Origin** | Supply Chain, Intern | Seattle, WA<br>Huntsville, AL | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/74d92efa-a682-4cdb-8345-876be67e24ee?from=github-us-business) |
-| ↳ | Supply Chain, Intern | Seattle, WA<br>Huntsville, AL | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/90eb05f9-ab5d-4a7f-bdf3-14c0e570e2fe?from=github-us-business) |
-| **CACI** | Supply Chain, Intern | Florham Park, NJ<br>Reston, VA<br><sub>+1 more</sub> | Summer 2027 | Dec 15 | [Apply ↗](https://coawp.com/go/1f4bfa4e-7fe1-47ef-8805-caefb065e569?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
@@ -1031,7 +1031,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,325 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,327 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,469 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,468 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Atlanta. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 150 | 3 |
 | [Business Operations](#business-operations) | 1,138 | 64 |
-| [Marketing & Communications](#marketing--communications) | 580 | 13 |
+| [Marketing & Communications](#marketing--communications) | 579 | 13 |
 | [Sales & Business Development](#sales--business-development) | 368 | 10 |
 | [Human Resources](#human-resources) | 233 | 9 |
 
@@ -400,7 +400,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>The newest 207 of 580</sub>
+<sub>The newest 207 of 579</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -421,7 +421,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Atlantic Health System** | Donor Engagement, Intern | Morristown, NJ | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/0563cad9-da6d-4864-b476-a7b9ef890c9c?from=github-us-business) |
 | **NHA** | Digital Marketing, Intern | Grand Rapids, MI | — | Dec 23 | [Apply ↗](https://coawp.com/go/346438e9-1717-4491-8bc3-55f8b7375614?from=github-us-business) |
 | **AbbVie** | Commercial Leader Program – Therapeutics (MBA), Intern | Illinois<br><sub>Hybrid</sub> | — | Dec 23 | [Apply ↗](https://coawp.com/go/aed86562-2515-425b-bb96-0c14d2c609e3?from=github-us-business) |
-| **Clera** | Growth & Marketing, Intern | San Francisco, CA | — | Dec 23 | [Apply ↗](https://coawp.com/go/56ba0d37-ee6d-46d0-be66-28b7d9071b47?from=github-us-business) |
 | **Commonwealth Fusion Systems** | Fusion Technology Commercialization, Intern | Milpitas, CA<br>Devens, MA | Summer 2027 | Dec 23 | [Apply ↗](https://coawp.com/go/567559cb-27f4-43b0-a93c-bd95cfcbb8a7?from=github-us-business) |
 | **Detroit Lions** | Video, Intern | Allen Park, MI | — | Dec 23 | [Apply ↗](https://coawp.com/go/5b5ce004-6b89-471a-b4ee-b76f86ee11d5?from=github-us-business) |
 | **AppLovin** | Creator Operations, Intern | San Francisco, CA | — | Dec 23 | [Apply ↗](https://coawp.com/go/0891b1ae-8a3d-4147-b6b8-df12f70a2daf?from=github-us-business) |
@@ -606,6 +605,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Honeywell** | Marketing, Intern | Charlotte, NC | — | Dec 8 | [Apply ↗](https://coawp.com/go/f7f61b9d-0150-4fc3-88f2-9d0686d80fc3?from=github-us-business) |
 | **Hearst** | News, Intern | Needham, MA | — | Dec 8 | [Apply ↗](https://coawp.com/go/3d7fcfb8-ffef-4a9c-ac1d-0370d6a33f19?from=github-us-business) |
 | **Encore** | Product Marketing, Intern | Schiller Park, IL | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/c3b6081b-9643-4d67-8b7e-3088fea93ef7?from=github-us-business) |
+| **Tactile Medical** | Product Marketing, Intern | Minneapolis, MN | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/1b52c2a8-839f-49a2-b29b-f881cafb843c?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
@@ -1031,7 +1031,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,327 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,326 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

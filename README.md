@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,415 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,416 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 29, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and San Jose. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 146 | 8 |
-| [Business Operations](#business-operations) | 1,112 | 54 |
+| [Business Operations](#business-operations) | 1,113 | 54 |
 | [Marketing & Communications](#marketing--communications) | 572 | 16 |
 | [Sales & Business Development](#sales--business-development) | 362 | 7 |
 | [Human Resources](#human-resources) | 223 | 8 |
@@ -185,7 +185,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 337 of 1,112</sub>
+<sub>The newest 337 of 1,113</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1035,7 +1035,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,267 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,268 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

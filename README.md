@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,583 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,584 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Atlanta. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -29,7 +29,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | [Business Operations](#business-operations) | 1,195 | 73 |
 | [Marketing & Communications](#marketing--communications) | 599 | 15 |
 | [Sales & Business Development](#sales--business-development) | 397 | 9 |
-| [Human Resources](#human-resources) | 235 | 7 |
+| [Human Resources](#human-resources) | 236 | 7 |
 
 Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2027), [engineering](https://github.com/coawp-com/US-Engineering-Internships-2027), [finance](https://github.com/coawp-com/US-Finance-Internships-2027) and [science & health](https://github.com/coawp-com/US-Science-Health-Internships-2027), or [business in Canada](https://github.com/coawp-com/Canadian-Business-Internships-2027).
 
@@ -820,7 +820,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Human Resources
 
-<sub>The newest 202 of 235</sub>
+<sub>The newest 201 of 236</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -952,6 +952,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Trace3** | Workforce & Community Engagement, Intern | Irvine, CA | — | Dec 1 | [Apply ↗](https://coawp.com/go/e473add6-933b-4c91-bc7a-bd1f3a4e38d0?from=github-us-business) |
 | **Bombardier** | Human Resources, Intern | Red Oak, TX | — | Nov 30 | [Apply ↗](https://coawp.com/go/4a891650-f2af-4e1a-b9ea-527ac1af92a5?from=github-us-business) |
 | **Jabil** | HR, Intern | Albuquerque, NM | Summer 2027<br><sub>3 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/3ea1de2c-ae6f-4bad-be3e-94ecb321eadf?from=github-us-business) |
+| **Q2** | Talent Enablement, Intern | Austin, TX | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/306ed89b-a773-4569-8b29-0c91b82ed008?from=github-us-business) |
 | **Schweitzer Engineering Laboratories** | Human Resources, Intern | Pullman, WA | — | Nov 30 | [Apply ↗](https://coawp.com/go/2fd3b888-be02-4fa7-9021-fd5b94cd2f90?from=github-us-business) |
 | **Simons Foundation** | People & Culture, Intern | New York City, NY | Summer 2027<br><sub>3 months</sub> | Nov 30 | [Apply ↗](https://coawp.com/go/5dc0d527-8a85-4c43-a05a-38bcf1e1880f?from=github-us-business) |
 | **Culver's** | Human Resources, Intern | Prairie du Sac, WI | Summer 2027 | Nov 30 | [Apply ↗](https://coawp.com/go/665cdcb1-e1b9-442c-91b5-f169459287d9?from=github-us-business) |
@@ -1022,11 +1023,10 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **L3Harris** | HR Business Partner, Intern | Rochester, NY | — | Oct 9 | [Apply ↗](https://coawp.com/go/a46b8d5a-15d9-480d-b5cc-1ff2162bc893?from=github-us-business) |
 | **Canduct Industries** | Human Resources, Intern | Youngstown, OH | 6 months | Oct 7 | [Apply ↗](https://coawp.com/go/193c73fc-5f9a-4879-b41b-82ec66f5d858?from=github-us-business) |
 | **Nissan Global** | Talent Management, Intern | Franklin, TN | Summer 2027<br><sub>3 months</sub> | Oct 6 | [Apply ↗](https://coawp.com/go/8ed94387-64e7-498b-95b2-7978181962d5?from=github-us-business) |
-| **Clean Harbors** | Human Resources, Intern | [Deer Park, TX](https://coawp.com/go/bc390347-9bd8-46be-8bbc-93dd020d6110?from=github-us-business)<br>[Norwell, MA](https://coawp.com/go/d54ce58a-4bab-49bd-ad88-083cac038ad5?from=github-us-business) | Summer 2027 | Oct 5 | [Apply ↗](https://coawp.com/go/bc390347-9bd8-46be-8bbc-93dd020d6110?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,449 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,451 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

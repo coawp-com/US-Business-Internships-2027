@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,598 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,597 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Atlanta. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 156 | 2 |
 | [Business Operations](#business-operations) | 1,205 | 78 |
-| [Marketing & Communications](#marketing--communications) | 600 | 16 |
+| [Marketing & Communications](#marketing--communications) | 599 | 16 |
 | [Sales & Business Development](#sales--business-development) | 401 | 11 |
 | [Human Resources](#human-resources) | 236 | 7 |
 
@@ -402,7 +402,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>The newest 204 of 600</sub>
+<sub>The newest 204 of 599</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -512,7 +512,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Arcesium** | Corporate Marketing, Intern | New York City, NY | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/e0014bd6-61b3-420b-ae16-8e206f7ab01c?from=github-us-business) |
 | **SharkNinja** | Social Content Studio, Co-op | Irvine, CA | Spring 2027<br><sub>6 months</sub> | Dec 17 | [Apply ↗](https://coawp.com/go/97ba6fbd-1d64-464a-81d7-829b5caa95bb?from=github-us-business) |
 | **Cummins** | Marketing, Co-op | Columbus, IN<br><sub>Hybrid</sub> | 4, 6 or 12 months | Dec 17 | [Apply ↗](https://coawp.com/go/02800e2b-a998-4d54-8f0e-7b2b478f350a?from=github-us-business) |
-| **Hearst** | Audience Team, Intern | Dallas, TX | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/2de1e110-3b17-41bf-8cba-77bd739b307e?from=github-us-business) |
 | **Seaman** | Marketing Content Creator, Intern | Wooster, OH | Summer 2027 | Dec 17 | [Apply ↗](https://coawp.com/go/9684f5eb-ebb5-4464-8275-07b52978110c?from=github-us-business) |
 | **CRH (Dufferin Construction)** | Communications, Intern | Atlanta, GA | Spring 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/0ab25feb-e742-4038-baa9-c818d37b7aa5?from=github-us-business) |
 | **CSAA Insurance Group** | Marketing & Customer Experience, Intern | Illinois | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/5f192f0a-4ff4-4639-83a6-e8f762cf0fd9?from=github-us-business) |
@@ -604,6 +603,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Firefly Aerospace** | Marketing, Intern | Cedar Park, TX | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/5bc9e77d-dd6d-4a3b-a6c4-1b866e6f2d15?from=github-us-business) |
 | **HNTB** | Returning Corporate Communications, Intern | Kansas City, MO | Winter 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/cdff14bc-cbf9-4964-9195-a176f3726349?from=github-us-business) |
 | **State of North Carolina** | A/​V Production Technology, Intern | North Carolina<br><sub>Hybrid</sub> | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/80195916-1ba5-4444-8231-cae827925b00?from=github-us-business) |
+| ↳ | Communications – NCcareers.org, Intern | North Carolina | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/f93f45f5-de98-4483-b1f6-99390f0106a0?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
@@ -1021,7 +1021,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,464 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,463 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

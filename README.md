@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,596 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,597 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 31, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Atlanta. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 157 | 2 |
+| [Consulting & Strategy](#consulting--strategy) | 158 | 2 |
 | [Business Operations](#business-operations) | 1,203 | 73 |
 | [Marketing & Communications](#marketing--communications) | 600 | 16 |
 | [Sales & Business Development](#sales--business-development) | 400 | 9 |
@@ -35,7 +35,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Consulting & Strategy
 
-<sub>157 open roles</sub>
+<sub>158 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -83,6 +83,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Nestlé** | Nespresso Sustainability, Intern | New York City, NY | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/853248c1-66cd-4db6-902b-bdb6e4ee1378?from=github-us-business) |
 | **Plante Moran** | Public Sector & Infrastructure Consulting, Intern | Denver, CO | — | Dec 8 | [Apply ↗](https://coawp.com/go/25e39cc5-26bc-40db-9eff-04f4589f7139?from=github-us-business) |
 | **Lucid Motors** | AI Strategy and Value Realization, Intern | Newark, CA | Summer 2027 | Dec 8 | [Apply ↗](https://coawp.com/go/7c8408f3-32af-47c0-81fd-44800199476f?from=github-us-business) |
+| **Highmark Health** | Strategic Business Development Undergraduate, Intern | Pennsylvania<br><sub>Remote</sub> | Summer 2027 | Dec 7 | [Apply ↗](https://coawp.com/go/341265be-98ac-4c19-a914-7a9607128f94?from=github-us-business) |
 | **TerraPower** | Business Development and Strategy, Intern | Bellevue, WA | — | Dec 4 | [Apply ↗](https://coawp.com/go/0ef78dbd-feb1-4dcb-9299-5861ad419544?from=github-us-business) |
 | **RTX (Pratt & Whitney, Collins)** | MBA – Strategy & Business Development, Intern | Arlington, VA<br>Charlotte, NC | Summer 2027 | Dec 3 | [Apply ↗](https://coawp.com/go/8a3bcdaf-fafb-423c-b7f5-108c004134cd?from=github-us-business) |
 | **Acuity Brands** | Corporate Development & Strategy, Intern | Atlanta, GA | 3 months | Dec 2 | [Apply ↗](https://coawp.com/go/9d28efad-ec34-442b-a02c-affa63b43244?from=github-us-business) |

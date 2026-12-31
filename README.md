@@ -2,13 +2,13 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,482 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,483 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Dec 30, 2026.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Atlanta. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
 ## New this week
 
-<sub>The newest 5 of 104 added in the past 7 days</sub>
+<sub>The newest 5 of 105 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 153 | 3 |
-| [Business Operations](#business-operations) | 1,145 | 68 |
+| [Business Operations](#business-operations) | 1,146 | 69 |
 | [Marketing & Communications](#marketing--communications) | 581 | 14 |
 | [Sales & Business Development](#sales--business-development) | 369 | 10 |
 | [Human Resources](#human-resources) | 234 | 9 |
@@ -192,7 +192,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 334 of 1,145</sub>
+<sub>The newest 335 of 1,146</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -202,7 +202,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Celestica** | Opertaions, Intern | Plano, TX | — | Dec 29 | [Apply ↗](https://coawp.com/go/36a4d558-66a2-4e5f-9848-455b37712b7e?from=github-us-business) |
 | **Cintas** | First Aid and Safety, Intern | [Salt Lake City, UT](https://coawp.com/go/b780fc0e-6e15-4a2b-bea1-b9940f0fc2c5?from=github-us-business)<br>[Dayton, OH](https://coawp.com/go/04c125ec-37d3-4744-a797-ca6bdeea1d64?from=github-us-business)<br>[Houston, TX](https://coawp.com/go/6bf1c548-a0cc-4e42-b13e-737dd2696985?from=github-us-business)<br>[Phoenix, AZ](https://coawp.com/go/011c9621-0b56-4a2a-ac5b-62a58ee6cbd1?from=github-us-business)<br><sub>[+6 more postings](https://coawp.com/?near=5128581&radius=country&field=business&company=cintas&q=%22First%20Aid%20and%20Safety%2C%20Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-business)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/b780fc0e-6e15-4a2b-bea1-b9940f0fc2c5?from=github-us-business) |
 | ↳ | Global Supply Chain – Sourcing, Intern | Mason, OH | — | Dec 29 | [Apply ↗](https://coawp.com/go/495e3b2a-0dd2-47e3-892b-8081a15dacd6?from=github-us-business) |
-| ↳ | Intern | [Reading, PA](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-business)<br>[Atlanta, GA](https://coawp.com/go/0ff147b1-8ebc-4cfc-a20f-ad3ec4160915?from=github-us-business)<br>[Knoxville, TN](https://coawp.com/go/116e0560-c18e-4fb4-8a62-ebddea1243cc?from=github-us-business)<br>[West Palm Beach, FL](https://coawp.com/go/480cdd76-03eb-402d-8fc4-4e9808a85c13?from=github-us-business)<br><sub>[+78 more postings](https://coawp.com/?near=5128581&radius=country&field=business&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-business)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-business) |
+| ↳ | Intern | [Reading, PA](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-business)<br>[Atlanta, GA](https://coawp.com/go/0ff147b1-8ebc-4cfc-a20f-ad3ec4160915?from=github-us-business)<br>[Knoxville, TN](https://coawp.com/go/116e0560-c18e-4fb4-8a62-ebddea1243cc?from=github-us-business)<br>[West Palm Beach, FL](https://coawp.com/go/480cdd76-03eb-402d-8fc4-4e9808a85c13?from=github-us-business)<br><sub>[+79 more postings](https://coawp.com/?near=5128581&radius=country&field=business&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-business)</sub> | — | Dec 29 | [Apply ↗](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-business) |
 | ↳ | Operations, Intern | Green Bay, WI | — | Dec 29 | [Apply ↗](https://coawp.com/go/f6a093a7-8658-4a3f-8964-2dcbbf7c1fd6?from=github-us-business) |
 | ↳ | Part-Time, Intern | Conshohocken, PA | — | Dec 29 | [Apply ↗](https://coawp.com/go/4ab4825c-b3b5-4922-82e8-f85d32290185?from=github-us-business) |
 | **Elevance Health** | Technology Sourcing & Vendor Management, Intern | Florida<br>Indianapolis, IN | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/763cc52f-4f94-44ff-b53a-26b2ebc003ce?from=github-us-business) |

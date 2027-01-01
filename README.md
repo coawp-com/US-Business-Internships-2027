@@ -2,21 +2,21 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,545 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,548 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: New York City, Chicago, San Francisco, Houston and Atlanta. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
 ## New this week
 
-<sub>The newest 5 of 112 added in the past 7 days</sub>
+<sub>The newest 5 of 115 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **City of New York** | College Aide, Student | New York City, NY | — | Jan 1 | [Apply ↗](https://coawp.com/go/6ebd9229-61a5-45a1-b12f-a294f237f125?from=github-us-business) |
+| ↳ | Correspondence, Intern | New York City, NY | 3 months | Jan 1 | [Apply ↗](https://coawp.com/go/efde3e98-85e7-4a4f-9ea9-facb76846f54?from=github-us-business) |
+| ↳ | Adjudications, Intern | New York City, NY | 3 months | Jan 1 | [Apply ↗](https://coawp.com/go/f1097b73-48c8-42b5-9ee1-05a795964d13?from=github-us-business) |
 | **Goldman Sachs** | Summer Analyst – Asset & Wealth Management | Dallas, TX | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/39779490-3097-4bed-a7c2-b98fe8e0fb66?from=github-us-business) |
 | ↳ | Summer Analyst – Asset & Wealth Management | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/58ea6ebc-df48-44e4-8070-df58c8556ecd?from=github-us-business) |
-| ↳ | Summer Analyst – Asset & Wealth Management | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/ddc7aa64-689f-474e-b7fb-0d1827c13318?from=github-us-business) |
-| ↳ | Summer Analyst – Asset & Wealth Management, Marketing | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/b86530aa-3920-4a2e-b243-b26c53cc8b3b?from=github-us-business) |
-| ↳ | Summer Analyst – Executive Office, Firmwide Strategy | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/608bae16-beae-4bad-99a0-b47a81d52eb9?from=github-us-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 150 | 5 |
-| [Business Operations](#business-operations) | 1,187 | 70 |
+| [Business Operations](#business-operations) | 1,190 | 73 |
 | [Marketing & Communications](#marketing--communications) | 588 | 18 |
 | [Sales & Business Development](#sales--business-development) | 388 | 12 |
 | [Human Resources](#human-resources) | 232 | 7 |
@@ -189,10 +189,13 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 323 of 1,187</sub>
+<sub>The newest 323 of 1,190</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **City of New York** | College Aide, Student | New York City, NY | — | Jan 1 | [Apply ↗](https://coawp.com/go/6ebd9229-61a5-45a1-b12f-a294f237f125?from=github-us-business) |
+| ↳ | Correspondence, Intern | New York City, NY | 3 months | Jan 1 | [Apply ↗](https://coawp.com/go/efde3e98-85e7-4a4f-9ea9-facb76846f54?from=github-us-business) |
+| ↳ | Adjudications, Intern | New York City, NY | 3 months | Jan 1 | [Apply ↗](https://coawp.com/go/f1097b73-48c8-42b5-9ee1-05a795964d13?from=github-us-business) |
 | **Goldman Sachs** | Summer Analyst – Asset & Wealth Management | Dallas, TX | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/39779490-3097-4bed-a7c2-b98fe8e0fb66?from=github-us-business) |
 | **Marriott International** | University, Intern | Phoenix, AZ | — | Dec 31 | [Apply ↗](https://coawp.com/go/8eee1a7b-07ee-4f0e-84e0-fde205d26c32?from=github-us-business) |
 | **Cintas** | Intern | [Compton, CA](https://coawp.com/go/2d689bfb-622e-44f6-98c9-b03a8e2f9656?from=github-us-business)<br>[Louisville, KY](https://coawp.com/go/ab3b9930-b52e-4842-9c04-75ad03930825?from=github-us-business)<br>[Emmaus, PA](https://coawp.com/go/c949e0af-7ece-4fe0-966f-6ed74de403b4?from=github-us-business)<br>[Reading, PA](https://coawp.com/go/04c49faf-dd2a-4300-a5c1-9b0538c69881?from=github-us-business)<br><sub>[+80 more postings](https://coawp.com/?near=5128581&radius=country&field=business&company=cintas&q=%22Intern%22&utm_source=github&utm_medium=readme&utm_campaign=us-business)</sub> | — | Dec 30 | [Apply ↗](https://coawp.com/go/2d689bfb-622e-44f6-98c9-b03a8e2f9656?from=github-us-business) |
@@ -391,9 +394,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | ↳ | Enterprise Banking Services, Intern | Cincinnati, OH | — | Dec 16 | [Apply ↗](https://coawp.com/go/1f9cbb65-d7ec-405f-bf65-91529eb20866?from=github-us-business) |
 | ↳ | Mortgage & Consumer Lending Administration, Intern | Cincinnati, OH | — | Dec 16 | [Apply ↗](https://coawp.com/go/4e6834fc-f5f5-41b4-8c0a-adf908434369?from=github-us-business) |
 | ↳ | Wealth Management – Yellow Cardinal, Intern | Cincinnati, OH | — | Dec 16 | [Apply ↗](https://coawp.com/go/1a46363e-6eae-4b6a-ba95-6f01c8c27874?from=github-us-business) |
-| **Global Partners** | Terminal, Intern | Tallahassee, FL | — | Dec 16 | [Apply ↗](https://coawp.com/go/97869136-ab14-44ad-8928-124c3426cf92?from=github-us-business) |
-| **Hilcorp** | Accounting Part-Time, Intern | Houston, TX | — | Dec 16 | [Apply ↗](https://coawp.com/go/af4ed5ac-dc87-44fc-b015-ad164f337588?from=github-us-business) |
-| **HNTB** | Project Operations and Finance, Intern | Boston, MA<br>Chelmsford, MA | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/1ee6a173-0579-47e8-8e32-61ccb4f9aa19?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
@@ -1027,7 +1027,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,413 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,416 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

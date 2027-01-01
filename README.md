@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,561 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,560 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: New York City, Chicago, San Francisco, Atlanta and Houston. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -27,7 +27,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 150 | 5 |
 | [Business Operations](#business-operations) | 1,200 | 75 |
-| [Marketing & Communications](#marketing--communications) | 588 | 18 |
+| [Marketing & Communications](#marketing--communications) | 587 | 18 |
 | [Sales & Business Development](#sales--business-development) | 388 | 12 |
 | [Human Resources](#human-resources) | 235 | 8 |
 
@@ -399,7 +399,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Marketing & Communications
 
-<sub>The newest 207 of 588</sub>
+<sub>The newest 207 of 587</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1027,7 +1027,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,427 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,426 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

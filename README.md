@@ -2,21 +2,21 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,568 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,569 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 1, 2027.
 
 Top cities: New York City, Chicago, San Francisco, Atlanta and Houston. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
 ## New this week
 
-<sub>The newest 5 of 130 added in the past 7 days</sub>
+<sub>The newest 5 of 131 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Hormel Foods** | Live Production – Feedmill, Intern | Atwater, MN<br>Barron, WI<br><sub>+1 more</sub> | Summer 2027 | Jan 1 | [Apply ↗](https://coawp.com/go/ae2c039c-eae8-46dc-9366-df67da29a7be?from=github-us-business) |
 | **Clera** | Growth & Marketing, Intern | San Francisco, CA | — | Jan 1 | [Apply ↗](https://coawp.com/go/c8e037c0-e676-44f1-abe2-6ae1012ba024?from=github-us-business) |
 | **City of New York** | College Aide, Student | New York City, NY | — | Jan 1 | [Apply ↗](https://coawp.com/go/6ebd9229-61a5-45a1-b12f-a294f237f125?from=github-us-business) |
 | ↳ | Correspondence, Intern | New York City, NY | 3 months | Jan 1 | [Apply ↗](https://coawp.com/go/efde3e98-85e7-4a4f-9ea9-facb76846f54?from=github-us-business) |
 | ↳ | Adjudications, Intern | New York City, NY | 3 months | Jan 1 | [Apply ↗](https://coawp.com/go/f1097b73-48c8-42b5-9ee1-05a795964d13?from=github-us-business) |
-| **Goldman Sachs** | Summer Analyst – Asset & Wealth Management | Dallas, TX | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/39779490-3097-4bed-a7c2-b98fe8e0fb66?from=github-us-business) |
 
 New roles are added every day. Star this list to find it again, and so other students can find it too. Part of **[US Internships 2027](https://github.com/coawp-com/US-Internships-2027)**, the list of every field.
 
@@ -26,7 +26,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 151 | 6 |
-| [Business Operations](#business-operations) | 1,205 | 85 |
+| [Business Operations](#business-operations) | 1,206 | 86 |
 | [Marketing & Communications](#marketing--communications) | 589 | 19 |
 | [Sales & Business Development](#sales--business-development) | 388 | 12 |
 | [Human Resources](#human-resources) | 235 | 8 |
@@ -190,10 +190,11 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 328 of 1,205</sub>
+<sub>The newest 328 of 1,206</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
+| **Hormel Foods** | Live Production – Feedmill, Intern | Atwater, MN<br>Barron, WI<br><sub>+1 more</sub> | Summer 2027 | Jan 1 | [Apply ↗](https://coawp.com/go/ae2c039c-eae8-46dc-9366-df67da29a7be?from=github-us-business) |
 | **City of New York** | College Aide, Student | New York City, NY | — | Jan 1 | [Apply ↗](https://coawp.com/go/6ebd9229-61a5-45a1-b12f-a294f237f125?from=github-us-business) |
 | ↳ | Correspondence, Intern | New York City, NY | 3 months | Jan 1 | [Apply ↗](https://coawp.com/go/efde3e98-85e7-4a4f-9ea9-facb76846f54?from=github-us-business) |
 | ↳ | Adjudications, Intern | New York City, NY | 3 months | Jan 1 | [Apply ↗](https://coawp.com/go/f1097b73-48c8-42b5-9ee1-05a795964d13?from=github-us-business) |
@@ -393,7 +394,6 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **BMW Group** | Quality Management – Parts Body, Intern | Greenville, NC | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/8fbe58c0-4ad0-4e3a-88e0-d5beb237a653?from=github-us-business) |
 | **Extant Aerospace** | Operations, Intern | Melbourne, FL | — | Dec 16 | [Apply ↗](https://coawp.com/go/e9d8763d-12e2-4063-97fa-6dcaf7769073?from=github-us-business) |
 | ↳ | Quality and Compliance, Intern | Melbourne, FL | — | Dec 16 | [Apply ↗](https://coawp.com/go/fceafaaf-b1d5-42d8-8e53-b674cc69c773?from=github-us-business) |
-| **First Financial Bank** | Corporate Responsibility, Intern | Cincinnati, OH | — | Dec 16 | [Apply ↗](https://coawp.com/go/e6128e1b-ac26-40b3-bb3e-b7e79387256d?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
@@ -1024,7 +1024,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,433 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,434 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

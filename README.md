@@ -2,7 +2,7 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,569 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,571 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
 
 Top cities: New York City, Chicago, San Francisco, Atlanta and Houston. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
@@ -26,8 +26,8 @@ New roles are added every day. Star this list to find it again, and so other stu
 | Category | Open roles | New this week |
 |:--|--:|--:|
 | [Consulting & Strategy](#consulting--strategy) | 150 | 6 |
-| [Business Operations](#business-operations) | 1,206 | 82 |
-| [Marketing & Communications](#marketing--communications) | 589 | 17 |
+| [Business Operations](#business-operations) | 1,207 | 82 |
+| [Marketing & Communications](#marketing--communications) | 590 | 17 |
 | [Sales & Business Development](#sales--business-development) | 388 | 10 |
 | [Human Resources](#human-resources) | 236 | 8 |
 
@@ -189,7 +189,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Business Operations
 
-<sub>The newest 328 of 1,206</sub>
+<sub>The newest 328 of 1,207</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -291,6 +291,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **Cleveland Clinic** | Finance, Intern | United States<br>Cleveland, OH | — | Dec 21 | [Apply ↗](https://coawp.com/go/6a24effb-2221-468e-aebe-e6c68aa6ebd1?from=github-us-business) |
 | **Corewell Health** | Clinical Policy Program, Intern | Grand Rapids, MI<br><sub>Hybrid</sub> | — | Dec 21 | [Apply ↗](https://coawp.com/go/5475e1a9-99e3-47c7-8837-f9d3a74244c2?from=github-us-business) |
 | **Cushman & Wakefield** | EIC, Intern | [Phoenix, AZ](https://coawp.com/go/a43c6ccc-d6b2-4865-b946-150e0def2e63?from=github-us-business)<br>[Dallas, TX](https://coawp.com/go/81b4aef8-e282-4ab9-9fd6-d80e3c052629?from=github-us-business) | — | Dec 21 | [Apply ↗](https://coawp.com/go/a43c6ccc-d6b2-4865-b946-150e0def2e63?from=github-us-business) |
+| **HCSC** | Process Consultant, Intern | Chicago, IL<br><sub>Hybrid</sub> | — | Dec 21 | [Apply ↗](https://coawp.com/go/52cae695-dd9a-44f6-9fc7-0fad12e19034?from=github-us-business) |
 | **Hilb Group** | Commercial Lines Insurance, Intern | King of Prussia, PA | — | Dec 21 | [Apply ↗](https://coawp.com/go/3b56a287-3255-4f9b-8f91-86d8a1750783?from=github-us-business) |
 | ↳ | Commercial Lines, Intern | [Woodcliff Lake, NJ](https://coawp.com/go/59e81426-8ef7-488d-befe-d23db1e52b93?from=github-us-business)<br>[Roseland, CA](https://coawp.com/go/f0c97706-bd80-457f-8f82-4a3d5afa0fa1?from=github-us-business) | — | Dec 21 | [Apply ↗](https://coawp.com/go/59e81426-8ef7-488d-befe-d23db1e52b93?from=github-us-business) |
 | ↳ | Employee Benefits, Intern | Uniondale, NY | — | Dec 21 | [Apply ↗](https://coawp.com/go/951b8db6-fe2a-4126-b408-1768da732a77?from=github-us-business) |
@@ -392,13 +393,12 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 | **BMW Group** | Quality Management – Parts Body, Intern | Greenville, NC | Summer 2027 | Dec 16 | [Apply ↗](https://coawp.com/go/8fbe58c0-4ad0-4e3a-88e0-d5beb237a653?from=github-us-business) |
 | **Extant Aerospace** | Operations, Intern | Melbourne, FL | — | Dec 16 | [Apply ↗](https://coawp.com/go/e9d8763d-12e2-4063-97fa-6dcaf7769073?from=github-us-business) |
 | ↳ | Quality and Compliance, Intern | Melbourne, FL | — | Dec 16 | [Apply ↗](https://coawp.com/go/fceafaaf-b1d5-42d8-8e53-b674cc69c773?from=github-us-business) |
-| **First Financial Bank** | Corporate Responsibility, Intern | Cincinnati, OH | — | Dec 16 | [Apply ↗](https://coawp.com/go/e6128e1b-ac26-40b3-bb3e-b7e79387256d?from=github-us-business) |
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
 ## Marketing & Communications
 
-<sub>The newest 206 of 589</sub>
+<sub>The newest 206 of 590</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -1023,7 +1023,7 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 <p align="right"><sub><a href="#us-business-internships-2027">Back to top</a></sub></p>
 
-**[View 1,436 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
+**[View 1,438 more on coawp.com →](https://coawp.com/?near=5128581&radius=country&field=business&utm_source=github&utm_medium=readme&utm_campaign=us-business)**
 
 ## Questions
 

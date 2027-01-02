@@ -2,13 +2,13 @@
 
 # US Business Internships 2027
 
-Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,567 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
+Summer, Fall and Spring 2027 business internships and co-ops in the US, in operations, marketing, sales, consulting, strategy and HR. **2,568 open roles**, read straight from employers' own job boards and updated every 2 hours. Last updated Jan 2, 2027.
 
 Top cities: New York City, Chicago, San Francisco, Atlanta and Houston. Terms: Spring and Summer 2027, mostly 2, 3, 4 or 6 months long.
 
 ## New this week
 
-<sub>The newest 5 of 123 added in the past 7 days</sub>
+<sub>The newest 5 of 124 added in the past 7 days</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
@@ -25,7 +25,7 @@ New roles are added every day. Star this list to find it again, and so other stu
 
 | Category | Open roles | New this week |
 |:--|--:|--:|
-| [Consulting & Strategy](#consulting--strategy) | 151 | 6 |
+| [Consulting & Strategy](#consulting--strategy) | 152 | 7 |
 | [Business Operations](#business-operations) | 1,205 | 82 |
 | [Marketing & Communications](#marketing--communications) | 589 | 17 |
 | [Sales & Business Development](#sales--business-development) | 387 | 10 |
@@ -35,13 +35,14 @@ Also see the lists for [tech](https://github.com/coawp-com/US-Tech-Internships-2
 
 ## Consulting & Strategy
 
-<sub>151 open roles</sub>
+<sub>152 open roles</sub>
 
 | Company | Role | Location | Term | Posted | |
 |:--|:--|:--|:--|:--|:--|
 | **Goldman Sachs** | Summer Analyst – Asset & Wealth Management | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/58ea6ebc-df48-44e4-8070-df58c8556ecd?from=github-us-business) |
 | ↳ | Summer Analyst – Executive Office, Firmwide Strategy | New York City, NY | Summer 2028 | Jan 1 | [Apply ↗](https://coawp.com/go/608bae16-beae-4bad-99a0-b47a81d52eb9?from=github-us-business) |
 | **Intuitive Surgical** | Strategic Funding & Patient Access, Intern | Sunnyvale, CA<br><sub>Remote</sub> | — | Dec 31 | [Apply ↗](https://coawp.com/go/5d257218-279c-4646-b2ff-4e9f36f388ed?from=github-us-business) |
+| **Granite Construction** | Strategy and Corporate Development, Intern | Watsonville, CA | — | Dec 29 | [Apply ↗](https://coawp.com/go/c985f3e2-0773-4820-8f72-c600b2881e5f?from=github-us-business) |
 | **Republic Services** | MBA, Intern | Fremont, CA | — | Dec 29 | [Apply ↗](https://coawp.com/go/e131e209-3a3b-43dd-9462-284729b7067e?from=github-us-business) |
 | **Grant Thornton** | Valuation & Modeling, Intern | Houston, TX | Summer 2027 | Dec 29 | [Apply ↗](https://coawp.com/go/1ada415d-2fd5-4a25-9407-df549328e687?from=github-us-business) |
 | **Invesco** | Early Career – Corporate Strategy, Intern | Atlanta, GA | Summer 2027 | Dec 28 | [Apply ↗](https://coawp.com/go/edfbf714-ef6c-4b84-bcd2-28138fd84f66?from=github-us-business) |
